@@ -75,3 +75,11 @@ h1, h2, h3, h4 { font-weight: 700; line-height: 1.25; letter-spacing: 0.01em; }
 em { font-style: normal; color: var(--kin); }
 strong { color: #fff; font-weight: 700; }
 
+/* thin custom scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--ink); }
+::-webkit-scrollbar-thumb {
+  background: #3a332a; border-radius: 6px; border: 2px solid var(--ink);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--shu); }
+
