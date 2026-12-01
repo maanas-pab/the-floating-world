@@ -27,3 +27,7 @@
   --line:       rgba(242, 236, 224, 0.14);
   --line-soft:  rgba(242, 236, 224, 0.08);
 
+  /* type */
+  --serif: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --sans:  "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Helvetica Neue", Arial, sans-serif;
+
