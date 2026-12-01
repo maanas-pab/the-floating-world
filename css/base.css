@@ -70,3 +70,8 @@ img { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; }
 
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.25; letter-spacing: 0.01em; }
+
+em { font-style: normal; color: var(--kin); }
+strong { color: #fff; font-weight: 700; }
+
