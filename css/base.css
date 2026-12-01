@@ -12,3 +12,11 @@
   --paper-2:    #e7dfcd;
   --paper-dim:  #cfc6b1;
 
+  /* accents */
+  --shu:        #c8402f;   /* vermillion — seals, highlights */
+  --shu-soft:   #e0684f;
+  --ai:         #274b6d;   /* indigo */
+  --ai-soft:    #3f6d95;
+  --kin:        #c2a14b;   /* gold leaf */
+  --matcha:     #7d8a5a;
+
