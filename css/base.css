@@ -49,3 +49,12 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.75;
+  overflow-x: hidden;
+  /* washi fibre texture — layered noise + warm vignette */
+  background-image:
