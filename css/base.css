@@ -36,3 +36,8 @@
   --max:   1160px;
   --radius: 4px;
 
+  /* motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1);
+  --slow: 0.9s;
+}
+
