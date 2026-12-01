@@ -64,3 +64,9 @@ body {
   background-attachment: fixed, fixed, fixed;
 }
 
+::selection { background: var(--shu); color: var(--paper); }
+
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+
