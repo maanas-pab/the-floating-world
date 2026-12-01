@@ -20,3 +20,10 @@
   --kin:        #c2a14b;   /* gold leaf */
   --matcha:     #7d8a5a;
 
+  /* semantic */
+  --bg:         var(--ink);
+  --fg:         var(--paper);
+  --muted:      #a49a86;
+  --line:       rgba(242, 236, 224, 0.14);
+  --line-soft:  rgba(242, 236, 224, 0.08);
+
