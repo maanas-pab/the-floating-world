@@ -3,3 +3,12 @@
    Palette: sumi ink, washi paper, shu vermillion, indigo, gold
    ========================================================= */
 
+:root {
+  /* ink & paper */
+  --ink:        #16130f;
+  --ink-2:      #1e1a15;
+  --ink-3:      #26211a;
+  --paper:      #f2ece0;
+  --paper-2:    #e7dfcd;
+  --paper-dim:  #cfc6b1;
+
