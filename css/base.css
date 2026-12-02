@@ -123,3 +123,12 @@ strong { color: #fff; font-weight: 700; }
   text-transform: uppercase;
   padding: 14px 30px;
   border: 1px solid var(--paper);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.4s var(--ease), border-color 0.4s var(--ease), transform 0.3s var(--ease);
+}
+.btn::after {
+  content: ""; position: absolute; inset: 0;
+  background: var(--paper);
+  transform: scaleX(0); transform-origin: left;
