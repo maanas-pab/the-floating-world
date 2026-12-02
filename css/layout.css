@@ -20,3 +20,7 @@
 .site-nav.is-visible { transform: translateY(0); }
 .site-nav.is-solid {
   background: rgba(18, 15, 12, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom-color: var(--line-soft);
+}
+
