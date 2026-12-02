@@ -201,3 +201,12 @@
   gap: 54px;
   white-space: nowrap;
   padding: 11px 0;
+  width: max-content;
+  animation: ticker 42s linear infinite;
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--paper-dim);
+}
+.hero__tickerTrack b { color: var(--shu-soft); font-weight: 700; margin-right: 6px; }
+@keyframes ticker { to { transform: translateX(-50%); } }
