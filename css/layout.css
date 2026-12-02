@@ -210,3 +210,12 @@
 }
 .hero__tickerTrack b { color: var(--shu-soft); font-weight: 700; margin-right: 6px; }
 @keyframes ticker { to { transform: translateX(-50%); } }
+
+.hero__scroll {
+  position: absolute;
+  bottom: 66px; right: clamp(24px, 6vw, 70px);
+  z-index: 3;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.3em;
