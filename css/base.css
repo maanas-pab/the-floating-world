@@ -150,3 +150,9 @@ strong { color: #fff; font-weight: 700; }
   text-transform: uppercase;
   padding: 3px 9px;
   border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  vertical-align: middle;
+}
+.tag--note { border-color: rgba(194, 161, 75, 0.5); color: var(--kin); }
+
