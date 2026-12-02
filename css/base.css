@@ -83,3 +83,12 @@ strong { color: #fff; font-weight: 700; }
 }
 ::-webkit-scrollbar-thumb:hover { background: var(--shu); }
 
+/* ---------- loader ---------- */
+.loader {
+  position: fixed; inset: 0; z-index: 200;
+  background: var(--ink);
+  display: grid; place-items: center;
+  transition: opacity 0.7s var(--ease), visibility 0.7s;
+}
+.loader.is-done { opacity: 0; visibility: hidden; }
+.loader__enso { width: 130px; height: 130px; animation: spin 2.6s linear infinite; }
