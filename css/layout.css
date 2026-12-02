@@ -138,3 +138,12 @@
 }
 .hero__line::after {
   content: "";
+  display: block;
+  width: 92px; height: 4px;
+  margin-top: 20px;
+  background: var(--shu);
+}
+.hero__sub {
+  font-family: var(--sans);
+  font-size: clamp(14px, 1.6vw, 17px);
+  letter-spacing: 0.22em;
