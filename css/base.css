@@ -156,3 +156,10 @@ strong { color: #fff; font-weight: 700; }
 }
 .tag--note { border-color: rgba(194, 161, 75, 0.5); color: var(--kin); }
 
+/* ---------- shared numeric styling ---------- */
+.num {
+  font-family: var(--sans);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
