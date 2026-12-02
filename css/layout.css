@@ -174,3 +174,12 @@
   color: rgba(242, 236, 224, 0.92);
   background: rgba(200, 64, 47, 0.88);
   border: 3px solid rgba(242, 236, 224, 0.5);
+  border-radius: 6px;
+  transform: rotate(7deg) scale(2.4);
+  opacity: 0;
+  animation: stamp 0.65s var(--ease) 1.5s forwards;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+@keyframes stamp {
+  0%   { opacity: 0; transform: rotate(7deg) scale(2.4); }
+  60%  { opacity: 1; transform: rotate(7deg) scale(0.94); }
