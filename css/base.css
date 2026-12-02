@@ -141,3 +141,12 @@ strong { color: #fff; font-weight: 700; }
 .btn--primary::after { background: var(--paper); }
 .btn--ghost { color: var(--paper); }
 
+/* ---------- tags ---------- */
+.tag {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border: 1px solid var(--line);
