@@ -114,3 +114,12 @@ strong { color: #fff; font-weight: 700; }
 .reveal[data-delay="4"] { --d: 4; }
 .reveal[data-delay="5"] { --d: 5; }
 
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 14px 30px;
+  border: 1px solid var(--paper);
