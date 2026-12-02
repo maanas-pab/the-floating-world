@@ -42,3 +42,12 @@
   color: var(--paper);
 }
 
+.site-nav__links { display: flex; gap: clamp(14px, 2.4vw, 34px); }
+.site-nav__links a {
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  padding: 6px 2px;
+  position: relative;
+  transition: color 0.3s;
