@@ -93,3 +93,12 @@
   overflow: hidden;
   padding: 110px clamp(20px, 6vw, 80px) 90px;
 }
+.hero__bg {
+  position: absolute; inset: -6% -2%;
+  background: url("../assets/img/great-wave.jpg") center 30% / cover no-repeat;
+  transform: scale(1.08);
+  animation: heroDrift 26s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes heroDrift {
+  from { transform: scale(1.08) translate3d(0, 0, 0); }
