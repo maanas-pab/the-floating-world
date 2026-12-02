@@ -77,3 +77,10 @@
   padding: 8px;
 }
 .site-nav__toggle span {
+  width: 24px; height: 2px; background: var(--paper);
+  transition: transform 0.3s var(--ease), opacity 0.3s;
+}
+.site-nav__toggle.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.site-nav__toggle.is-open span:nth-child(2) { opacity: 0; }
+.site-nav__toggle.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
