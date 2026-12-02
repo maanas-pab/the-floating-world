@@ -129,3 +129,12 @@
   letter-spacing: 0.06em;
   color: var(--paper);
   text-shadow: 0 6px 40px rgba(0, 0, 0, 0.55);
+}
+.hero__line {
+  font-size: clamp(30px, 5vw, 58px);
+  font-weight: 700;
+  margin-top: 14px;
+  color: var(--paper);
+}
+.hero__line::after {
+  content: "";
