@@ -111,3 +111,12 @@
     linear-gradient(to top, var(--ink) 1%, transparent 30%);
 }
 
+.hero__content { position: relative; z-index: 2; max-width: 720px; }
+
+.hero__eyebrow {
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--kin);
+  margin-bottom: 26px;
