@@ -132,3 +132,12 @@ strong { color: #fff; font-weight: 700; }
   content: ""; position: absolute; inset: 0;
   background: var(--paper);
   transform: scaleX(0); transform-origin: left;
+  transition: transform 0.45s var(--ease);
+  z-index: -1;
+}
+.btn:hover { color: var(--ink); transform: translateY(-2px); }
+.btn:hover::after { transform: scaleX(1); }
+.btn--primary { background: var(--shu); border-color: var(--shu); color: #fff; }
+.btn--primary::after { background: var(--paper); }
+.btn--ghost { color: var(--paper); }
+
