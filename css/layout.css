@@ -192,3 +192,12 @@
   left: 0; right: 0; bottom: 0;
   z-index: 2;
   overflow: hidden;
+  border-top: 1px solid rgba(242, 236, 224, 0.14);
+  background: rgba(14, 12, 9, 0.72);
+  backdrop-filter: blur(4px);
+}
+.hero__tickerTrack {
+  display: flex;
+  gap: 54px;
+  white-space: nowrap;
+  padding: 11px 0;
