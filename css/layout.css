@@ -51,3 +51,12 @@
   padding: 6px 2px;
   position: relative;
   transition: color 0.3s;
+}
+.site-nav__links a i {
+  font-style: normal;
+  color: var(--shu-soft);
+  margin-right: 6px;
+  font-family: var(--serif);
+}
+.site-nav__links a::after {
+  content: ""; position: absolute; left: 0; right: 100%; bottom: 0;
