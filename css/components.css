@@ -108,3 +108,12 @@
   stroke-dashoffset: var(--len, 2000);
   transition: stroke-dashoffset 2.1s var(--ease);
 }
+.chart.is-in .chart__line { stroke-dashoffset: 0; }
+.chart__dot {
+  fill: var(--ink);
+  stroke: var(--kin);
+  stroke-width: 2;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.chart.is-in .chart__dot { opacity: 1; }
