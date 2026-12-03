@@ -222,3 +222,12 @@
 .converter__field select {
   width: 100%;
   background: rgba(22, 19, 15, 0.7);
+  border: 1px solid var(--line);
+  color: var(--paper);
+  font-family: var(--sans);
+  font-size: 17px;
+  padding: 12px 13px;
+  border-radius: 3px;
+  transition: border-color 0.3s;
+}
+.converter__field input:focus,
