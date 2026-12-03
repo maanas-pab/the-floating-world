@@ -73,3 +73,7 @@
   .stat-row { grid-template-columns: 1fr 1fr; gap: 10px; }
   .stat { padding: 14px; }
 
+  .converter__row { grid-template-columns: 1fr; }
+  .converter__swap { width: 100%; height: 40px; }
+  .converter__swap:hover { transform: none; }
+
