@@ -267,3 +267,12 @@
   position: relative;
   display: grid; place-items: center;
   width: 42px; height: 42px;
+  border-radius: 50%;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  color: #241c12;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+  animation: coinPop 0.4s var(--ease) backwards;
+}
+.coin--gold   { background: radial-gradient(circle at 32% 30%, #f4dd94, #c2a14b 70%); }
