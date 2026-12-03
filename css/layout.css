@@ -338,3 +338,8 @@
   gap: 36px;
 }
 @media (max-width: 860px) { .footer__inner { grid-template-columns: 1fr; } }
+
+.footer__brand { display: flex; gap: 14px; align-items: center; }
+.footer__brand strong { font-size: 18px; letter-spacing: 0.06em; }
+.footer__brand p { font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
+
