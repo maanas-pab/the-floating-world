@@ -369,3 +369,12 @@
 .costbar__detail b { color: var(--paper); }
 .costbar__detail .num { color: var(--kin); }
 
+/* ---------- facts strip ---------- */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: clamp(20px, 3vw, 34px);
+}
+.fact {
+  background: rgba(22, 19, 15, 0.6);
