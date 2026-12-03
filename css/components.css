@@ -126,3 +126,12 @@
 }
 .chart__marker text { font-family: var(--sans); font-size: 10.5px; fill: var(--muted); }
 .chart__marker line { stroke: rgba(242, 236, 224, 0.28); }
+.chart__marker circle { fill: var(--ai-soft); }
+
+.chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin-top: 16px;
+  font-family: var(--sans);
+  font-size: 12.5px;
