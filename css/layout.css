@@ -296,3 +296,9 @@
   width: 100%; height: 3px;
   background: linear-gradient(90deg, var(--shu) 0 34%, transparent 34% 37%, var(--shu) 37% 74%, transparent 74% 77%, var(--shu) 77%);
   transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1s var(--ease) 0.25s;
+}
+.room__head.in .room__title::after { transform: scaleX(1); }
+.room__lede { color: var(--paper-dim); font-size: clamp(16px, 1.8vw, 19px); }
+
