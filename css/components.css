@@ -432,3 +432,9 @@
 .job:hover { border-color: var(--shu-soft); transform: translateX(4px); }
 .job.is-on {
   border-color: var(--shu);
+  background: rgba(200, 64, 47, 0.16);
+  color: var(--paper);
+}
+.job small { display: block; font-size: 11.5px; color: var(--muted); }
+.job .num { color: var(--kin); font-size: 14px; white-space: nowrap; }
+
