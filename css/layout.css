@@ -245,3 +245,12 @@
 }
 .room + .room { border-top: 1px solid var(--line-soft); }
 
+/* vertical rail label */
+.room__rail {
+  position: absolute;
+  top: clamp(80px, 11vh, 140px);
+  left: -14px;
+  writing-mode: vertical-rl;
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.42em;
