@@ -88,3 +88,9 @@
   .gitem__title { font-size: 14.5px; }
   .gitem__note { display: none; }
 
+  .map { padding: 6px; }
+  .map .poi text { font-size: 15px; }
+
+  .footer__wave { height: 60px; }
+}
+
