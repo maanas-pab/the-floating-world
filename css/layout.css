@@ -352,3 +352,12 @@
   transition: color 0.25s, transform 0.25s;
 }
 .footer__links a:hover { color: var(--shu-soft); transform: translateX(5px); }
+
+.footer__sources h4 {
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--kin);
+  margin-bottom: 12px;
+}
