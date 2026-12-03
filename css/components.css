@@ -90,3 +90,12 @@
 .chart { margin-top: 24px; position: relative; }
 .chart svg { display: block; width: 100%; overflow: visible; }
 
+.chart__grid line { stroke: rgba(242, 236, 224, 0.1); stroke-dasharray: 2 5; }
+.chart__axis text {
+  font-family: var(--sans);
+  font-size: 11px;
+  fill: var(--muted);
+}
+.chart__area { fill: url(#riceGrad); opacity: 0; transition: opacity 0.9s 0.5s; }
+.chart.is-in .chart__area { opacity: 1; }
+.chart__line {
