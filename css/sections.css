@@ -22,3 +22,12 @@
 #floating-world{ --tint: rgba(200, 64, 47, 0.05); }
 #gallery       { --tint: rgba(194, 161, 75, 0.05); }
 
+.room::after {
+  content: "";
+  position: absolute;
+  inset: 0 -50vw;
+  background: radial-gradient(ellipse 60% 40% at 85% 8%, var(--tint), transparent 70%);
+  pointer-events: none;
+  z-index: -2;
+}
+
