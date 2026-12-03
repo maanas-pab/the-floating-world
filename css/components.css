@@ -276,3 +276,12 @@
   animation: coinPop 0.4s var(--ease) backwards;
 }
 .coin--gold   { background: radial-gradient(circle at 32% 30%, #f4dd94, #c2a14b 70%); }
+.coin--silver { background: radial-gradient(circle at 32% 30%, #eef1f4, #a9b2bb 70%); border-radius: 8px; }
+.coin--copper { background: radial-gradient(circle at 32% 30%, #e0a184, #a5573a 70%); }
+.coin--copper::after {
+  content: ""; width: 11px; height: 11px;
+  background: var(--ink); position: absolute;
+}
+@keyframes coinPop {
+  from { opacity: 0; transform: translateY(-12px) scale(0.5) rotate(-30deg); }
+  to   { opacity: 1; transform: none; }
