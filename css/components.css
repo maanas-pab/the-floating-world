@@ -405,3 +405,12 @@
   padding: 24px;
   border-radius: var(--radius);
 }
+.calculator__panel h3 {
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--kin);
+  margin-bottom: 16px;
+}
+.joblist { display: flex; flex-direction: column; gap: 9px; }
