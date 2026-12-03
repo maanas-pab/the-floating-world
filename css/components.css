@@ -171,3 +171,9 @@
 .chart--timeline .tl-bar.is-active { fill: var(--shu); }
 .chart--timeline .tl-life {
   stroke: rgba(242, 236, 224, 0.22);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.chart--timeline text { font-family: var(--sans); font-size: 12px; fill: var(--paper-dim); }
+.chart--timeline .tl-years { font-size: 10.5px; fill: var(--muted); }
+
