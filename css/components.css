@@ -64,3 +64,12 @@
 }
 .stat {
   border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--shu);
+  background: rgba(30, 26, 21, 0.55);
+  padding: 18px 20px;
+  transition: transform 0.35s var(--ease), background 0.35s;
+}
+.stat:hover { transform: translateY(-4px); background: rgba(38, 33, 26, 0.8); }
+.stat__value {
+  font-family: var(--sans);
+  font-size: clamp(28px, 3.6vw, 40px);
