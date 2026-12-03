@@ -20,3 +20,12 @@
   border-top: 2px solid var(--shu);
   border-left: 2px solid var(--shu);
   opacity: 0.65;
+}
+.panel:hover { border-color: rgba(242, 236, 224, 0.2); }
+
+.panel__head h3 {
+  font-size: clamp(21px, 2.4vw, 27px);
+  margin-bottom: 10px;
+}
+.panel__head p { font-size: 15.5px; color: var(--paper-dim); }
+
