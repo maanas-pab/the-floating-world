@@ -62,3 +62,8 @@
 @media (max-width: 640px) {
   body { font-size: 16px; }
 
+  .hero { padding-top: 92px; }
+  .hero__seal { top: auto; bottom: 130px; right: 20px; width: 74px; font-size: 15px; }
+  .hero__scroll { display: none; }
+  .hero__actions .btn { width: 100%; text-align: center; }
+
