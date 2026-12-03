@@ -117,3 +117,12 @@
   transition: opacity 0.3s;
 }
 .chart.is-in .chart__dot { opacity: 1; }
+.chart__cursor { stroke: var(--kin); stroke-width: 1; stroke-dasharray: 3 4; opacity: 0; }
+.chart__readout {
+  font-family: var(--sans);
+  font-size: 13px;
+  fill: var(--paper);
+  font-weight: 700;
+}
+.chart__marker text { font-family: var(--sans); font-size: 10.5px; fill: var(--muted); }
+.chart__marker line { stroke: rgba(242, 236, 224, 0.28); }
