@@ -54,3 +54,7 @@
 #gallery { max-width: 1280px; }
 #gallery .room__head { max-width: 720px; }
 
+/* ---------- hero fallback (no-js) ---------- */
+.no-js .reveal { opacity: 1; transform: none; }
+.no-js .loader { display: none; }
+
