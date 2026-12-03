@@ -83,3 +83,8 @@
   .budget__item { grid-template-columns: 22px 1fr auto auto; }
   .budget__item .qty { display: none; }
 
+  .gallery { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+  .gitem__meta { padding: 12px 12px 14px; }
+  .gitem__title { font-size: 14.5px; }
+  .gitem__note { display: none; }
+
