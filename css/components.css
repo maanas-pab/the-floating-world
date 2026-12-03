@@ -186,3 +186,12 @@
 }
 .converter__chip {
   flex: 1;
+  border: 1px solid var(--line);
+  background: rgba(22, 19, 15, 0.5);
+  color: var(--muted);
+  padding: 10px 8px;
+  border-radius: 3px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  transition: all 0.3s var(--ease);
