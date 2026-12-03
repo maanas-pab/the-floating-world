@@ -2,3 +2,12 @@
    sections.css — per-room atmosphere & responsive polish
    ========================================================= */
 
+/* each room carries a giant watermark kanji + subtle tint */
+.room::before {
+  content: attr(data-watermark);
+  position: absolute;
+  top: 6%;
+  right: -1%;
+  font-size: clamp(180px, 30vw, 420px);
+  line-height: 1;
+  color: rgba(242, 236, 224, 0.028);
