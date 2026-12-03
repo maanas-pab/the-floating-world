@@ -302,3 +302,12 @@
 .room__head.in .room__title::after { transform: scaleX(1); }
 .room__lede { color: var(--paper-dim); font-size: clamp(16px, 1.8vw, 19px); }
 
+/* two-column split */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(18px, 2.5vw, 30px);
+  margin-top: clamp(18px, 2.5vw, 30px);
+}
+.split--wide { grid-template-columns: 1.1fr 1fr; }
+@media (max-width: 900px) {
