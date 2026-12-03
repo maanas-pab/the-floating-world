@@ -278,3 +278,12 @@
 }
 .room__jp {
   font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.5em;
+  color: var(--shu-soft);
+  text-transform: uppercase;
+}
+.room__title {
+  font-size: clamp(34px, 5vw, 54px);
+  margin: 10px 0 22px;
+  position: relative;
