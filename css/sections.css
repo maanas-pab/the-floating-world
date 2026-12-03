@@ -50,3 +50,7 @@
 #nightChart { min-height: 240px; }
 #floating-world .panel { background: linear-gradient(180deg, rgba(36, 28, 24, 0.75), rgba(28, 23, 19, 0.75)); }
 
+/* ---------- room 5 · gallery ---------- */
+#gallery { max-width: 1280px; }
+#gallery .room__head { max-width: 720px; }
+
