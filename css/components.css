@@ -177,3 +177,12 @@
 .chart--timeline text { font-family: var(--sans); font-size: 12px; fill: var(--paper-dim); }
 .chart--timeline .tl-years { font-size: 10.5px; fill: var(--muted); }
 
+/* ---------- currency converter ---------- */
+.converter { margin-top: 22px; }
+.converter__metal {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.converter__chip {
+  flex: 1;
