@@ -47,3 +47,11 @@
 .panel--quote cite {
   display: block;
   margin-top: 18px;
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
