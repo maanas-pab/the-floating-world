@@ -364,3 +364,8 @@
   margin-top: 16px;
   min-height: 84px;
   font-size: 15px;
+  color: var(--paper-dim);
+}
+.costbar__detail b { color: var(--paper); }
+.costbar__detail .num { color: var(--kin); }
+
