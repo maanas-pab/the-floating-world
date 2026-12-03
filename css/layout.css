@@ -320,3 +320,12 @@
   margin-top: 60px;
   background: #100d0a;
   border-top: 1px solid var(--line-soft);
+}
+.footer__wave {
+  height: 90px;
+  background: url("../assets/img/shower-ohashi.jpg") center 22% / cover no-repeat;
+  filter: saturate(0.75);
+  opacity: 0.42;
+  mask-image: linear-gradient(to bottom, transparent, black 70%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 70%);
+}
