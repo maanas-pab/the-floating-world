@@ -414,3 +414,12 @@
   margin-bottom: 16px;
 }
 .joblist { display: flex; flex-direction: column; gap: 9px; }
+.job {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--line);
+  background: rgba(22, 19, 15, 0.5);
+  color: var(--paper-dim);
+  padding: 12px 14px;
