@@ -337,3 +337,12 @@
   font-family: var(--sans);
 }
 
+/* ---------- cost breakdown bar ---------- */
+.costbar {
+  display: flex;
+  height: 58px;
+  margin-top: 26px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
