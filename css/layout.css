@@ -361,3 +361,12 @@
   color: var(--kin);
   margin-bottom: 12px;
 }
+.footer__sources ul { list-style: none; }
+.footer__sources li {
+  font-size: 13.5px;
+  color: var(--muted);
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--line-soft);
+}
+.footer__note {
+  grid-column: 1 / -1;
