@@ -240,3 +240,12 @@
   border-radius: 3px;
   font-size: 18px;
   transition: all 0.3s var(--ease);
+}
+.converter__swap:hover { background: var(--shu); color: #fff; border-color: var(--shu); transform: rotate(180deg); }
+.converter__out {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px dashed rgba(194, 161, 75, 0.5);
+  border-radius: 3px;
+  background: rgba(194, 161, 75, 0.07);
+}
