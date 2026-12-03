@@ -311,3 +311,12 @@
 }
 .split--wide { grid-template-columns: 1.1fr 1fr; }
 @media (max-width: 900px) {
+  .split, .split--wide { grid-template-columns: 1fr; }
+}
+
+/* ---------- footer ---------- */
+.footer {
+  position: relative;
+  margin-top: 60px;
+  background: #100d0a;
+  border-top: 1px solid var(--line-soft);
