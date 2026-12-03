@@ -231,3 +231,12 @@
   transition: border-color 0.3s;
 }
 .converter__field input:focus,
+.converter__field select:focus { border-color: var(--kin); outline: none; }
+.converter__swap {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--shu-soft);
+  width: 44px; height: 46px;
+  border-radius: 3px;
+  font-size: 18px;
+  transition: all 0.3s var(--ease);
