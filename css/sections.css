@@ -67,3 +67,9 @@
   .hero__scroll { display: none; }
   .hero__actions .btn { width: 100%; text-align: center; }
 
+  .room { padding-left: 18px; padding-right: 18px; }
+  .room__num { font-size: 56px; }
+
+  .stat-row { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat { padding: 14px; }
+
