@@ -77,3 +77,9 @@
   .converter__swap { width: 100%; height: 40px; }
   .converter__swap:hover { transform: none; }
 
+  .costbar { flex-direction: column; height: auto; }
+  .costbar__seg { min-height: 44px; }
+
+  .budget__item { grid-template-columns: 22px 1fr auto auto; }
+  .budget__item .qty { display: none; }
+
