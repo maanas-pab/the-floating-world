@@ -312,3 +312,12 @@
 .crewcard h4 { font-size: 19px; margin-bottom: 4px; }
 .crewcard__jp {
   font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--shu-soft);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.crewcard p { font-size: 14.5px; color: var(--paper-dim); }
+.crewcard__pay {
+  margin-top: 16px;
