@@ -254,3 +254,9 @@
   font-family: var(--sans);
   font-size: 12px;
   letter-spacing: 0.42em;
+  color: rgba(164, 154, 134, 0.5);
+  text-transform: uppercase;
+  user-select: none;
+}
+@media (max-width: 1100px) { .room__rail { display: none; } }
+
