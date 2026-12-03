@@ -144,3 +144,12 @@
   margin-right: 8px;
   vertical-align: middle;
   background: var(--shu);
+}
+
+/* bar charts */
+.chart--bars .bar {
+  fill: var(--ai-soft);
+  transform-origin: bottom;
+  transform: scaleY(0);
+  transition: transform 1s var(--ease), fill 0.3s;
+}
