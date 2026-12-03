@@ -2,3 +2,12 @@
    components.css — panels, charts, calculator, map, gallery
    ========================================================= */
 
+/* ---------- panels ---------- */
+.panel {
+  background: linear-gradient(180deg, rgba(38, 33, 26, 0.72), rgba(30, 26, 21, 0.72));
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  padding: clamp(20px, 3vw, 34px);
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.4s, transform 0.4s var(--ease);
