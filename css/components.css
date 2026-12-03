@@ -378,3 +378,12 @@
 }
 .fact {
   background: rgba(22, 19, 15, 0.6);
+  border-top: 3px solid var(--kin);
+  padding: 20px;
+}
+.fact b {
+  display: block;
+  font-family: var(--sans);
+  font-size: 15px;
+  color: var(--paper);
+  margin-bottom: 6px;
