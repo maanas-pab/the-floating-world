@@ -11,3 +11,12 @@
   position: relative;
   overflow: hidden;
   transition: border-color 0.4s, transform 0.4s var(--ease);
+}
+.panel::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 46px; height: 46px;
+  border-top: 2px solid var(--shu);
+  border-left: 2px solid var(--shu);
+  opacity: 0.65;
