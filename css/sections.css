@@ -94,3 +94,8 @@
   .footer__wave { height: 60px; }
 }
 
+@media (max-width: 420px) {
+  .stat-row { grid-template-columns: 1fr; }
+  .pricegrid { grid-template-columns: 1fr 1fr; }
+}
+
