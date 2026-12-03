@@ -423,3 +423,12 @@
   background: rgba(22, 19, 15, 0.5);
   color: var(--paper-dim);
   padding: 12px 14px;
+  border-radius: 3px;
+  text-align: left;
+  font-family: var(--sans);
+  font-size: 14px;
+  transition: all 0.3s var(--ease);
+}
+.job:hover { border-color: var(--shu-soft); transform: translateX(4px); }
+.job.is-on {
+  border-color: var(--shu);
