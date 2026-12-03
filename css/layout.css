@@ -236,3 +236,12 @@
 }
 @keyframes scrollHint { to { top: 100%; } }
 
+/* ---------- rooms ---------- */
+.room {
+  position: relative;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(80px, 11vh, 140px) clamp(20px, 5vw, 40px);
+}
+.room + .room { border-top: 1px solid var(--line-soft); }
+
