@@ -195,3 +195,12 @@
   font-size: 12.5px;
   letter-spacing: 0.08em;
   transition: all 0.3s var(--ease);
+}
+.converter__chip i { display: block; font-style: normal; font-size: 17px; margin-bottom: 3px; }
+.converter__chip.is-on {
+  border-color: var(--kin);
+  color: var(--paper);
+  background: rgba(194, 161, 75, 0.12);
+  transform: translateY(-2px);
+}
+.converter__row {
