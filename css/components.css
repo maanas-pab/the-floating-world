@@ -38,3 +38,12 @@
     rgba(30, 26, 21, 0.6);
 }
 .panel--quote blockquote {
+  font-size: clamp(20px, 2.8vw, 30px);
+  line-height: 1.6;
+  color: var(--paper);
+  max-width: 800px;
+  margin: 0 auto;
+}
+.panel--quote cite {
+  display: block;
+  margin-top: 18px;
