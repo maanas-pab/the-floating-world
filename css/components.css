@@ -330,3 +330,10 @@
 .crewcard::after {
   content: attr(data-share);
   position: absolute;
+  right: -6px; bottom: -22px;
+  font-size: 84px;
+  font-weight: 800;
+  color: rgba(242, 236, 224, 0.05);
+  font-family: var(--sans);
+}
+
