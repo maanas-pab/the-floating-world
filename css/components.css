@@ -29,3 +29,12 @@
 }
 .panel__head p { font-size: 15.5px; color: var(--paper-dim); }
 
+.panel--quote {
+  margin-top: clamp(26px, 4vw, 44px);
+  text-align: center;
+  padding: clamp(30px, 5vw, 54px);
+  background:
+    radial-gradient(ellipse at center, rgba(200, 64, 47, 0.10), transparent 70%),
+    rgba(30, 26, 21, 0.6);
+}
+.panel--quote blockquote {
