@@ -162,3 +162,12 @@
   opacity: 0; transition: opacity 0.5s 0.7s;
 }
 .chart--bars.is-in .bar-value { opacity: 1; }
+
+/* artist timeline */
+.chart--timeline .tl-bar {
+  fill: var(--ai);
+  transition: fill 0.3s;
+}
+.chart--timeline .tl-bar.is-active { fill: var(--shu); }
+.chart--timeline .tl-life {
+  stroke: rgba(242, 236, 224, 0.22);
