@@ -228,3 +228,11 @@
   position: relative;
   overflow: hidden;
 }
+.hero__scroll i::after {
+  content: ""; position: absolute; left: 0; top: -100%;
+  width: 100%; height: 100%;
+  background: var(--shu-soft);
+  animation: scrollHint 1.8s var(--ease) infinite;
+}
+@keyframes scrollHint { to { top: 100%; } }
+
