@@ -99,3 +99,12 @@
 .chart__area { fill: url(#riceGrad); opacity: 0; transition: opacity 0.9s 0.5s; }
 .chart.is-in .chart__area { opacity: 1; }
 .chart__line {
+  fill: none;
+  stroke: var(--shu-soft);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--len, 2000);
+  stroke-dashoffset: var(--len, 2000);
+  transition: stroke-dashoffset 2.1s var(--ease);
+}
