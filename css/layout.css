@@ -378,3 +378,12 @@
   padding-top: 20px;
 }
 
+/* ---------- responsive nav ---------- */
+@media (max-width: 940px) {
+  .site-nav__toggle { display: flex; }
+  .site-nav__links {
+    position: fixed;
+    inset: var(--nav-h) 0 auto 0;
+    flex-direction: column;
+    gap: 0;
+    background: rgba(16, 13, 10, 0.98);
