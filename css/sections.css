@@ -16,3 +16,9 @@
   z-index: -1;
 }
 
+#economy       { --tint: rgba(194, 161, 75, 0.05); }
+#artmarket     { --tint: rgba(39, 75, 109, 0.07); }
+#cost-of-living{ --tint: rgba(125, 138, 90, 0.06); }
+#floating-world{ --tint: rgba(200, 64, 47, 0.05); }
+#gallery       { --tint: rgba(194, 161, 75, 0.05); }
+
