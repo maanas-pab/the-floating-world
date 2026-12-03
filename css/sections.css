@@ -11,3 +11,8 @@
   font-size: clamp(180px, 30vw, 420px);
   line-height: 1;
   color: rgba(242, 236, 224, 0.028);
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
+}
+
