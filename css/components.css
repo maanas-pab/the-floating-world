@@ -153,3 +153,12 @@
   transform: scaleY(0);
   transition: transform 1s var(--ease), fill 0.3s;
 }
+.chart--bars.is-in .bar { transform: scaleY(1); }
+.chart--bars .bar:hover { fill: var(--shu-soft); }
+.chart--bars .bar--hl { fill: var(--shu); }
+.chart--bars text { font-family: var(--sans); font-size: 12px; fill: var(--paper-dim); }
+.chart--bars .bar-value {
+  font-size: 12.5px; font-weight: 700; fill: var(--kin);
+  opacity: 0; transition: opacity 0.5s 0.7s;
+}
+.chart--bars.is-in .bar-value { opacity: 1; }
