@@ -41,3 +41,12 @@ TFW.data.prints = [
     img: "assets/img/fuji-hakone.jpg",
     title: "The Lake at Hakone",
     jp: "相州箱根湖水",
+    artist: "Katsushika Hokusai",
+    artistId: "hokusai",
+    year: "c. 1830–32",
+    series: "Thirty-six Views of Mount Fuji",
+    publisher: "Nishimuraya Yohachi (Eijudō)",
+    price: "16–20 mon",
+    category: "landscape",
+    note: "Hakone was a toll gate on the Tōkaidō — a checkpoint print about a checkpoint. Landscape booms tracked the travel boom of the early nineteenth century.",
+    credit: "MET · CC0"
