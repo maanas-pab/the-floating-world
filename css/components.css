@@ -573,3 +573,12 @@ input[type="range"]::-moz-range-thumb {
   transition: all 0.3s var(--ease);
   position: relative;
   overflow: hidden;
+}
+.pricecard:hover {
+  border-color: var(--kin);
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+.pricecard__icon { font-size: 22px; margin-bottom: 8px; }
+.pricecard__name { font-size: 15px; color: var(--paper); }
+.pricecard__mon {
