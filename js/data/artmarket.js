@@ -13,3 +13,12 @@ TFW.data.artmarket = {
       pay: "Risk capital · earned the edition's profit or its loss"
     },
     {
+      kanji: "絵師", role: "The Artist", jp: "Eshi",
+      share: "15%",
+      text: "Sold a design — not a painting. The brushwork left the studio the moment the outline was drawn; everything after belonged to the block.",
+      pay: "A lump-sum design fee, sometimes a small royalty"
+    },
+    {
+      kanji: "彫師", role: "The Carver", jp: "Horishi",
+      share: "20%",
+      text: "Cut the key block from mountain cherry, then one block per colour. A full-colour nishiki-e could need ten blocks, each aligned to a hair.",
