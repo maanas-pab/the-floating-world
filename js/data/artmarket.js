@@ -22,3 +22,12 @@ TFW.data.artmarket = {
       kanji: "彫師", role: "The Carver", jp: "Horishi",
       share: "20%",
       text: "Cut the key block from mountain cherry, then one block per colour. A full-colour nishiki-e could need ten blocks, each aligned to a hair.",
+      pay: "Paid per block — the steadiest hands in Edo"
+    },
+    {
+      kanji: "摺師", role: "The Printer", jp: "Surishi",
+      share: "20%",
+      text: "Inked the blocks with a brush, laid the paper by hand and burnished it with a baren. A skilled printer pulled 200 clean impressions before the wood wore.",
+      pay: "Piece-rate — speed and consistency decided the wage"
+    }
+  ],
