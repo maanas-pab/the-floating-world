@@ -23,3 +23,12 @@ TFW.data.costofliving = {
       wage: 110, period: "day", range: "3–4 mon per hour",
       note: "Housed and fed by the master; cash wages were small — the real pay was board and lodging."
     },
+    {
+      id: "artisan", name: "Artisan couple", jp: "職人夫婦",
+      wage: 620, period: "day", range: "two earners, combined",
+      note: "A dyer and his wife working together could out-earn many minor samurai households."
+    },
+    {
+      id: "samurai", name: "Samurai, 100 koku", jp: "侍",
+      wage: 2900, period: "month", range: "≈ net cash per month",
+      note: "The stipend looked grand in rice; after agents' fees, retainers and official duties, disposable cash often matched a shop clerk's. Many lived on credit from merchants."
