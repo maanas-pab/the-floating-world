@@ -734,3 +734,9 @@ input[type="range"]::-moz-range-thumb {
   display: grid; place-items: center;
   width: 46px; height: 46px;
   border: 1px solid var(--line);
+  border-radius: 50%;
+  font-size: 20px;
+  background: rgba(22, 19, 15, 0.6);
+}
+.tidbits b { color: var(--paper); }
+
