@@ -618,3 +618,12 @@ input[type="range"]::-moz-range-thumb {
   text-transform: uppercase;
   color: var(--muted);
 }
+.map {
+  background: linear-gradient(160deg, #1b2430, #16130f 70%);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  padding: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.map svg { width: 100%; height: auto; display: block; }
