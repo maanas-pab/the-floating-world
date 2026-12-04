@@ -23,3 +23,12 @@ TFW.data.prints = [
   },
   {
     id: "red-fuji",
+    img: "assets/img/red-fuji.jpg",
+    title: "Fine Wind, Clear Morning",
+    jp: "凱風快晴",
+    artist: "Katsushika Hokusai",
+    artistId: "hokusai",
+    year: "c. 1831",
+    series: "Thirty-six Views of Mount Fuji",
+    publisher: "Nishimuraya Yohachi (Eijudō)",
+    price: "16–20 mon",
