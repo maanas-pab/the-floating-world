@@ -837,3 +837,12 @@ input[type="range"]::-moz-range-thumb {
   display: grid;
   place-items: center;
   opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s var(--ease), visibility 0.4s;
+  padding: 5vh 4vw;
+}
+.lightbox.is-open { opacity: 1; visibility: visible; }
+.lightbox__fig {
+  max-width: min(920px, 92vw);
+  max-height: 90vh;
+  display: flex;
