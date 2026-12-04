@@ -465,3 +465,12 @@ input[type="range"]::-webkit-slider-thumb {
   background: var(--paper);
   border: 4px solid var(--shu);
   cursor: grab;
+  transition: transform 0.2s;
+}
+input[type="range"]::-webkit-slider-thumb:active { transform: scale(1.2); cursor: grabbing; }
+input[type="range"]::-moz-range-thumb {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 4px solid var(--shu);
+  cursor: grab;
