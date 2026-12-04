@@ -846,3 +846,12 @@ input[type="range"]::-moz-range-thumb {
   max-width: min(920px, 92vw);
   max-height: 90vh;
   display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transform: scale(0.94);
+  transition: transform 0.45s var(--ease);
+}
+.lightbox.is-open .lightbox__fig { transform: scale(1); }
+.lightbox__fig img {
+  max-height: 66vh;
+  width: auto;
