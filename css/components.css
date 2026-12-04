@@ -564,3 +564,12 @@ input[type="range"]::-moz-range-thumb {
   margin-top: 22px;
 }
 .pricecard {
+  border: 1px solid var(--line-soft);
+  background: rgba(22, 19, 15, 0.55);
+  padding: 15px 16px;
+  text-align: left;
+  color: var(--paper-dim);
+  border-radius: 3px;
+  transition: all 0.3s var(--ease);
+  position: relative;
+  overflow: hidden;
