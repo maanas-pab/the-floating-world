@@ -774,3 +774,12 @@ input[type="range"]::-moz-range-thumb {
   position: relative;
   background: #0e0c09;
   border: 1px solid var(--line-soft);
+  overflow: hidden;
+  cursor: zoom-in;
+  opacity: 0;
+  transform: translateY(30px) scale(0.98);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease), border-color 0.35s;
+}
+.gitem.in { opacity: 1; transform: none; }
+.gitem.hide { display: none; }
+.gitem:hover { border-color: var(--kin); }
