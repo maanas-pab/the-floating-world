@@ -537,3 +537,12 @@ input[type="range"]::-moz-range-thumb {
   grid-template-columns: 26px 1fr auto auto auto;
   gap: 12px;
   align-items: center;
+  font-family: var(--sans);
+  font-size: 14px;
+  padding: 9px 12px;
+  background: rgba(22, 19, 15, 0.45);
+  border: 1px solid var(--line-soft);
+  border-radius: 3px;
+  animation: rowIn 0.35s var(--ease);
+}
+@keyframes rowIn { from { opacity: 0; transform: translateX(-10px); } }
