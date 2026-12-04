@@ -519,3 +519,12 @@ input[type="range"]::-moz-range-thumb {
   width: 2px;
   background: var(--kin);
   transition: left 0.7s var(--ease);
+}
+.budget__marker::after {
+  content: "wage";
+  position: absolute;
+  top: -18px; left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.1em;
