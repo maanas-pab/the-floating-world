@@ -758,3 +758,10 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 999px;
   transition: all 0.3s var(--ease);
 }
+.filter-btn:hover { color: var(--paper); border-color: var(--shu-soft); }
+.filter-btn.is-on {
+  background: var(--shu);
+  border-color: var(--shu);
+  color: #fff;
+}
+
