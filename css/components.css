@@ -792,3 +792,12 @@ input[type="range"]::-moz-range-thumb {
   width: 100%; height: 100%;
   object-fit: cover;
   transition: transform 1.1s var(--ease), filter 0.5s;
+}
+.gitem:hover .gitem__img img { transform: scale(1.07); filter: saturate(1.1); }
+.gitem__meta {
+  padding: 15px 16px 17px;
+  position: relative;
+}
+.gitem__artist {
+  font-family: var(--sans);
+  font-size: 11.5px;
