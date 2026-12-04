@@ -456,3 +456,12 @@ input[type="range"] {
   background: linear-gradient(90deg, var(--shu) var(--p, 40%), rgba(242, 236, 224, 0.16) var(--p, 40%));
   border-radius: 4px;
   outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 4px solid var(--shu);
+  cursor: grab;
