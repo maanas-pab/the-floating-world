@@ -600,3 +600,12 @@ input[type="range"]::-moz-range-thumb {
 }
 .pricecard.is-pinned { border-color: var(--shu); background: rgba(200, 64, 47, 0.14); }
 
+/* ---------- map ---------- */
+.mapwrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: stretch;
+}
+@media (max-width: 940px) { .mapwrap { grid-template-columns: 1fr; } }
