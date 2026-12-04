@@ -528,3 +528,12 @@ input[type="range"]::-moz-range-thumb {
   font-family: var(--sans);
   font-size: 10px;
   letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--kin);
+}
+.budget__items { display: flex; flex-direction: column; gap: 7px; }
+.budget__item {
+  display: grid;
+  grid-template-columns: 26px 1fr auto auto auto;
+  gap: 12px;
+  align-items: center;
