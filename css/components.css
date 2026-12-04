@@ -681,3 +681,12 @@ input[type="range"]::-moz-range-thumb {
   stroke-dashoffset: var(--len, 1200);
   transition: stroke-dashoffset 2.4s var(--ease);
 }
+.map.is-in .draw { stroke-dashoffset: 0; }
+.map .label-sm { font-family: var(--sans); font-size: 10.5px; fill: var(--muted); letter-spacing: 0.1em; }
+
+.mapcard {
+  background: linear-gradient(180deg, rgba(38, 33, 26, 0.8), rgba(28, 24, 19, 0.8));
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  padding: clamp(20px, 3vw, 30px);
+  display: flex;
