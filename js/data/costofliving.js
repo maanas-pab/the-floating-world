@@ -59,3 +59,11 @@ TFW.data.costofliving = {
       note: "110 mon in the mid-18th century, 200 by the 1800s." },
     { id: "futon",    icon: "🌙", name: "Futon rental, night", mon: 8,   era: "late Edo", qty: 0,
       note: "Teahouses rented bedding by the night for summer all-nighters." },
+    { id: "kiseru",   icon: "🚬", name: "Tobacco & pipe",      mon: 5,   era: "late Edo", qty: 4,
+      note: "Tobacco shops doubled as the internet cafés of their day." },
+    { id: "lantern",  icon: "🏮", name: "Paper lantern",       mon: 12,  era: "late Edo", qty: 0,
+      note: "Every shopfront needed one — and every publisher's crest printed on it." },
+    { id: "cotton",   icon: "🧵", name: "Cotton kimono cloth", mon: 120, era: "mid Edo", qty: 0,
+      note: "A full outfit's cloth; cheaper cotton transformed commoner fashion." }
+  ],
+
