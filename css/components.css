@@ -672,3 +672,12 @@ input[type="range"]::-moz-range-thumb {
 .map .poi.is-on circle.core { r: 9; fill: var(--kin); }
 .map .poi:hover text, .map .poi.is-on text { fill: var(--kin); }
 .map .poi.is-on circle.ring { opacity: 1; animation: ping 1.6s ease-out infinite; }
+@keyframes ping {
+  0% { r: 9; opacity: 0.9; }
+  100% { r: 30; opacity: 0; }
+}
+.map .draw {
+  stroke-dasharray: var(--len, 1200);
+  stroke-dashoffset: var(--len, 1200);
+  transition: stroke-dashoffset 2.4s var(--ease);
+}
