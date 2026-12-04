@@ -32,3 +32,12 @@ TFW.data.prints = [
     series: "Thirty-six Views of Mount Fuji",
     publisher: "Nishimuraya Yohachi (Eijudō)",
     price: "16–20 mon",
+    category: "landscape",
+    note: "Printed from just a few blocks with gradations (bokashi) that demanded a master printer. Low block costs, high print runs — landscape series were the edition-printing industry's most profitable product.",
+    credit: "Wikimedia Commons · Google Art Project · public domain"
+  },
+  {
+    id: "fuji-hakone",
+    img: "assets/img/fuji-hakone.jpg",
+    title: "The Lake at Hakone",
+    jp: "相州箱根湖水",
