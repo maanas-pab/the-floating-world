@@ -864,3 +864,12 @@ input[type="range"]::-moz-range-thumb {
 .lightbox__fig figcaption { text-align: center; color: var(--paper-dim); font-size: 15px; }
 .lightbox__fig figcaption b { display: block; font-size: 19px; color: var(--paper); margin-bottom: 5px; }
 .lightbox__close {
+  position: absolute;
+  top: 22px; right: 26px;
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--paper);
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  font-size: 17px;
+  transition: all 0.3s;
