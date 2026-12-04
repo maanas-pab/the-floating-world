@@ -725,3 +725,12 @@ input[type="range"]::-moz-range-thumb {
   align-items: start;
   padding-bottom: 13px;
   border-bottom: 1px dashed var(--line-soft);
+  font-size: 15px;
+  color: var(--paper-dim);
+}
+.tidbits li:last-child { border-bottom: 0; }
+.tidbits i {
+  font-style: normal;
+  display: grid; place-items: center;
+  width: 46px; height: 46px;
+  border: 1px solid var(--line);
