@@ -58,3 +58,12 @@ TFW.data.floating = {
         id: "tsukuda", x: 548, y: 352, r: 6, label: "Tsukudajima", lp: "end", dx: -14, dy: 4,
         jp: "佃島", title: "Tsukudajima",
         text: "An island fishing village whose fishermen supplied the capital with sea product; their preserves — tsukudani — became a national staple.",
+        econ: "<b>Economic note:</b> fishing rights and preservation techniques created one of Edo's earliest branded food industries."
+      },
+      {
+        id: "hamarikyu", x: 470, y: 430, r: 6, label: "Hamarikyū", lp: "start", dy: 18,
+        jp: "浜離宮", title: "Hamarikyū Gardens",
+        text: "Shogunal retreat by the bay, surrounded by tidal salt fields where seawater was dried into salt under a government monopoly.",
+        econ: "<b>Economic note:</b> salt, whale oil and seaweed from the bay fed both the castle and the city's kitchens."
+      },
+      {
