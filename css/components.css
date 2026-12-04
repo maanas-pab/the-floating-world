@@ -699,3 +699,12 @@ input[type="range"]::-moz-range-thumb {
   font-size: 12px;
   letter-spacing: 0.3em;
   color: var(--shu-soft);
+  text-transform: uppercase;
+}
+.mapcard h3 { font-size: clamp(23px, 2.6vw, 30px); margin: 8px 0 12px; }
+.mapcard p { font-size: 15.5px; color: var(--paper-dim); }
+.mapcard__econ {
+  margin-top: 16px;
+  padding: 13px 15px;
+  background: rgba(194, 161, 75, 0.09);
+  border-left: 3px solid var(--kin);
