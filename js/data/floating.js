@@ -31,3 +31,12 @@ TFW.data.floating = {
         econ: "<b>Economic note:</b> domain rice was sold through Nihonbashi brokers, turning samurai income into merchant liquidity."
       },
       {
+        id: "yoshiwara", x: 505, y: 105, r: 7, label: "Yoshiwara", lp: "start", dx: 14, dy: 4,
+        jp: "吉原", title: "The Yoshiwara",
+        text: "The licensed pleasure quarter, laid out in 1617 and rebuilt outside the fire line after 1657. Gated at night, it ran its own economy: teahouses, dressmakers, printers, hairdressers.",
+        econ: "<b>Economic note:</b> some 8,000 residents; courtesan fashion set national trends, and every season required new kimono, combs and woodblock prints."
+      },
+      {
+        id: "ryogoku", x: 620, y: 236, r: 7, label: "Ryōgoku", lp: "end", dx: -14, dy: -8,
+        jp: "両国橋", title: "Ryōgoku Bridge",
+        text: "A double-decked toll bridge built across the Sumida after the Great Fire of 1657, drawing fireworks, sumo tournaments, hawkers and ferry traffic.",
