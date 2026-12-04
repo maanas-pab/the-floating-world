@@ -13,3 +13,12 @@ TFW.data.economy = {
     { value: 1.0, suffix: "M", decimals: 1, label: "people in Edo c. 1700 — the world's largest city" },
     { value: 10, suffix: "%", label: "of Japan lived in cities, perhaps the highest urbanisation on earth" },
     { value: 400, suffix: "+", label: "castle towns (jōkamachi) rebuilt as consumer marketplaces" }
+  ],
+
+  /* hero ticker facts */
+  ticker: [
+    ["1 koku", "≈ 180 L of rice — one person's annual ration, and the unit of samurai pay"],
+    ["16 mon", "a bowl of soba — and the price of one ukiyo-e print"],
+    ["1730", "the Dōjima rice exchange is chartered: the world's first futures market"],
+    ["4,000 mon", "officially equal to 1 ryō of gold by 1700"],
+    ["8,000", "residents packed into the Yoshiwara, the licensed quarter"],
