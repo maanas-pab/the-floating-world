@@ -591,3 +591,12 @@ input[type="range"]::-moz-range-thumb {
 .pricecard__yen { font-family: var(--sans); font-size: 11.5px; color: var(--muted); }
 .pricecard__era {
   position: absolute;
+  top: 9px; right: 10px;
+  font-family: var(--sans);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  color: rgba(164, 154, 134, 0.65);
+  text-transform: uppercase;
+}
+.pricecard.is-pinned { border-color: var(--shu); background: rgba(200, 64, 47, 0.14); }
+
