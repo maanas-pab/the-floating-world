@@ -873,3 +873,12 @@ input[type="range"]::-moz-range-thumb {
   border-radius: 50%;
   font-size: 17px;
   transition: all 0.3s;
+  z-index: 2;
+}
+.lightbox__close:hover { background: var(--shu); border-color: var(--shu); transform: rotate(90deg); }
+.lightbox__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(30, 26, 21, 0.7);
+  border: 1px solid var(--line);
