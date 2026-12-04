@@ -44,3 +44,10 @@ TFW.data.economy = {
     { year: 1770, price: 49, note: "Copper mines decline; debasement begins" },
     { year: 1783, price: 78, note: "Tenmei famine: crop failures & soaring prices" },
     { year: 1795, price: 58, note: "Recovery — and a cap on print prices" },
+    { year: 1810, price: 55, note: "Bunka–Bunsei cultural flowering" },
+    { year: 1833, price: 82, note: "Tenpō famine: another price shock" },
+    { year: 1845, price: 63, note: "Tenpō reforms: sumptuary laws" },
+    { year: 1860, price: 88, note: "Late Edo inflation, copper coins collapse" },
+    { year: 1868, price: 102, note: "The Edo period ends; the Meiji begin" }
+  ],
+
