@@ -58,3 +58,12 @@ TFW.data.economy = {
     { year: 1833, label: "Tenpō famine" }
   ],
 
+  /* currency system */
+  currency: {
+    metals: [
+      {
+        id: "gold", kanji: "金", name: "Gold", unit: "ryō",
+        units: ["ryō (両)", "bu (分)", "shu (朱)"],
+        note: "The samurai's unit. Koban coins struck for domain accounts in Edo."
+      },
+      {
