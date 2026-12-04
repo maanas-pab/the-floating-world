@@ -51,3 +51,10 @@ TFW.data.economy = {
     { year: 1868, price: 102, note: "The Edo period ends; the Meiji begin" }
   ],
 
+  riceMarkers: [
+    { year: 1657, label: "Great Meireki Fire" },
+    { year: 1730, label: "Dōjima chartered" },
+    { year: 1783, label: "Tenmei famine" },
+    { year: 1833, label: "Tenpō famine" }
+  ],
+
