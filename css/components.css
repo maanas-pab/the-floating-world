@@ -783,3 +783,12 @@ input[type="range"]::-moz-range-thumb {
 .gitem.in { opacity: 1; transform: none; }
 .gitem.hide { display: none; }
 .gitem:hover { border-color: var(--kin); }
+.gitem__img {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #17140f;
+}
+.gitem__img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 1.1s var(--ease), filter 0.5s;
