@@ -483,3 +483,12 @@ input[type="range"]::-moz-range-thumb {
   border-radius: var(--radius);
   padding: clamp(20px, 3vw, 30px);
   display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.budget__top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.budget__verdict b {
+  display: block;
+  font-family: var(--sans);
+  font-size: clamp(26px, 3.4vw, 38px);
+  line-height: 1.15;
