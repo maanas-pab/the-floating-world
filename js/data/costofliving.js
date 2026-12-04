@@ -14,3 +14,12 @@ TFW.data.costofliving = {
       note: "Hired at Nihonbashi each dawn. A full day bought soba, sake and the bath — with little left over."
     },
     {
+      id: "carpenter", name: "Carpenter", jp: "大工",
+      wage: 430, period: "day", range: "320–540 mon / day",
+      note: "3–5 monme of silver a day around 1820 — one of the best-paid trades in the city."
+    },
+    {
+      id: "servant", name: "Shop servant", jp: "店員",
+      wage: 110, period: "day", range: "3–4 mon per hour",
+      note: "Housed and fed by the master; cash wages were small — the real pay was board and lodging."
+    },
