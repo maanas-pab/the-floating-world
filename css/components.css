@@ -627,3 +627,12 @@ input[type="range"]::-moz-range-thumb {
   overflow: hidden;
 }
 .map svg { width: 100%; height: auto; display: block; }
+
+.map .land { fill: #232019; stroke: #3b342a; stroke-width: 1.4; }
+.map .river {
+  fill: none;
+  stroke: var(--ai-soft);
+  stroke-width: 7;
+  stroke-linecap: round;
+  opacity: 0.85;
+}
