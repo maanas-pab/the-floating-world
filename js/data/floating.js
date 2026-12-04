@@ -13,3 +13,12 @@ TFW.data.floating = {
     coast: "M 0 470 C 140 455, 300 480, 430 505 C 540 526, 660 520, 800 498",
     roads: [
       "M 430 265 L 500 190 L 520 120",
+      "M 430 265 L 610 150",
+      "M 430 265 L 355 388",
+      "M 430 265 L 640 240"
+    ],
+    pois: [
+      {
+        id: "castle", x: 292, y: 292, r: 7, label: "Edo Castle", lp: "start", dx: -96, dy: 4,
+        jp: "江戸城", title: "Edo Castle",
+        text: "Seat of the Tokugawa shogun and anchor of the city: inside and around the walls lived hundreds of thousands of samurai — a captive market with no choice but to buy.",
