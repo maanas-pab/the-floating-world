@@ -22,3 +22,7 @@ TFW.data.economy = {
     ["1730", "the Dōjima rice exchange is chartered: the world's first futures market"],
     ["4,000 mon", "officially equal to 1 ryō of gold by 1700"],
     ["8,000", "residents packed into the Yoshiwara, the licensed quarter"],
+    ["1 monme", "3.75 g of silver — the merchant's unit of account in Osaka"],
+    ["1657", "the Great Meireki Fire destroys Edo — and rebuilds it taller"]
+  ],
+
