@@ -40,3 +40,12 @@ TFW.data.artmarket = {
     },
     {
       key: "paper", label: "Paper & pigments", pct: 18, color: "#5b7b8f",
+      detail: "Mino and Echizen washi, imported indigo, safflower red and shell white. Pigments were traded globally — indigo from Bengal via Dutch ships."
+    },
+    {
+      key: "print", label: "Printing", pct: 20, color: "#7d8a5a",
+      detail: "The printer's piece-rate across roughly 200 impressions per colour run — the most labour-intensive stage of production."
+    },
+    {
+      key: "artist", label: "Artist fee", pct: 13, color: "#c8402f",
+      detail: "The design fee paid to the artist's studio — often in advance, and often the smallest slice of a successful edition."
