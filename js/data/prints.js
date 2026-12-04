@@ -59,3 +59,12 @@ TFW.data.prints = [
     artist: "Utagawa Hiroshige",
     artistId: "hiroshige",
     year: "1857",
+    series: "One Hundred Famous Views of Edo",
+    publisher: "Uoya Eikichi",
+    price: "16–20 mon",
+    category: "landscape",
+    note: "From the last series Hiroshige published before his death in 1858. Late-Edo print runs were huge and prices fixed by ordinance — the mass market was already mature.",
+    credit: "Wikimedia Commons · public domain"
+  },
+  {
+    id: "kameido-plum",
