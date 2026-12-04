@@ -810,3 +810,12 @@ input[type="range"]::-moz-range-thumb {
 .gitem__price {
   position: absolute;
   top: -17px; right: 14px;
+  background: var(--shu);
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 12px;
+  border-radius: 3px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  transform: rotate(-3deg);
