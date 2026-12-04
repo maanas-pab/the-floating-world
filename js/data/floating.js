@@ -22,3 +22,12 @@ TFW.data.floating = {
         id: "castle", x: 292, y: 292, r: 7, label: "Edo Castle", lp: "start", dx: -96, dy: 4,
         jp: "江戸城", title: "Edo Castle",
         text: "Seat of the Tokugawa shogun and anchor of the city: inside and around the walls lived hundreds of thousands of samurai — a captive market with no choice but to buy.",
+        econ: "<b>Economic note:</b> samurai stipends arrived as rice domain by domain; Edo merchants converted them into cash, credit and profit."
+      },
+      {
+        id: "nihonbashi", x: 430, y: 265, r: 7, label: "Nihonbashi", lp: "start", dx: 14, dy: 6,
+        jp: "日本橋", title: "Nihonbashi — Bridge of Japan",
+        text: "Milestone of the five highways and the city's commercial heart. Rice brokers of the Kome Nakamachi traded domain stipends here; money-changers and dry-goods shops followed.",
+        econ: "<b>Economic note:</b> domain rice was sold through Nihonbashi brokers, turning samurai income into merchant liquidity."
+      },
+      {
