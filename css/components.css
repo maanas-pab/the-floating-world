@@ -828,3 +828,12 @@ input[type="range"]::-moz-range-thumb {
   border-top: 1px dashed var(--line-soft);
 }
 
+/* ---------- lightbox ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: rgba(9, 8, 6, 0.96);
+  display: grid;
+  place-items: center;
+  opacity: 0;
