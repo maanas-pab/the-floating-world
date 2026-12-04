@@ -708,3 +708,11 @@ input[type="range"]::-moz-range-thumb {
   padding: 13px 15px;
   background: rgba(194, 161, 75, 0.09);
   border-left: 3px solid var(--kin);
+  font-family: var(--sans);
+  font-size: 13.5px;
+  color: var(--paper-dim);
+}
+.mapcard__econ b { color: var(--kin); }
+.mapcard__anim { animation: cardIn 0.45s var(--ease); }
+@keyframes cardIn { from { opacity: 0; transform: translateY(14px); } }
+
