@@ -855,3 +855,12 @@ input[type="range"]::-moz-range-thumb {
 .lightbox__fig img {
   max-height: 66vh;
   width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(242, 236, 224, 0.16);
+}
+.lightbox__fig figcaption { text-align: center; color: var(--paper-dim); font-size: 15px; }
+.lightbox__fig figcaption b { display: block; font-size: 19px; color: var(--paper); margin-bottom: 5px; }
+.lightbox__close {
