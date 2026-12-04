@@ -555,3 +555,12 @@ input[type="range"]::-moz-range-thumb {
 }
 .budget__item button:hover { color: var(--shu-soft); }
 .budget__hint { font-family: var(--sans); font-size: 13px; color: var(--muted); }
+
+/* ---------- price grid ---------- */
+.pricegrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+.pricecard {
