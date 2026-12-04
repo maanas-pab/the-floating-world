@@ -14,3 +14,12 @@ TFW.data.prints = [
     artist: "Katsushika Hokusai",
     artistId: "hokusai",
     year: "c. 1831",
+    series: "Thirty-six Views of Mount Fuji",
+    publisher: "Nishimuraya Yohachi (Eijudō)",
+    price: "16–20 mon",
+    category: "landscape",
+    note: "Published around 1831 by Nishimuraya Yohachi as part of a commissioned landscape series — proof that a publisher could profit by betting on scenery instead of actors. A sheet cost about a bowl of soba.",
+    credit: "Wikimedia Commons · public domain"
+  },
+  {
+    id: "red-fuji",
