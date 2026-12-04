@@ -765,3 +765,12 @@ input[type="range"]::-moz-range-thumb {
   color: #fff;
 }
 
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+}
+.gitem {
+  position: relative;
+  background: #0e0c09;
+  border: 1px solid var(--line-soft);
