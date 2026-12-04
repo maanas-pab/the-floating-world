@@ -546,3 +546,12 @@ input[type="range"]::-moz-range-thumb {
   animation: rowIn 0.35s var(--ease);
 }
 @keyframes rowIn { from { opacity: 0; transform: translateX(-10px); } }
+.budget__item i { font-style: normal; font-size: 17px; }
+.budget__item .qty { color: var(--muted); font-size: 12.5px; }
+.budget__item .cost { color: var(--kin); font-weight: 700; min-width: 86px; text-align: right; }
+.budget__item button {
+  background: none; border: 0; color: var(--muted);
+  font-size: 15px; padding: 0 4px; transition: color 0.2s;
+}
+.budget__item button:hover { color: var(--shu-soft); }
+.budget__hint { font-family: var(--sans); font-size: 13px; color: var(--muted); }
