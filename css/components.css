@@ -447,3 +447,12 @@
   color: var(--paper-dim);
   margin-bottom: 8px;
 }
+.slider__label b { color: var(--kin); }
+input[type="range"] {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 4px;
+  background: linear-gradient(90deg, var(--shu) var(--p, 40%), rgba(242, 236, 224, 0.16) var(--p, 40%));
+  border-radius: 4px;
+  outline: none;
