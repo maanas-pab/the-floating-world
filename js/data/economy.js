@@ -26,3 +26,12 @@ TFW.data.economy = {
     ["1657", "the Great Meireki Fire destroys Edo — and rebuilds it taller"]
   ],
 
+  /*
+    Rice price at Osaka's Dojima market, silver monme per koku.
+    Indicative decadal series (first half 17th c: 20–30 monme;
+    later 18th–19th c: mostly 50–70, spiking in famine years).
+  */
+  rice: [
+    { year: 1610, price: 24, note: "Early Edo: peace returns, roads reopen" },
+    { year: 1630, price: 27, note: "Staple of the daimyo stipend system" },
+    { year: 1650, price: 31, note: "Before the Great Meireki Fire of 1657" },
