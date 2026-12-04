@@ -749,3 +749,12 @@ input[type="range"]::-moz-range-thumb {
 }
 .filter-btn {
   font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  background: rgba(30, 26, 21, 0.6);
+  border: 1px solid var(--line);
+  padding: 9px 18px;
+  border-radius: 999px;
+  transition: all 0.3s var(--ease);
+}
