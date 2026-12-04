@@ -492,3 +492,12 @@ input[type="range"]::-moz-range-thumb {
   font-family: var(--sans);
   font-size: clamp(26px, 3.4vw, 38px);
   line-height: 1.15;
+}
+.budget__verdict .ok { color: var(--matcha); }
+.budget__verdict .over { color: var(--shu-soft); }
+.budget__verdict span { font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.budget__meter {
+  height: 26px;
+  background: rgba(22, 19, 15, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 3px;
