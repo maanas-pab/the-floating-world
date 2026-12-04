@@ -645,3 +645,12 @@ input[type="range"]::-moz-range-thumb {
 }
 .map .district { fill: rgba(200, 64, 47, 0.16); stroke: rgba(200, 64, 47, 0.55); stroke-width: 1; }
 .map .castle { fill: rgba(194, 161, 75, 0.2); stroke: var(--kin); stroke-width: 1.6; }
+
+.map .poi { cursor: pointer; }
+.map .poi circle.ring {
+  fill: none;
+  stroke: var(--shu-soft);
+  stroke-width: 1.6;
+  opacity: 0;
+}
+.map .poi circle.core {
