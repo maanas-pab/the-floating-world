@@ -636,3 +636,12 @@ input[type="range"]::-moz-range-thumb {
   stroke-linecap: round;
   opacity: 0.85;
 }
+.map .moat { fill: none; stroke: #4a5b70; stroke-width: 3.5; opacity: 0.9; }
+.map .road {
+  fill: none;
+  stroke: rgba(194, 161, 75, 0.5);
+  stroke-width: 2;
+  stroke-dasharray: 6 6;
+}
+.map .district { fill: rgba(200, 64, 47, 0.16); stroke: rgba(200, 64, 47, 0.55); stroke-width: 1; }
+.map .castle { fill: rgba(194, 161, 75, 0.2); stroke: var(--kin); stroke-width: 1.6; }
