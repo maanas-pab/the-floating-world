@@ -31,3 +31,12 @@ TFW.data.artmarket = {
       pay: "Piece-rate — speed and consistency decided the wage"
     }
   ],
+
+  /* illustrative division of one edition: 200 sheets × 16 mon */
+  cost: [
+    {
+      key: "wood", label: "Blocks & carving", pct: 24, color: "#8a6d3b",
+      detail: "Cherry wood, the carver's fee and the key block plus one block per colour. A ten-block set for a full-colour print was the single biggest outlay."
+    },
+    {
+      key: "paper", label: "Paper & pigments", pct: 18, color: "#5b7b8f",
