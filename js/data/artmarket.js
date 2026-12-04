@@ -58,3 +58,7 @@ TFW.data.artmarket = {
       key: "profit", label: "Publisher profit", pct: 13, color: "#c2a14b",
       detail: "What made the hanmoto a merchant rather than a craftsman — and what paid for the next commission before a single sheet sold."
     }
+  ],
+
+  costCaption: "200 sheets × 16 mon = 3,200 mon gross · reconstructed illustration",
+
