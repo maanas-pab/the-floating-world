@@ -740,3 +740,12 @@ input[type="range"]::-moz-range-thumb {
 }
 .tidbits b { color: var(--paper); }
 
+/* ---------- gallery ---------- */
+.gallery__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.filter-btn {
+  font-family: var(--sans);
