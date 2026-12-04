@@ -40,3 +40,12 @@ TFW.data.floating = {
         id: "ryogoku", x: 620, y: 236, r: 7, label: "Ryōgoku", lp: "end", dx: -14, dy: -8,
         jp: "両国橋", title: "Ryōgoku Bridge",
         text: "A double-decked toll bridge built across the Sumida after the Great Fire of 1657, drawing fireworks, sumo tournaments, hawkers and ferry traffic.",
+        econ: "<b>Economic note:</b> bridge tolls, boat hire and food stalls made the river corridor one of the city's leisure spending strips."
+      },
+      {
+        id: "asakusa", x: 606, y: 132, r: 7, label: "Asakusa", lp: "end", dx: -14, dy: 4,
+        jp: "浅草", title: "Asakusa & Sensō-ji",
+        text: "The temple district: pilgrims, souvenir stalls, street performers and the annual Sanja festival. Asakusa was the people's playground.",
+        econ: "<b>Economic note:</b> temple fairs (enbu) were licensed markets — devotion and commerce shared the same square."
+      },
+      {
