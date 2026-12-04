@@ -32,3 +32,12 @@ TFW.data.costofliving = {
       id: "samurai", name: "Samurai, 100 koku", jp: "侍",
       wage: 2900, period: "month", range: "≈ net cash per month",
       note: "The stipend looked grand in rice; after agents' fees, retainers and official duties, disposable cash often matched a shop clerk's. Many lived on credit from merchants."
+    }
+  ],
+
+  /* the basket — every item is clickable into the calculator */
+  goods: [
+    { id: "soba",     icon: "🍜", name: "Bowl of soba",        mon: 16,  era: "late Edo", qty: 1,
+      note: "The benchmark price of pleasure: one print cost the same." },
+    { id: "sushi",    icon: "🍣", name: "Piece of sushi",      mon: 9,   era: "late Edo", qty: 2,
+      note: "Nigiri sold at river stalls — fast food of the floating world." },
