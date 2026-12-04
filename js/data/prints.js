@@ -50,3 +50,12 @@ TFW.data.prints = [
     category: "landscape",
     note: "Hakone was a toll gate on the Tōkaidō — a checkpoint print about a checkpoint. Landscape booms tracked the travel boom of the early nineteenth century.",
     credit: "MET · CC0"
+  },
+  {
+    id: "shower-ohashi",
+    img: "assets/img/shower-ohashi.jpg",
+    title: "Sudden Shower over Shin-Ōhashi Bridge",
+    jp: "大はしあたけの夕立",
+    artist: "Utagawa Hiroshige",
+    artistId: "hiroshige",
+    year: "1857",
