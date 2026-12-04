@@ -49,3 +49,12 @@ TFW.data.artmarket = {
     {
       key: "artist", label: "Artist fee", pct: 13, color: "#c8402f",
       detail: "The design fee paid to the artist's studio — often in advance, and often the smallest slice of a successful edition."
+    },
+    {
+      key: "shop", label: "Shop, tax & overhead", pct: 12, color: "#9a8f7a",
+      detail: "Nihonbashi rent, licence fees, the machibure price ordinance of 1795 (capping new nishiki-e at 16 mon), and unsold stock."
+    },
+    {
+      key: "profit", label: "Publisher profit", pct: 13, color: "#c2a14b",
+      detail: "What made the hanmoto a merchant rather than a craftsman — and what paid for the next commission before a single sheet sold."
+    }
