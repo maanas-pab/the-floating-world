@@ -49,3 +49,12 @@ TFW.data.floating = {
         econ: "<b>Economic note:</b> temple fairs (enbu) were licensed markets — devotion and commerce shared the same square."
       },
       {
+        id: "zooji", x: 352, y: 415, r: 7, label: "Zōjō-ji", lp: "start", dx: -10, dy: 18,
+        jp: "増上寺", title: "Zōjō-ji",
+        text: "The Tokugawa family temple in Shiba, where daimyo procession routes began and ended, and where the city came for its great festival floats.",
+        econ: "<b>Economic note:</b> daimyo processions (sankinkōtai) were mandated travel — a stimulus package flowing into Edo's inns and stables."
+      },
+      {
+        id: "tsukuda", x: 548, y: 352, r: 6, label: "Tsukudajima", lp: "end", dx: -14, dy: 4,
+        jp: "佃島", title: "Tsukudajima",
+        text: "An island fishing village whose fishermen supplied the capital with sea product; their preserves — tsukudani — became a national staple.",
