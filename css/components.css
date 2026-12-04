@@ -438,3 +438,12 @@
 .job small { display: block; font-size: 11.5px; color: var(--muted); }
 .job .num { color: var(--kin); font-size: 14px; white-space: nowrap; }
 
+.slider { margin-top: 20px; }
+.slider__label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--paper-dim);
+  margin-bottom: 8px;
+}
