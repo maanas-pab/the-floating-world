@@ -654,3 +654,12 @@ input[type="range"]::-moz-range-thumb {
   opacity: 0;
 }
 .map .poi circle.core {
+  fill: var(--shu);
+  stroke: var(--paper);
+  stroke-width: 1.6;
+  transition: r 0.25s var(--ease), fill 0.25s;
+}
+.map .poi text {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  fill: var(--paper);
