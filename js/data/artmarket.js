@@ -62,3 +62,12 @@ TFW.data.artmarket = {
 
   costCaption: "200 sheets × 16 mon = 3,200 mon gross · reconstructed illustration",
 
+  /* lifespans & active years of the great designers */
+  artists: [
+    { name: "Utagawa Toyokuni I", born: 1769, died: 1825, active: [1790, 1825] },
+    { name: "Kitagawa Utamaro", born: 1753, died: 1806, active: [1790, 1804] },
+    { name: "Tōshūsai Sharaku", born: 1763, died: 1806, active: [1794, 1795] },
+    { name: "Katsushika Hokusai", born: 1760, died: 1849, active: [1798, 1849] },
+    { name: "Utagawa Kuniyoshi", born: 1798, died: 1861, active: [1825, 1861] },
+    { name: "Utagawa Hiroshige", born: 1797, died: 1858, active: [1830, 1858] },
+    { name: "Utagawa Kunisada", born: 1826, died: 1865, active: [1842, 1865] }
