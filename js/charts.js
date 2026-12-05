@@ -169,3 +169,8 @@ window.TFW = window.TFW || {};
       }, svg);
       rect.style.transformBox = "view-box";
 
+      const val = el("text", {
+        class: "bar-value", x: x + barW / 2, y: y - 9, "text-anchor": "middle"
+      }, svg);
+      val.textContent = d.value >= 1000 ? (d.value / 1000) + "M" : d.value + "k";
+
