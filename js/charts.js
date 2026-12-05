@@ -88,3 +88,9 @@ window.TFW = window.TFW || {};
     const len = line.getTotalLength ? line.getTotalLength() : 2000;
     line.style.setProperty("--len", len);
 
+    /* dots */
+    const dots = el("g", {}, svg);
+    data.forEach((d) => {
+      el("circle", { class: "chart__dot", cx: X(d.year), cy: Y(d.price), r: 4 }, dots);
+    });
+
