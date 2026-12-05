@@ -111,3 +111,6 @@ TFW.data.floating = {
       icon: "🧧",
       b: "New Year, new everything.",
       p: "By the twelfth month every household ordered fresh cloth, decorations and prints — the retail peak of the Edo year."
+    }
+  ]
+};
