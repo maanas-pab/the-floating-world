@@ -91,3 +91,8 @@ window.TFW = window.TFW || {};
     entries.forEach((e) => {
       if (!e.isIntersecting) return;
       const id = e.target.id;
+      navLinks.forEach((a) => a.classList.toggle("is-active", a.dataset.nav === id));
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  document.querySelectorAll("section.room").forEach((s) => spy.observe(s));
+
