@@ -161,3 +161,11 @@ window.TFW = window.TFW || {};
       const x = pad.l + i * bw + (bw - barW) / 2;
       const y = pad.t + ih - h;
 
+      const rect = el("rect", {
+        class: "bar" + (d.hl ? " bar--hl" : ""),
+        x, y, width: barW, height: Math.max(h, 2),
+        rx: 2,
+        style: `transition-delay:${i * 90}ms; transform-origin:${x + barW / 2}px ${pad.t + ih}px`
+      }, svg);
+      rect.style.transformBox = "view-box";
+
