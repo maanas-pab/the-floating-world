@@ -149,3 +149,12 @@ TFW.data.prints = [
     artist: "Kitagawa Utamaro",
     artistId: "utamaro",
     year: "c. 1790s",
+    series: "Women of the Pleasure Quarter",
+    publisher: "—",
+    price: "≈ 16 mon",
+    category: "beauty",
+    note: "Utamaro's close-up portraits (ōkubi-e) were premium products of the 1790s boom — and the target of the 1795 price ordinance that capped new colour prints at 16 mon.",
+    credit: "Wikimedia Commons · public domain"
+  }
+];
+
