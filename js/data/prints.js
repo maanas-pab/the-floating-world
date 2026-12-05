@@ -131,3 +131,12 @@ TFW.data.prints = [
     img: "assets/img/yoshiwara.jpg",
     title: "The Courtesan Hanaōgi of the Ōgiya",
     jp: "扇屋内花扇図",
+    artist: "Kitagawa Utamaro",
+    artistId: "utamaro",
+    year: "c. 1790s",
+    series: "Courtesan Portraits",
+    publisher: "—",
+    price: "≈ 16 mon",
+    category: "beauty",
+    note: "Courtesan portraiture was fashion journalism: the Yoshiwara dictated silhouette, fabric and colour, and prints spread it to every ward of the city overnight.",
+    credit: "MET · CC0"
