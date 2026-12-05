@@ -58,3 +58,9 @@ window.TFW = window.TFW || {};
   const links = document.querySelector(".site-nav__links");
   let lastY = 0;
 
+  function onScroll() {
+    const y = window.scrollY;
+    nav.classList.toggle("is-visible", y > 260);
+    nav.classList.toggle("is-solid", y > 260);
+    lastY = y;
+
