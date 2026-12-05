@@ -115,3 +115,12 @@ window.TFW = window.TFW || {};
       cursor.setAttribute("x2", bx);
       cursor.style.opacity = 1;
 
+      const label = `${best.year} · ${best.price} monme / koku`;
+      const tw = label.length * 7.2 + 18;
+      const rx = Math.min(Math.max(bx - tw / 2, pad.l), W - pad.r - tw);
+      readBg.setAttribute("x", rx);
+      readBg.setAttribute("width", tw);
+      readBg.setAttribute("opacity", 1);
+      readout.setAttribute("x", rx + tw / 2);
+      readout.setAttribute("text-anchor", "middle");
+      readout.setAttribute("opacity", 1);
