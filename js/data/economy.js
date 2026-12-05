@@ -76,3 +76,12 @@ TFW.data.economy = {
         units: ["mon (文)", "kanmon (貫文)"],
         note: "The people's unit. Cast coins with a square hole — 1,000 mon = 1 kanmon."
       }
+    ],
+    /* official / market rates between units */
+    rates: {
+      "ryō→bu": 4, "bu→ryō": 1 / 4,
+      "ryō→shu": 16, "shu→ryō": 1 / 16,
+      "ryō→monme": 60, "monme→ryō": 1 / 60,
+      "ryō→mon": 4000, "mon→ryō": 1 / 4000,
+      "monme→mon": 67, "mon→monme": 1 / 67
+    },
