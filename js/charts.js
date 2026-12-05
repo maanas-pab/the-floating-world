@@ -70,3 +70,12 @@ window.TFW = window.TFW || {};
       el("circle", { cx: X(m.year), cy: pad.t - 6, r: 3.5 }, markers);
       const label = el("text", { x: X(m.year), y: pad.t - 14, "text-anchor": "middle" }, markers);
       label.textContent = m.label;
+    });
+
+    /* area + line */
+    let path = `M ${X(xs[0])} ${Y(ys[0])}`;
+    for (let i = 1; i < data.length; i++) {
+      const px = X(xs[i - 1]), py = Y(ys[i - 1]);
+      const cx = X(xs[i]), cy = Y(ys[i]);
+      const mx = (px + cx) / 2;
+      path += ` C ${mx} ${py}, ${mx} ${cy}, ${cx} ${cy}`;
