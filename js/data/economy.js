@@ -103,3 +103,8 @@ TFW.data.economy = {
     { name: "Nagoya", value: 100 },
     { name: "Kanazawa", value: 100 },
     { name: "Sakai", value: 50 },
+    { name: "Nagasaki", value: 50 },
+    { name: "Sendai", value: 45 },
+    { name: "Kagoshima", value: 40 }
+  ]
+};
