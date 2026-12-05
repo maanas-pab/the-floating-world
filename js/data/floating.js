@@ -84,3 +84,12 @@ TFW.data.floating = {
     { name: "Night at an inn", value: 200 },
     { name: "Haircut & shave", value: 32 }
   ],
+
+  /* consumer-culture tidbits */
+  tidbits: [
+    {
+      icon: "👘",
+      b: "Fashion changed twice a year.",
+      p: "Kimono patterns followed the theatre and the courtesans; dressmakers in the Yoshiwara set trends that townswomen copied in cotton."
+    },
+    {
