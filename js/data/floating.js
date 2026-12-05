@@ -102,3 +102,12 @@ TFW.data.floating = {
       b: "Guidebooks were bestsellers.",
       p: "Map books and travel guides (meisho-zue) sold in the tens of thousands — the print trade fed a tourism boom."
     },
+    {
+      icon: "🚫",
+      b: "Luxury bans failed.",
+      p: "Sumptuary edicts of the Tenpō era (1840s) capped fabric, prices and ceremony — consumption simply went underground."
+    },
+    {
+      icon: "🧧",
+      b: "New Year, new everything.",
+      p: "By the twelfth month every household ordered fresh cloth, decorations and prints — the retail peak of the Edo year."
