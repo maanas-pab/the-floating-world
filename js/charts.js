@@ -174,3 +174,7 @@ window.TFW = window.TFW || {};
       }, svg);
       val.textContent = d.value >= 1000 ? (d.value / 1000) + "M" : d.value + "k";
 
+      const lab = el("text", { x: x + barW / 2, y: H - pad.b + 20, "text-anchor": "middle" }, svg);
+      lab.textContent = d.name;
+    });
+
