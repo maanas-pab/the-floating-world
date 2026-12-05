@@ -86,3 +86,12 @@ TFW.data.prints = [
     img: "assets/img/nihonbashi.jpg",
     title: "The Street near Nihonbashi",
     jp: "日本橋通り",
+    artist: "Utagawa Hiroshige",
+    artistId: "hiroshige",
+    year: "c. 1856–58",
+    series: "One Hundred Famous Views of Edo",
+    publisher: "Uoya Eikichi",
+    price: "16–20 mon",
+    category: "cityscape",
+    note: "A shopping street beside the zero-point of Japan's five highways, where the rice brokers sat. Prints of Nihonbashi sold as civic pride — the city advertising its own wealth to itself.",
+    credit: "Wikimedia Commons · public domain"
