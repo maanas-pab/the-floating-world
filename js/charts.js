@@ -153,3 +153,11 @@ window.TFW = window.TFW || {};
     const bw = iw / data.length;
     const barW = Math.min(bw * 0.6, 74);
 
+    host.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "bar chart" }, host);
+
+    data.forEach((d, i) => {
+      const h = (d.value / max) * ih;
+      const x = pad.l + i * bw + (bw - barW) / 2;
+      const y = pad.t + ih - h;
+
