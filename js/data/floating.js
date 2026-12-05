@@ -75,3 +75,12 @@ TFW.data.floating = {
     ]
   },
 
+  /* night-time spending, late Edo (mon) */
+  night: [
+    { name: "Public bath", value: 8 },
+    { name: "Standing kabuki", value: 10 },
+    { name: "Bowl of soba", value: 16 },
+    { name: "Box seat, kabuki", value: 110 },
+    { name: "Night at an inn", value: 200 },
+    { name: "Haircut & shave", value: 32 }
+  ],
