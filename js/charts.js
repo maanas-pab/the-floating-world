@@ -110,3 +110,8 @@ window.TFW = window.TFW || {};
       let best = data[0];
       data.forEach((d) => { if (Math.abs(d.year - year) < Math.abs(best.year - year)) best = d; });
 
+      const bx = X(best.year);
+      cursor.setAttribute("x1", bx);
+      cursor.setAttribute("x2", bx);
+      cursor.style.opacity = 1;
+
