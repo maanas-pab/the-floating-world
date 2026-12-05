@@ -52,3 +52,9 @@ window.TFW = window.TFW || {};
     document.querySelectorAll(".chart, .map").forEach((n) => io.observe(n));
   }
 
+  /* ---------- navigation ---------- */
+  const nav = document.getElementById("siteNav");
+  const toggle = document.getElementById("navToggle");
+  const links = document.querySelector(".site-nav__links");
+  let lastY = 0;
+
