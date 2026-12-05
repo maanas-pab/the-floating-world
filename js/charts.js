@@ -61,3 +61,12 @@ window.TFW = window.TFW || {};
       lastLabelX = X(d.year);
       const t = el("text", { x: X(d.year), y: H - pad.b + 22, "text-anchor": "middle" }, axis);
       t.textContent = d.year;
+    });
+
+    /* event markers */
+    const markers = el("g", { class: "chart__marker" }, svg);
+    (opts.markers || []).forEach((m) => {
+      el("line", { x1: X(m.year), x2: X(m.year), y1: pad.t, y2: H - pad.b }, markers);
+      el("circle", { cx: X(m.year), cy: pad.t - 6, r: 3.5 }, markers);
+      const label = el("text", { x: X(m.year), y: pad.t - 14, "text-anchor": "middle" }, markers);
+      label.textContent = m.label;
