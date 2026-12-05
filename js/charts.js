@@ -124,3 +124,12 @@ window.TFW = window.TFW || {};
       readout.setAttribute("x", rx + tw / 2);
       readout.setAttribute("text-anchor", "middle");
       readout.setAttribute("opacity", 1);
+      readout.textContent = label;
+
+      if (opts.onHover) opts.onHover(best);
+    }
+    svg.addEventListener("mousemove", move);
+    svg.addEventListener("touchmove", move, { passive: true });
+    svg.addEventListener("mouseleave", () => {
+      cursor.style.opacity = 0;
+      readBg.setAttribute("opacity", 0);
