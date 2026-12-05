@@ -72,3 +72,5 @@ TFW.data.costofliving = {
     nagaya: { name: "Nagaya tenement, month", mon: 750, note: "500–1,000 mon for a 4½-mat room" }
   },
 
+  defaults: { job: "laborer", days: 18, qty: { soba: 8, sushi: 6, bath: 12, sake: 6, haircut: 1, rice: 5, print: 3, kabuki: 3, kiseru: 15, nagaya: 1 } }
+};
