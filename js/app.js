@@ -25,3 +25,12 @@ window.TFW = window.TFW || {};
     observeDraws();
   }
 
+  /* ---------- reveal on scroll ---------- */
+  function observeReveals() {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add("in");
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.14, rootMargin: "0px 0px -6% 0px" });
