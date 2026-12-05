@@ -140,3 +140,12 @@ TFW.data.prints = [
     category: "beauty",
     note: "Courtesan portraiture was fashion journalism: the Yoshiwara dictated silhouette, fabric and colour, and prints spread it to every ward of the city overnight.",
     credit: "MET · CC0"
+  },
+  {
+    id: "utamaro-beauty",
+    img: "assets/img/utamaro-beauty.jpg",
+    title: "A Tea-house Waitress",
+    jp: "茶屋の女",
+    artist: "Kitagawa Utamaro",
+    artistId: "utamaro",
+    year: "c. 1790s",
