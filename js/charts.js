@@ -17,3 +17,12 @@ window.TFW = window.TFW || {};
     return Math.round(n).toLocaleString("en-US");
   }
 
+  /* -------------------------------------------------------
+     Animated line chart (rice prices)
+     ------------------------------------------------------- */
+  function lineChart(host, opts) {
+    const data = opts.data;
+    const W = 760, H = 320;
+    const pad = { t: 30, r: 18, b: 38, l: 52 };
+    const iw = W - pad.l - pad.r;
+    const ih = H - pad.t - pad.b;
