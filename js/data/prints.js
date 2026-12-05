@@ -77,3 +77,12 @@ TFW.data.prints = [
     series: "One Hundred Famous Views of Edo",
     publisher: "Uoya Eikichi",
     price: "16–20 mon",
+    category: "landscape",
+    note: "A view of a ticketed garden outing — leisure commerce inside a leisure print. Van Gogh copied this sheet in oil, evidence of the trade that began after Japan's ports opened.",
+    credit: "Rijksmuseum · public domain"
+  },
+  {
+    id: "nihonbashi",
+    img: "assets/img/nihonbashi.jpg",
+    title: "The Street near Nihonbashi",
+    jp: "日本橋通り",
