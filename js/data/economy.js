@@ -94,3 +94,12 @@ TFW.data.economy = {
     ],
     yenPerMon: 25 /* crude modern yardstick: 1 mon ≈ ¥25 */
   },
+
+  /* city populations, c. 1700 (thousands) */
+  cities: [
+    { name: "Edo", value: 1000, hl: true },
+    { name: "Osaka", value: 380 },
+    { name: "Kyoto", value: 350 },
+    { name: "Nagoya", value: 100 },
+    { name: "Kanazawa", value: 100 },
+    { name: "Sakai", value: 50 },
