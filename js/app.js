@@ -39,3 +39,12 @@ window.TFW = window.TFW || {};
     document.querySelectorAll(".room__head").forEach((n) => io.observe(n));
   }
 
+  /* ---------- chart / map draw-in ---------- */
+  function observeDraws() {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add("is-in");
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.3 });
