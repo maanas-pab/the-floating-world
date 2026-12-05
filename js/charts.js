@@ -102,3 +102,11 @@ window.TFW = window.TFW || {};
     }, svg);
     const readout = el("text", { class: "chart__readout", x: 0, y: pad.t + 13, opacity: 0 }, svg);
 
+    function move(evt) {
+      const rect = svg.getBoundingClientRect();
+      const px = ((evt.touches ? evt.touches[0].clientX : evt.clientX) - rect.left) / rect.width * W;
+      if (px < pad.l || px > W - pad.r) return;
+      const year = x0 + ((px - pad.l) / iw) * (x1 - x0);
+      let best = data[0];
+      data.forEach((d) => { if (Math.abs(d.year - year) < Math.abs(best.year - year)) best = d; });
+
