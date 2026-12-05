@@ -32,3 +32,9 @@ window.TFW = window.TFW || {};
     const x0 = Math.min(...xs), x1 = Math.max(...xs);
     const y1 = Math.max(...ys) * 1.12;
 
+    const X = (v) => pad.l + ((v - x0) / (x1 - x0)) * iw;
+    const Y = (v) => pad.t + ih - (v / y1) * ih;
+
+    host.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "chart" }, host);
+
