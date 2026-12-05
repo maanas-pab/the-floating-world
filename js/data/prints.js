@@ -68,3 +68,12 @@ TFW.data.prints = [
   },
   {
     id: "kameido-plum",
+    img: "assets/img/kameido-plum.jpg",
+    title: "Plum Park in Kameido",
+    jp: "亀戸梅屋舗",
+    artist: "Utagawa Hiroshige",
+    artistId: "hiroshige",
+    year: "1857",
+    series: "One Hundred Famous Views of Edo",
+    publisher: "Uoya Eikichi",
+    price: "16–20 mon",
