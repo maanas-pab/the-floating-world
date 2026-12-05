@@ -48,3 +48,7 @@ window.TFW = window.TFW || {};
         io.unobserve(e.target);
       });
     }, { threshold: 0.3 });
+
+    document.querySelectorAll(".chart, .map").forEach((n) => io.observe(n));
+  }
+
