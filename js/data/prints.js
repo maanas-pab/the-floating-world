@@ -113,3 +113,12 @@ TFW.data.prints = [
   },
   {
     id: "kabuki-baiko",
+    img: "assets/img/kabuki-baiko.jpg",
+    title: "Actor Album Sheet",
+    jp: "俳優画帖",
+    artist: "Utagawa Kunisada",
+    artistId: "kunisada",
+    year: "mid-19th c.",
+    series: "Actor Portraits",
+    publisher: "—",
+    price: "16 mon",
