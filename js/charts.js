@@ -26,3 +26,9 @@ window.TFW = window.TFW || {};
     const pad = { t: 30, r: 18, b: 38, l: 52 };
     const iw = W - pad.l - pad.r;
     const ih = H - pad.t - pad.b;
+
+    const xs = data.map((d) => d.year);
+    const ys = data.map((d) => d.price);
+    const x0 = Math.min(...xs), x1 = Math.max(...xs);
+    const y1 = Math.max(...ys) * 1.12;
+
