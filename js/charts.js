@@ -94,3 +94,11 @@ window.TFW = window.TFW || {};
       el("circle", { class: "chart__dot", cx: X(d.year), cy: Y(d.price), r: 4 }, dots);
     });
 
+    /* hover cursor */
+    const cursor = el("line", { class: "chart__cursor", x1: 0, x2: 0, y1: pad.t, y2: H - pad.b }, svg);
+    const readBg = el("rect", {
+      x: 0, y: pad.t - 4, width: 168, height: 24, rx: 3,
+      fill: "#16130f", stroke: "rgba(242,236,224,0.25)", opacity: 0
+    }, svg);
+    const readout = el("text", { class: "chart__readout", x: 0, y: pad.t + 13, opacity: 0 }, svg);
+
