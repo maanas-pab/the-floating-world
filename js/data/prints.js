@@ -95,3 +95,12 @@ TFW.data.prints = [
     category: "cityscape",
     note: "A shopping street beside the zero-point of Japan's five highways, where the rice brokers sat. Prints of Nihonbashi sold as civic pride — the city advertising its own wealth to itself.",
     credit: "Wikimedia Commons · public domain"
+  },
+  {
+    id: "sharaku-actor",
+    img: "assets/img/sharaku-actor.jpg",
+    title: "Ōtani Oniji III as Yakko Edobei",
+    jp: "大谷鬼次の下僕江戸兵衛",
+    artist: "Tōshūsai Sharaku",
+    artistId: "sharaku",
+    year: "1794",
