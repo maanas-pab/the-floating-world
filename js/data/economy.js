@@ -67,3 +67,12 @@ TFW.data.economy = {
         note: "The samurai's unit. Koban coins struck for domain accounts in Edo."
       },
       {
+        id: "silver", kanji: "銀", name: "Silver", unit: "monme",
+        units: ["monme (匁)", "fun (分)", "rin (厘)"],
+        note: "The merchant's unit. Weighed by the gram in Osaka's counting houses."
+      },
+      {
+        id: "copper", kanji: "銅", name: "Copper", unit: "mon",
+        units: ["mon (文)", "kanmon (貫文)"],
+        note: "The people's unit. Cast coins with a square hole — 1,000 mon = 1 kanmon."
+      }
