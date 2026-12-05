@@ -122,3 +122,12 @@ TFW.data.prints = [
     series: "Actor Portraits",
     publisher: "—",
     price: "16 mon",
+    category: "actor",
+    note: "Actor prints were the pop posters of their day — until the Tenpō reforms of 1842 banned likenesses of living actors. Publishers kept selling them under thinly veiled names.",
+    credit: "National Diet Library · public domain"
+  },
+  {
+    id: "yoshiwara",
+    img: "assets/img/yoshiwara.jpg",
+    title: "The Courtesan Hanaōgi of the Ōgiya",
+    jp: "扇屋内花扇図",
