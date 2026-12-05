@@ -80,3 +80,12 @@ TFW.data.artmarket = {
     },
     {
       b: "≈ 200 impressions",
+      p: "How many sheets a set of cherry-wood blocks could pull before the lines softened; then the blocks were re-cut or scrapped."
+    },
+    {
+      b: "10+ blocks per colour",
+      p: "A nishiki-e ('brocade picture') needed a key block plus one block for every colour, registered by kentō notches."
+    },
+    {
+      b: "Censorship as regulation",
+      p: "The Tenpō reforms of 1842 banned actor and courtesan portraits — proof that the print market was worth regulating."
