@@ -34,3 +34,8 @@ window.TFW = window.TFW || {};
         io.unobserve(e.target);
       });
     }, { threshold: 0.14, rootMargin: "0px 0px -6% 0px" });
+
+    document.querySelectorAll(".reveal").forEach((n) => io.observe(n));
+    document.querySelectorAll(".room__head").forEach((n) => io.observe(n));
+  }
+
