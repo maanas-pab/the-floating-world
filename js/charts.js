@@ -12,3 +12,8 @@ window.TFW = window.TFW || {};
     if (parent) parent.appendChild(node);
     return node;
   }
+
+  function fmt(n) {
+    return Math.round(n).toLocaleString("en-US");
+  }
+
