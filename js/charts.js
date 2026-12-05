@@ -79,3 +79,12 @@ window.TFW = window.TFW || {};
       const cx = X(xs[i]), cy = Y(ys[i]);
       const mx = (px + cx) / 2;
       path += ` C ${mx} ${py}, ${mx} ${cy}, ${cx} ${cy}`;
+    }
+    const area = el("path", {
+      class: "chart__area",
+      d: `${path} L ${X(xs[xs.length - 1])} ${Y(0)} L ${X(xs[0])} ${Y(0)} Z`
+    }, svg);
+    const line = el("path", { class: "chart__line", d: path }, svg);
+    const len = line.getTotalLength ? line.getTotalLength() : 2000;
+    line.style.setProperty("--len", len);
+
