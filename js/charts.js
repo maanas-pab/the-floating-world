@@ -43,3 +43,12 @@ window.TFW = window.TFW || {};
     el("stop", { offset: "0%", "stop-color": "#c8402f", "stop-opacity": 0.42 }, grad);
     el("stop", { offset: "100%", "stop-color": "#c8402f", "stop-opacity": 0.02 }, grad);
 
+    /* grid + y labels */
+    const grid = el("g", { class: "chart__grid" }, svg);
+    const axis = el("g", { class: "chart__axis" }, svg);
+    const ticks = 4;
+    for (let i = 0; i <= ticks; i++) {
+      const v = (y1 / ticks) * i;
+      el("line", { x1: pad.l, x2: W - pad.r, y1: Y(v), y2: Y(v) }, grid);
+      const t = el("text", { x: pad.l - 10, y: Y(v) + 4, "text-anchor": "end" }, axis);
+      t.textContent = fmt(v);
