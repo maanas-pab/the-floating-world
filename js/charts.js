@@ -52,3 +52,12 @@ window.TFW = window.TFW || {};
       el("line", { x1: pad.l, x2: W - pad.r, y1: Y(v), y2: Y(v) }, grid);
       const t = el("text", { x: pad.l - 10, y: Y(v) + 4, "text-anchor": "end" }, axis);
       t.textContent = fmt(v);
+    }
+    /* x labels */
+    let lastLabelX = -Infinity;
+    data.forEach((d, i) => {
+      const show = (i % 3 === 0 || i === data.length - 1) && X(d.year) - lastLabelX > 54;
+      if (!show) return;
+      lastLabelX = X(d.year);
+      const t = el("text", { x: X(d.year), y: H - pad.b + 22, "text-anchor": "middle" }, axis);
+      t.textContent = d.year;
