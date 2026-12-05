@@ -67,3 +67,8 @@ TFW.data.costofliving = {
       note: "A full outfit's cloth; cheaper cotton transformed commoner fashion." }
   ],
 
+  /* rent & fixed costs (monthly) */
+  rent: {
+    nagaya: { name: "Nagaya tenement, month", mon: 750, note: "500–1,000 mon for a 4½-mat room" }
+  },
+
