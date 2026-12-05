@@ -71,3 +71,12 @@ TFW.data.artmarket = {
     { name: "Utagawa Kuniyoshi", born: 1798, died: 1861, active: [1825, 1861] },
     { name: "Utagawa Hiroshige", born: 1797, died: 1858, active: [1830, 1858] },
     { name: "Utagawa Kunisada", born: 1826, died: 1865, active: [1842, 1865] }
+  ],
+
+  facts: [
+    {
+      b: "16 mon for a masterpiece",
+      p: "The Kansei ordinance of 1795 capped new full-colour prints at 16 mon — a bowl of soba's price, fixed by city law."
+    },
+    {
+      b: "≈ 200 impressions",
