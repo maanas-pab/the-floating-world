@@ -82,3 +82,12 @@ window.TFW = window.TFW || {};
     if (e.target.closest("a")) {
       links.classList.remove("is-open");
       toggle.classList.remove("is-open");
+    }
+  });
+
+  /* active section highlighting */
+  const navLinks = Array.from(document.querySelectorAll("[data-nav]"));
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const id = e.target.id;
