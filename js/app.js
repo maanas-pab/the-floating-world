@@ -12,3 +12,12 @@ window.TFW = window.TFW || {};
   /* safety: never trap the page behind the loader */
   setTimeout(() => loader.classList.add("is-done"), 3500);
 
+  /* ---------- boot sections ---------- */
+  function boot() {
+    Object.keys(TFW.sections).forEach((name) => {
+      try {
+        TFW.sections[name]();
+      } catch (err) {
+        console.error(`[TFW] section "${name}" failed:`, err);
+      }
+    });
