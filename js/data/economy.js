@@ -85,3 +85,12 @@ TFW.data.economy = {
       "ryō→mon": 4000, "mon→ryō": 1 / 4000,
       "monme→mon": 67, "mon→monme": 1 / 67
     },
+    /* era presets: 1 ryō expressed in copper mon */
+    eras: [
+      { year: 1700, label: "c. 1700 · Genroku", perRyo: 4000 },
+      { year: 1780, label: "c. 1780 · Tenmei", perRyo: 5000 },
+      { year: 1842, label: "c. 1842 · Tenpō", perRyo: 6500 },
+      { year: 1866, label: "c. 1866 · Bakumatsu", perRyo: 7000 }
+    ],
+    yenPerMon: 25 /* crude modern yardstick: 1 mon ≈ ¥25 */
+  },
