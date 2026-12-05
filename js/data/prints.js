@@ -104,3 +104,12 @@ TFW.data.prints = [
     artist: "Tōshūsai Sharaku",
     artistId: "sharaku",
     year: "1794",
+    series: "Kabuki Actor Prints",
+    publisher: "Tsutaya Jūzaburō",
+    price: "≈ 16 mon",
+    category: "actor",
+    note: "Issued by the great publisher Tsutaya Jūzaburō in 1794; Sharaku's entire output — around 140 designs — appeared within ten months, then he vanished from record. Star-driven, season-driven merchandising.",
+    credit: "Wikimedia Commons · public domain"
+  },
+  {
+    id: "kabuki-baiko",
