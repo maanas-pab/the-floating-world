@@ -21,3 +21,7 @@ window.TFW = window.TFW || {};
         console.error(`[TFW] section "${name}" failed:`, err);
       }
     });
+    observeReveals();
+    observeDraws();
+  }
+
