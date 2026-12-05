@@ -158,3 +158,10 @@ TFW.data.prints = [
   }
 ];
 
+TFW.data.prints.categories = [
+  { id: "all", label: "All works" },
+  { id: "landscape", label: "Landscapes" },
+  { id: "actor", label: "Actors" },
+  { id: "beauty", label: "Beauties" },
+  { id: "cityscape", label: "City views" }
+];
