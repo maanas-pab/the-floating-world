@@ -93,3 +93,12 @@ TFW.data.floating = {
       p: "Kimono patterns followed the theatre and the courtesans; dressmakers in the Yoshiwara set trends that townswomen copied in cotton."
     },
     {
+      icon: "🎆",
+      b: "Summer nights belonged to the river.",
+      p: "Ryōgoku fireworks, all-night riverfront dining and futon rentals turned warm evenings into a spending season."
+    },
+    {
+      icon: "📜",
+      b: "Guidebooks were bestsellers.",
+      p: "Map books and travel guides (meisho-zue) sold in the tens of thousands — the print trade fed a tourism boom."
+    },
