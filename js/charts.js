@@ -146,3 +146,10 @@ window.TFW = window.TFW || {};
   function barChart(host, opts) {
     const data = opts.data;
     const W = 760, H = 300;
+    const pad = { t: 34, r: 12, b: 34, l: 12 };
+    const iw = W - pad.l - pad.r;
+    const ih = H - pad.t - pad.b;
+    const max = Math.max(...data.map((d) => d.value)) * 1.1;
+    const bw = iw / data.length;
+    const barW = Math.min(bw * 0.6, 74);
+
