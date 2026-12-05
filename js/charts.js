@@ -133,3 +133,7 @@ window.TFW = window.TFW || {};
     svg.addEventListener("mouseleave", () => {
       cursor.style.opacity = 0;
       readBg.setAttribute("opacity", 0);
+      readout.setAttribute("opacity", 0);
+      if (opts.onLeave) opts.onLeave();
+    });
+
