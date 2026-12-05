@@ -73,3 +73,12 @@ window.TFW = window.TFW || {};
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("is-open");
+    toggle.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  links.addEventListener("click", (e) => {
+    if (e.target.closest("a")) {
+      links.classList.remove("is-open");
+      toggle.classList.remove("is-open");
