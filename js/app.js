@@ -64,3 +64,12 @@ window.TFW = window.TFW || {};
     nav.classList.toggle("is-solid", y > 260);
     lastY = y;
 
+    /* hero parallax */
+    const bg = document.getElementById("heroBg");
+    if (bg && y < window.innerHeight * 1.2) {
+      bg.style.transform = `translate3d(0, ${y * 0.28}px, 0)`;
+    }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
