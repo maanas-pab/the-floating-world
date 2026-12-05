@@ -38,3 +38,8 @@ window.TFW = window.TFW || {};
     host.innerHTML = "";
     const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "chart" }, host);
 
+    const defs = el("defs", {}, svg);
+    const grad = el("linearGradient", { id: "riceGrad", x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+    el("stop", { offset: "0%", "stop-color": "#c8402f", "stop-opacity": 0.42 }, grad);
+    el("stop", { offset: "100%", "stop-color": "#c8402f", "stop-opacity": 0.02 }, grad);
+
