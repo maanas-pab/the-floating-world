@@ -137,3 +137,12 @@ window.TFW = window.TFW || {};
       if (opts.onLeave) opts.onLeave();
     });
 
+    return svg;
+  }
+
+  /* -------------------------------------------------------
+     Vertical bar chart (city populations)
+     ------------------------------------------------------- */
+  function barChart(host, opts) {
+    const data = opts.data;
+    const W = 760, H = 300;
