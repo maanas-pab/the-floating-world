@@ -89,3 +89,6 @@ TFW.data.artmarket = {
     {
       b: "Censorship as regulation",
       p: "The Tenpō reforms of 1842 banned actor and courtesan portraits — proof that the print market was worth regulating."
+    }
+  ]
+};
