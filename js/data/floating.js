@@ -67,3 +67,11 @@ TFW.data.floating = {
         econ: "<b>Economic note:</b> salt, whale oil and seaweed from the bay fed both the castle and the city's kitchens."
       },
       {
+        id: "sumida", x: 668, y: 70, r: 6, label: "Sumida River", lp: "end", dx: -14, dy: -6,
+        jp: "隅田川", title: "The Sumida River",
+        text: "The highway of heavy goods: timber, tile, rice and charcoal poled upstream from the bay to the warehouses of the city.",
+        econ: "<b>Economic note:</b> water freight kept Edo's building boom cheap — the city consumed a forest a year, floated in as logs."
+      }
+    ]
+  },
+
