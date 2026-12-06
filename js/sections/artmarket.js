@@ -9,3 +9,12 @@ TFW.sections.artmarket = function () {
   const D = TFW.data.artmarket;
   const C = TFW.charts;
 
+  /* ---------- the four hands ---------- */
+  const crew = document.getElementById("crewCards");
+  crew.innerHTML = D.crew.map((c) => `
+    <article class="crewcard reveal" data-share="${c.share}">
+      <div class="crewcard__kanji">${c.kanji}</div>
+      <h4>${c.role}</h4>
+      <div class="crewcard__jp">${c.jp}</div>
+      <p>${c.text}</p>
+      <div class="crewcard__pay">${c.pay}</div>
