@@ -31,3 +31,12 @@ TFW.sections.artmarket = function () {
       <span>${seg.pct}%</span>
     </div>`).join("");
 
+  const gross = 200 * 16;
+  function showDetail(seg) {
+    const mon = Math.round((gross * seg.pct) / 100);
+    detail.innerHTML = `
+      <b>${seg.label}</b> · <span class="num">${seg.pct}%</span> ≈
+      <span class="num">${C.fmt(mon)} mon</span> of the edition's
+      <span class="num">${C.fmt(gross)} mon</span> gross take
+      <span class="tag tag--note">${D.costCaption}</span>
+      <p style="margin-top:10px">${seg.detail}</p>`;
