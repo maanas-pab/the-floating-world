@@ -40,3 +40,12 @@ TFW.sections.artmarket = function () {
       <span class="num">${C.fmt(gross)} mon</span> gross take
       <span class="tag tag--note">${D.costCaption}</span>
       <p style="margin-top:10px">${seg.detail}</p>`;
+  }
+  showDetail(D.cost[0]);
+
+  bar.querySelectorAll(".costbar__seg").forEach((node) => {
+    const seg = D.cost.find((s) => s.key === node.dataset.key);
+    node.addEventListener("mouseenter", () => showDetail(seg));
+    node.addEventListener("focus", () => showDetail(seg));
+    node.addEventListener("click", () => {
+      bar.querySelectorAll(".costbar__seg").forEach((n) => n.classList.remove("is-on"));
