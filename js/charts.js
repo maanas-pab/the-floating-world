@@ -229,3 +229,9 @@ window.TFW = window.TFW || {};
   function timelineChart(host, opts) {
     const data = opts.data;
     const W = 760;
+    const rowH = 42;
+    const H = data.length * rowH + 54;
+    const labelW = 176;
+    const x0 = 1750, x1 = 1875;
+    const X = (v) => labelW + ((v - x0) / (x1 - x0)) * (W - labelW - 24);
+
