@@ -24,3 +24,12 @@ TFW.sections.calculator = function () {
         ${D.jobs.map((j) => `
           <button class="job ${j.id === state.job ? "is-on" : ""}" data-job="${j.id}">
             <span>${j.name}<small>${j.jp} · ${j.range}</small></span>
+            <span class="num">${C.fmt(j.wage)}</span>
+          </button>`).join("")}
+      </div>
+      <div class="slider">
+        <div class="slider__label">
+          <span>Working days / month</span><b id="daysOut">${state.days}</b>
+        </div>
+        <input type="range" id="daysRange" min="4" max="30" value="${state.days}" />
+      </div>
