@@ -235,3 +235,12 @@ window.TFW = window.TFW || {};
     const x0 = 1750, x1 = 1875;
     const X = (v) => labelW + ((v - x0) / (x1 - x0)) * (W - labelW - 24);
 
+    host.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "artist careers" }, host);
+
+    /* decade ticks */
+    for (let yr = 1750; yr <= 1875; yr += 25) {
+      el("line", {
+        x1: X(yr), x2: X(yr), y1: 14, y2: H - 34,
+        stroke: "rgba(242,236,224,0.1)", "stroke-dasharray": "2 5"
+      }, svg);
