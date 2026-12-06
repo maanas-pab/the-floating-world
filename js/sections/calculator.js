@@ -51,3 +51,7 @@ TFW.sections.calculator = function () {
         <div class="budget__fill" id="budgetFill"></div>
         <div class="budget__marker" id="budgetMarker"></div>
       </div>
+      <div class="budget__items" id="budgetItems"></div>
+      <p class="budget__hint" id="basketHint"></p>
+    </div>`;
+
