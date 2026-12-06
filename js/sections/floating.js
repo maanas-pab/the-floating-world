@@ -47,3 +47,12 @@ TFW.sections.floating = function () {
     road.style.transitionDelay = "0.5s";
   });
 
+  /* Yoshiwara district block */
+  C.el("rect", { class: "district", x: 478, y: 78, width: 74, height: 54, rx: 4 }, svg);
+
+  /* water labels */
+  const bayLabel = C.el("text", { class: "label-sm", x: 250, y: 528 }, svg);
+  bayLabel.textContent = "TŌKYŌ BAY ·東京湾";
+  const riverLabel = C.el("text", { class: "label-sm", x: 648, y: 400, transform: "rotate(78 648 400)" }, svg);
+  riverLabel.textContent = "SUMIDA RIVER";
+
