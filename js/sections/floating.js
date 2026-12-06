@@ -32,3 +32,7 @@ TFW.sections.floating = function () {
     style: "stroke:#1d3448; stroke-width:26; opacity:.95"
   }, svg);
 
+  /* river */
+  const river = C.el("path", { class: "river draw", d: m.river }, svg);
+  river.style.setProperty("--len", river.getTotalLength ? river.getTotalLength() : 1200);
+
