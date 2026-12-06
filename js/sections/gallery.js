@@ -15,3 +15,12 @@ TFW.sections.gallery = function () {
   filterHost.innerHTML = cats.map((c, i) => `
     <button class="filter-btn ${i === 0 ? "is-on" : ""}" data-cat="${c.id}">${c.label}</button>`).join("");
 
+  filterHost.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-cat]");
+    if (!btn) return;
+    const cat = btn.dataset.cat;
+    filterHost.querySelectorAll(".filter-btn").forEach((b) => b.classList.toggle("is-on", b === btn));
+    grid.querySelectorAll(".gitem").forEach((item) => {
+      const show = cat === "all" || item.dataset.cat === cat;
+      item.classList.toggle("hide", !show);
+      if (show) {
