@@ -55,3 +55,12 @@ TFW.sections.calculator = function () {
       <p class="budget__hint" id="basketHint"></p>
     </div>`;
 
+  /* ---------- price board ---------- */
+  const grid = document.getElementById("priceGrid");
+  grid.innerHTML = D.goods.map((g) => `
+    <button class="pricecard reveal" data-good="${g.id}" title="${g.note}">
+      <span class="pricecard__era">${g.era}</span>
+      <div class="pricecard__icon">${g.icon}</div>
+      <div class="pricecard__name">${g.name}</div>
+      <div class="pricecard__mon">${g.mon} mon</div>
+      <div class="pricecard__yen">≈ ¥${C.fmt(g.mon * 25)}</div>
