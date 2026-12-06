@@ -50,3 +50,10 @@ TFW.sections.gallery = function () {
   }, { threshold: 0.15 });
   grid.querySelectorAll(".gitem").forEach((n) => io.observe(n));
 
+  /* ---------- lightbox ---------- */
+  const lb = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lightboxImg");
+  const lbCap = document.getElementById("lightboxCap");
+  let current = 0;
+  let visible = prints.map((_, i) => i);
+
