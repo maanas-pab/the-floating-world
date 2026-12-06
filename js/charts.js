@@ -178,3 +178,12 @@ window.TFW = window.TFW || {};
       lab.textContent = d.name;
     });
 
+    return svg;
+  }
+
+  /* -------------------------------------------------------
+     Horizontal bars (night spending)
+     ------------------------------------------------------- */
+  function hbarChart(host, opts) {
+    const data = opts.data;
+    const W = 560;
