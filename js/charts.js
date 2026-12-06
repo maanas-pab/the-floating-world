@@ -272,3 +272,12 @@ window.TFW = window.TFW || {};
       yrs.textContent = `${d.born}–${d.died}`;
     });
 
+    return svg;
+  }
+
+  /* count-up animation for stats */
+  function countUp(node, target, opts) {
+    const decimals = opts && opts.decimals ? opts.decimals : 0;
+    const suffix = (opts && opts.suffix) || "";
+    const dur = 1400;
+    let start;
