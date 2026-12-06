@@ -50,3 +50,12 @@ TFW.sections.economy = function () {
     },
     onLeave: () => { legend.innerHTML = `<span>${defaultNote}</span>`; }
   });
+
+  /* ---------- currency converter ---------- */
+  const conv = document.getElementById("converter");
+  conv.innerHTML = `
+    <div class="converter__metal" id="convMetal">
+      ${D.currency.metals.map((m, i) => `
+        <button class="converter__chip ${i === 0 ? "is-on" : ""}" data-metal="${m.id}">
+          <i>${m.kanji}</i>${m.name} · ${m.unit}
+        </button>`).join("")}
