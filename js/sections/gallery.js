@@ -24,3 +24,9 @@ TFW.sections.gallery = function () {
       const show = cat === "all" || item.dataset.cat === cat;
       item.classList.toggle("hide", !show);
       if (show) {
+        item.classList.remove("in");
+        requestAnimationFrame(() => requestAnimationFrame(() => item.classList.add("in")));
+      }
+    });
+  });
+
