@@ -244,3 +244,7 @@ window.TFW = window.TFW || {};
         x1: X(yr), x2: X(yr), y1: 14, y2: H - 34,
         stroke: "rgba(242,236,224,0.1)", "stroke-dasharray": "2 5"
       }, svg);
+      const t = el("text", { x: X(yr), y: H - 16, "text-anchor": "middle", class: "tl-years" }, svg);
+      t.textContent = yr;
+    }
+
