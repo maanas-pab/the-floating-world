@@ -266,3 +266,9 @@ window.TFW = window.TFW || {};
       bar.style.transformOrigin = `${X(d.active[0])}px ${y}px`;
       bar.style.transform = "scaleX(0)";
       bar.style.transition = `transform 0.8s cubic-bezier(0.22,0.8,0.28,1) ${i * 110}ms`;
+      requestAnimationFrame(() => requestAnimationFrame(() => { bar.style.transform = "scaleX(1)"; }));
+
+      const yrs = el("text", { x: X(d.died) + 8, y: y + 4, class: "tl-years" }, svg);
+      yrs.textContent = `${d.born}–${d.died}`;
+    });
+
