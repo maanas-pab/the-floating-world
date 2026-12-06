@@ -18,3 +18,9 @@ TFW.sections.artmarket = function () {
       <div class="crewcard__jp">${c.jp}</div>
       <p>${c.text}</p>
       <div class="crewcard__pay">${c.pay}</div>
+    </article>`).join("");
+
+  /* ---------- cost breakdown ---------- */
+  const bar = document.getElementById("costBar");
+  const detail = document.getElementById("costDetail");
+
