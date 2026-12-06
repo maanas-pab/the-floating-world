@@ -26,3 +26,8 @@ TFW.sections.economy = function () {
           decimals: parseInt(node.dataset.decimals, 10)
         });
         io.disconnect();
+      });
+    }, { threshold: 0.6 });
+    io.observe(node);
+  });
+
