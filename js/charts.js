@@ -253,3 +253,7 @@ window.TFW = window.TFW || {};
       const name = el("text", { x: labelW - 12, y: y + 5, "text-anchor": "end" }, svg);
       name.textContent = d.name;
 
+      el("line", {
+        class: "tl-life", x1: X(d.born), x2: X(d.died), y1: y, y2: y
+      }, svg);
+
