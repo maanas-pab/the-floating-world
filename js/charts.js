@@ -192,3 +192,10 @@ window.TFW = window.TFW || {};
     const labelW = 178;
     const max = Math.max(...data.map((d) => d.value)) * 1.08;
 
+    host.innerHTML = "";
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "chart" }, host);
+
+    data.forEach((d, i) => {
+      const y = 8 + i * rowH;
+      const bw = ((W - labelW - 74) * d.value) / max;
+
