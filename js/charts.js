@@ -248,3 +248,8 @@ window.TFW = window.TFW || {};
       t.textContent = yr;
     }
 
+    data.forEach((d, i) => {
+      const y = 30 + i * rowH;
+      const name = el("text", { x: labelW - 12, y: y + 5, "text-anchor": "end" }, svg);
+      name.textContent = d.name;
+
