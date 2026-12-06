@@ -214,3 +214,9 @@ window.TFW = window.TFW || {};
       }, svg);
       bar.style.transformBox = "view-box";
 
+      const val = el("text", {
+        class: "bar-value", x: labelW + bw + 10, y: y + 23
+      }, svg);
+      val.textContent = d.value + " mon";
+    });
+
