@@ -187,3 +187,8 @@ window.TFW = window.TFW || {};
   function hbarChart(host, opts) {
     const data = opts.data;
     const W = 560;
+    const rowH = 44;
+    const H = data.length * rowH + 16;
+    const labelW = 178;
+    const max = Math.max(...data.map((d) => d.value)) * 1.08;
+
