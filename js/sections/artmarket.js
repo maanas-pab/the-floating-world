@@ -54,3 +54,9 @@ TFW.sections.artmarket = function () {
     });
   });
 
+  /* ---------- careers ---------- */
+  TFW.charts.timelineChart(document.getElementById("artistTimeline"), {
+    data: D.artists,
+    aria: "Lifespans and active years of ukiyo-e artists"
+  });
+
