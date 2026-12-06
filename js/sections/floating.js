@@ -36,3 +36,7 @@ TFW.sections.floating = function () {
   const river = C.el("path", { class: "river draw", d: m.river }, svg);
   river.style.setProperty("--len", river.getTotalLength ? river.getTotalLength() : 1200);
 
+  /* castle moat */
+  const moat = C.el("path", { class: "moat draw", d: m.moat }, svg);
+  moat.style.setProperty("--len", moat.getTotalLength ? moat.getTotalLength() : 1200);
+
