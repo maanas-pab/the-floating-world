@@ -40,3 +40,10 @@ TFW.sections.floating = function () {
   const moat = C.el("path", { class: "moat draw", d: m.moat }, svg);
   moat.style.setProperty("--len", moat.getTotalLength ? moat.getTotalLength() : 1200);
 
+  /* roads from Nihonbashi */
+  m.roads.forEach((d) => {
+    const road = C.el("path", { class: "road draw", d }, svg);
+    road.style.setProperty("--len", road.getTotalLength ? road.getTotalLength() : 600);
+    road.style.transitionDelay = "0.5s";
+  });
+
