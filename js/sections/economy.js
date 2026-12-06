@@ -41,3 +41,12 @@ TFW.sections.economy = function () {
   const defaultNote = "Indicative decadal series of Osaka Dojima market prices, in silver monme per koku of rice. Hover the chart to read a year.";
   legend.innerHTML = `<span>${defaultNote}</span>`;
 
+  C.lineChart(document.getElementById("riceChart"), {
+    data: D.rice,
+    markers: D.riceMarkers,
+    aria: "Rice price per koku, 1610 to 1868",
+    onHover: (d) => {
+      legend.innerHTML = `<span><strong style="color:#f2ece0">${d.year}</strong> · ${d.price} monme per koku — ${d.note}</span>`;
+    },
+    onLeave: () => { legend.innerHTML = `<span>${defaultNote}</span>`; }
+  });
