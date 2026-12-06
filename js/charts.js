@@ -220,3 +220,12 @@ window.TFW = window.TFW || {};
       val.textContent = d.value + " mon";
     });
 
+    return svg;
+  }
+
+  /* -------------------------------------------------------
+     Artist timeline (lifespan + active years)
+     ------------------------------------------------------- */
+  function timelineChart(host, opts) {
+    const data = opts.data;
+    const W = 760;
