@@ -33,3 +33,12 @@ TFW.sections.calculator = function () {
         </div>
         <input type="range" id="daysRange" min="4" max="30" value="${state.days}" />
       </div>
+      <p class="budget__hint" id="jobNote" style="margin-top:16px"></p>
+    </div>
+
+    <div class="budget reveal" id="budgetPanel">
+      <div class="budget__top">
+        <div class="budget__verdict">
+          <b id="verdictValue" class="ok">—</b>
+          <span id="verdictLabel">monthly balance</span>
+        </div>
