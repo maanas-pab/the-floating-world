@@ -24,3 +24,10 @@ TFW.sections.artmarket = function () {
   const bar = document.getElementById("costBar");
   const detail = document.getElementById("costDetail");
 
+  bar.innerHTML = D.cost.map((seg, i) => `
+    <div class="costbar__seg" data-key="${seg.key}"
+         style="flex-grow:${seg.pct}; background:${seg.color}; transition-delay:${i * 70}ms"
+         tabindex="0" role="button" aria-label="${seg.label}">
+      <span>${seg.pct}%</span>
+    </div>`).join("");
+
