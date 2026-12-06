@@ -42,3 +42,12 @@ TFW.sections.calculator = function () {
           <b id="verdictValue" class="ok">—</b>
           <span id="verdictLabel">monthly balance</span>
         </div>
+        <div class="budget__verdict" style="text-align:right">
+          <b id="incomeValue">—</b>
+          <span id="incomeLabel">income / month</span>
+        </div>
+      </div>
+      <div class="budget__meter">
+        <div class="budget__fill" id="budgetFill"></div>
+        <div class="budget__marker" id="budgetMarker"></div>
+      </div>
