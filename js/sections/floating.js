@@ -18,3 +18,10 @@ TFW.sections.floating = function () {
     "aria-label": "Simplified map of Edo with points of interest"
   }, host);
 
+  /* base: city landmass */
+  C.el("path", {
+    class: "land",
+    d: "M 60 60 C 200 30, 420 40, 560 90 C 660 128, 700 220, 690 330 C 682 430, 600 470, 470 480 " +
+       "C 330 492, 160 470, 90 400 C 30 340, 20 180, 60 60 Z"
+  }, svg);
+
