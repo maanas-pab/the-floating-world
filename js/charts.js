@@ -199,3 +199,11 @@ window.TFW = window.TFW || {};
       const y = 8 + i * rowH;
       const bw = ((W - labelW - 74) * d.value) / max;
 
+      const lab = el("text", { x: labelW - 12, y: y + 21, "text-anchor": "end" }, svg);
+      lab.textContent = d.name;
+
+      el("rect", {
+        x: labelW, y: y + 6, width: W - labelW - 74, height: 24, rx: 3,
+        fill: "rgba(242,236,224,0.06)"
+      }, svg);
+
