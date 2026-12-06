@@ -281,3 +281,12 @@ window.TFW = window.TFW || {};
     const suffix = (opts && opts.suffix) || "";
     const dur = 1400;
     let start;
+    function step(ts) {
+      if (!start) start = ts;
+      const p = Math.min((ts - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      const v = target * eased;
+      node.textContent = (decimals ? v.toFixed(decimals) : Math.round(v).toLocaleString("en-US")) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
