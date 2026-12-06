@@ -17,3 +17,12 @@ TFW.sections.economy = function () {
       <div class="stat__label">${s.label}</div>
     </div>`).join("");
 
+  statsHost.querySelectorAll("[data-count]").forEach((node) => {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        C.countUp(node, parseFloat(node.dataset.count), {
+          suffix: node.dataset.suffix,
+          decimals: parseInt(node.dataset.decimals, 10)
+        });
+        io.disconnect();
