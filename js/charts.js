@@ -207,3 +207,10 @@ window.TFW = window.TFW || {};
         fill: "rgba(242,236,224,0.06)"
       }, svg);
 
+      const bar = el("rect", {
+        class: "bar", x: labelW, y: y + 6, width: Math.max(bw, 3), height: 24, rx: 3,
+        fill: d.hl ? "#c8402f" : "#3f6d95",
+        style: `transition-delay:${i * 100}ms; transform-origin:${labelW}px ${y + 18}px`
+      }, svg);
+      bar.style.transformBox = "view-box";
+
