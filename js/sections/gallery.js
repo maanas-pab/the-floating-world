@@ -11,3 +11,7 @@ TFW.sections.gallery = function () {
   const grid = document.getElementById("galleryGrid");
   const filterHost = document.getElementById("galleryFilters");
 
+  /* ---------- filters ---------- */
+  filterHost.innerHTML = cats.map((c, i) => `
+    <button class="filter-btn ${i === 0 ? "is-on" : ""}" data-cat="${c.id}">${c.label}</button>`).join("");
+
