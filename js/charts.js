@@ -257,3 +257,12 @@ window.TFW = window.TFW || {};
         class: "tl-life", x1: X(d.born), x2: X(d.died), y1: y, y2: y
       }, svg);
 
+      const bar = el("rect", {
+        class: "tl-bar" + (d.highlight ? " is-active" : ""),
+        x: X(d.active[0]), y: y - 7,
+        width: Math.max(X(d.active[1]) - X(d.active[0]), 5), height: 14, rx: 7
+      }, svg);
+      bar.style.transformBox = "view-box";
+      bar.style.transformOrigin = `${X(d.active[0])}px ${y}px`;
+      bar.style.transform = "scaleX(0)";
+      bar.style.transition = `transform 0.8s cubic-bezier(0.22,0.8,0.28,1) ${i * 110}ms`;
