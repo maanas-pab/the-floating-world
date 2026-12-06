@@ -39,3 +39,8 @@ TFW.sections.gallery = function () {
         <div class="gitem__price">${p.price}</div>
         <div class="gitem__artist">${p.artist}</div>
         <div class="gitem__title">${p.title}</div>
+        <div class="gitem__year">${p.year} · ${p.series}</div>
+        <div class="gitem__note">${p.note}</div>
+      </div>
+    </article>`).join("");
+
