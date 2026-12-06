@@ -25,3 +25,10 @@ TFW.sections.floating = function () {
        "C 330 492, 160 470, 90 400 C 30 340, 20 180, 60 60 Z"
   }, svg);
 
+  /* bay */
+  C.el("path", {
+    class: "river",
+    d: m.coast,
+    style: "stroke:#1d3448; stroke-width:26; opacity:.95"
+  }, svg);
+
