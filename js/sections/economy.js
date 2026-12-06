@@ -59,3 +59,12 @@ TFW.sections.economy = function () {
         <button class="converter__chip ${i === 0 ? "is-on" : ""}" data-metal="${m.id}">
           <i>${m.kanji}</i>${m.name} · ${m.unit}
         </button>`).join("")}
+    </div>
+    <div class="converter__row">
+      <div class="converter__field">
+        <label for="convAmount">Amount</label>
+        <input id="convAmount" type="number" min="0" step="1" value="1" />
+      </div>
+      <button class="converter__swap" id="convSwap" title="Swap" aria-label="Swap units">⇄</button>
+      <div class="converter__field">
+        <label for="convFrom">From → to mon</label>
