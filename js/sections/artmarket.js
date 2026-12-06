@@ -49,3 +49,8 @@ TFW.sections.artmarket = function () {
     node.addEventListener("focus", () => showDetail(seg));
     node.addEventListener("click", () => {
       bar.querySelectorAll(".costbar__seg").forEach((n) => n.classList.remove("is-on"));
+      node.classList.add("is-on");
+      showDetail(seg);
+    });
+  });
+
