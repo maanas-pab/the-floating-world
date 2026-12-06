@@ -30,3 +30,12 @@ TFW.sections.gallery = function () {
     });
   });
 
+  /* ---------- grid ---------- */
+  grid.innerHTML = prints.map((p, i) => `
+    <article class="gitem" data-cat="${p.category}" data-index="${i}" tabindex="0"
+             aria-label="${p.title} by ${p.artist}" style="transition-delay:${(i % 4) * 80}ms">
+      <div class="gitem__img"><img src="${p.img}" alt="${p.title} — ${p.artist}" loading="lazy" /></div>
+      <div class="gitem__meta">
+        <div class="gitem__price">${p.price}</div>
+        <div class="gitem__artist">${p.artist}</div>
+        <div class="gitem__title">${p.title}</div>
