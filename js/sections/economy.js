@@ -36,3 +36,8 @@ TFW.sections.economy = function () {
   const items = D.ticker.map(([k, v]) => `<span><b>${k}</b>${v}</span>`).join("");
   ticker.innerHTML = items + items; /* duplicated for seamless loop */
 
+  /* ---------- rice price chart ---------- */
+  const legend = document.getElementById("riceLegend");
+  const defaultNote = "Indicative decadal series of Osaka Dojima market prices, in silver monme per koku of rice. Hover the chart to read a year.";
+  legend.innerHTML = `<span>${defaultNote}</span>`;
+
