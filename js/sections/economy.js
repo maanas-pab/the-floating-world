@@ -31,3 +31,8 @@ TFW.sections.economy = function () {
     io.observe(node);
   });
 
+  /* ---------- hero ticker ---------- */
+  const ticker = document.getElementById("heroTicker");
+  const items = D.ticker.map(([k, v]) => `<span><b>${k}</b>${v}</span>`).join("");
+  ticker.innerHTML = items + items; /* duplicated for seamless loop */
+
