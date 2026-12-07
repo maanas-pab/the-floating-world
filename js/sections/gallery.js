@@ -65,3 +65,12 @@ TFW.sections.gallery = function () {
     document.body.style.overflow = "hidden";
   }
 
+  function show() {
+    const p = prints[current];
+    lbImg.src = p.img;
+    lbImg.alt = `${p.title} — ${p.artist}`;
+    lbCap.innerHTML = `
+      <b>${p.title} <span style="color:#a49a86;font-weight:400">(${p.jp})</span></b>
+      ${p.artist} · ${p.year} · ${p.series}<br />
+      <span style="color:#c2a14b">${p.note}</span><br />
+      <small style="color:#7c7466">Published by ${p.publisher} · ${p.price} · ${p.credit}</small>`;
