@@ -86,3 +86,11 @@ TFW.sections.economy = function () {
       <div class="converter__coins" id="convCoins"></div>
     </div>`;
 
+  const sel = document.getElementById("convFrom");
+  const eraSel = document.getElementById("convEra");
+  const amount = document.getElementById("convAmount");
+  const result = document.getElementById("convResult");
+  const note = document.getElementById("convNote");
+  const coins = document.getElementById("convCoins");
+  let metal = "gold";
+
