@@ -186,3 +186,7 @@ TFW.sections.calculator = function () {
   range.addEventListener("input", () => {
     state.days = parseInt(range.value, 10);
     paintRange();
+    render();
+  });
+  paintRange();
+
