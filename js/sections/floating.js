@@ -76,3 +76,12 @@ TFW.sections.floating = function () {
     g.style.opacity = 0;
     g.style.transition = `opacity .5s ${600 + i * 90}ms`;
 
+    C.el("circle", { class: "ring", cx: poi.x, cy: poi.y, r: 9 }, g);
+    C.el("circle", { class: "core", cx: poi.x, cy: poi.y, r: 6.5 }, g);
+
+    const anchor = poi.lp || "start";
+    const tx = poi.x + (poi.dx !== undefined ? poi.dx : 12);
+    const ty = poi.y + (poi.dy !== undefined ? poi.dy : 4);
+    const label = C.el("text", { x: tx, y: ty, "text-anchor": anchor }, g);
+    label.textContent = poi.label;
+
