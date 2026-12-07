@@ -78,3 +78,8 @@ TFW.sections.calculator = function () {
     return D.jobs.find((j) => j.id === state.job);
   }
 
+  function income() {
+    const j = currentJob();
+    return j.period === "day" ? j.wage * state.days : j.wage;
+  }
+
