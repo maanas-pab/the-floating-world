@@ -92,3 +92,10 @@ TFW.sections.calculator = function () {
     const nq = state.qty.nagaya || 0;
     if (nq > 0) {
       rows.push({
+        id: "nagaya", icon: "🏠", name: D.rent.nagaya.name,
+        mon: D.rent.nagaya.mon, qty: nq
+      });
+    }
+    return rows;
+  }
+
