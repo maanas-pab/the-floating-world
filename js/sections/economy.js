@@ -118,3 +118,7 @@ TFW.sections.economy = function () {
     const n = Math.max(0, parseFloat(amount.value) || 0);
     const mon = n * unitRates()[from];
 
+    const era = D.currency.eras[parseInt(eraSel.value, 10) || 0];
+    const yen = mon * D.currency.yenPerMon;
+    const soba = mon / 16;
+
