@@ -85,3 +85,8 @@ TFW.sections.floating = function () {
     const label = C.el("text", { x: tx, y: ty, "text-anchor": anchor }, g);
     label.textContent = poi.label;
 
+    const pick = () => select(poi);
+    g.addEventListener("click", pick);
+    g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+  });
+
