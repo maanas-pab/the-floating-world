@@ -68,3 +68,12 @@ TFW.sections.economy = function () {
       <button class="converter__swap" id="convSwap" title="Swap" aria-label="Swap units">⇄</button>
       <div class="converter__field">
         <label for="convFrom">From → to mon</label>
+        <select id="convFrom"></select>
+      </div>
+    </div>
+    <div class="converter__row" style="margin-top:12px; grid-template-columns:1fr">
+      <div class="converter__field">
+        <label for="convEra">Market rate of the era — copper debasement</label>
+        <select id="convEra">
+          ${D.currency.eras.map((e, i) => `
+            <option value="${i}" ${i === 0 ? "selected" : ""}>${e.label} · 1 ryō = ${e.perRyo.toLocaleString("en-US")} mon</option>`).join("")}
