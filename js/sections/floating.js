@@ -99,3 +99,12 @@ TFW.sections.floating = function () {
     });
   }, { threshold: 0.25 });
   io.observe(host);
+
+  select(m.pois[1]); /* Nihonbashi first */
+
+  /* ---------- night economy ---------- */
+  C.hbarChart(document.getElementById("nightChart"), {
+    data: D.night,
+    aria: "Typical evening costs in mon"
+  });
+
