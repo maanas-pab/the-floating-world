@@ -103,3 +103,12 @@ TFW.sections.calculator = function () {
     return rows.reduce((sum, r) => sum + r.mon * r.qty, 0);
   }
 
+  /* ---------- render ---------- */
+  function render() {
+    const j = currentJob();
+    const inc = income();
+    const rows = basketRows();
+    const cost = total(rows);
+    const bal = inc - cost;
+    const denom = Math.max(cost, inc, 1);
+
