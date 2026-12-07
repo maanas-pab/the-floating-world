@@ -199,3 +199,10 @@ TFW.sections.calculator = function () {
     document.getElementById("budgetPanel").scrollIntoView({ behavior: "smooth", block: "center" });
   });
 
+  document.getElementById("budgetItems").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-remove]");
+    if (!btn) return;
+    state.qty[btn.dataset.remove] = 0;
+    render();
+  });
+
