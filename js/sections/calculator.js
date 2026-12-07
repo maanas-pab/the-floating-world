@@ -83,3 +83,12 @@ TFW.sections.calculator = function () {
     return j.period === "day" ? j.wage * state.days : j.wage;
   }
 
+  function basketRows() {
+    const rows = [];
+    D.goods.forEach((g) => {
+      const q = state.qty[g.id] || 0;
+      if (q > 0) rows.push({ id: g.id, icon: g.icon, name: g.name, mon: g.mon, qty: q });
+    });
+    const nq = state.qty.nagaya || 0;
+    if (nq > 0) {
+      rows.push({
