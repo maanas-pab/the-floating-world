@@ -57,3 +57,11 @@ TFW.sections.gallery = function () {
   let current = 0;
   let visible = prints.map((_, i) => i);
 
+  function open(index) {
+    current = index;
+    show();
+    lb.classList.add("is-open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
