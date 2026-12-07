@@ -113,3 +113,8 @@ TFW.sections.economy = function () {
     sel.innerHTML = m.units.map((u) => `<option value="${u}">${u} → mon</option>`).join("");
   }
 
+  function render() {
+    const from = sel.value;
+    const n = Math.max(0, parseFloat(amount.value) || 0);
+    const mon = n * unitRates()[from];
+
