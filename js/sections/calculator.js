@@ -177,3 +177,12 @@ TFW.sections.calculator = function () {
     render();
   });
 
+  const range = document.getElementById("daysRange");
+  function paintRange() {
+    const pct = ((range.value - range.min) / (range.max - range.min)) * 100;
+    range.style.setProperty("--p", pct + "%");
+    document.getElementById("daysOut").textContent = range.value;
+  }
+  range.addEventListener("input", () => {
+    state.days = parseInt(range.value, 10);
+    paintRange();
