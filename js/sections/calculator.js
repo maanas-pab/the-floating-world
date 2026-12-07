@@ -168,3 +168,12 @@ TFW.sections.calculator = function () {
     document.getElementById("jobNote").textContent = j.note;
   }
 
+  /* ---------- events ---------- */
+  document.getElementById("jobList").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-job]");
+    if (!btn) return;
+    state.job = btn.dataset.job;
+    document.querySelectorAll(".job").forEach((b) => b.classList.toggle("is-on", b === btn));
+    render();
+  });
+
