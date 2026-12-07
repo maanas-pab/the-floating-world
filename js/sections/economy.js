@@ -94,3 +94,12 @@ TFW.sections.economy = function () {
   const coins = document.getElementById("convCoins");
   let metal = "gold";
 
+  function unitRates() {
+    const perRyo = D.currency.eras[parseInt(eraSel.value, 10) || 0].perRyo;
+    return {
+      "ryō (両)": perRyo,
+      "bu (分)": perRyo / 4,
+      "shu (朱)": perRyo / 16,
+      "monme (匁)": 67,
+      "fun (分)": 6.7,
+      "rin (厘)": 0.67,
