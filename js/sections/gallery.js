@@ -96,3 +96,9 @@ TFW.sections.gallery = function () {
     open(parseInt(item.dataset.index, 10));
   });
 
+  grid.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    const item = e.target.closest(".gitem");
+    if (item) item.click();
+  });
+
