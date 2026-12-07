@@ -153,3 +153,9 @@ TFW.sections.calculator = function () {
         </div>`).join("");
     }
 
+    const dayRef = D.jobs[0].wage;
+    document.getElementById("basketHint").innerHTML =
+      `Basket total: <b style="color:#c2a14b">${C.fmt(cost)} mon / month</b> · ` +
+      `that's <b style="color:#c2a14b">${(cost / dayRef).toFixed(1)}×</b> a labourer's single day of work ` +
+      `(<span style="color:#c8402f">${dayRef} mon</span>).`;
+
