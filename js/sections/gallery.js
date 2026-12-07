@@ -89,3 +89,10 @@ TFW.sections.gallery = function () {
     show();
   }
 
+  grid.addEventListener("click", (e) => {
+    const item = e.target.closest(".gitem");
+    if (!item) return;
+    visible = Array.from(grid.querySelectorAll(".gitem:not(.hide)")).map((n) => parseInt(n.dataset.index, 10));
+    open(parseInt(item.dataset.index, 10));
+  });
+
