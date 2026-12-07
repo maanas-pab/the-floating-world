@@ -159,3 +159,8 @@ TFW.sections.calculator = function () {
       `that's <b style="color:#c2a14b">${(cost / dayRef).toFixed(1)}×</b> a labourer's single day of work ` +
       `(<span style="color:#c8402f">${dayRef} mon</span>).`;
 
+    /* price card pin state */
+    grid.querySelectorAll(".pricecard").forEach((card) => {
+      card.classList.toggle("is-pinned", (state.qty[card.dataset.good] || 0) > 0);
+    });
+
