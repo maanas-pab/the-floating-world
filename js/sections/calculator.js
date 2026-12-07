@@ -138,3 +138,12 @@ TFW.sections.calculator = function () {
     fill.classList.toggle("over", bal < 0);
     marker.style.left = Math.min((inc / denom) * 100, 100) + "%";
 
+    /* rows */
+    const items = document.getElementById("budgetItems");
+    if (!rows.length) {
+      items.innerHTML = `<p class="budget__hint">Your basket is empty — add items from the price board below.</p>`;
+    } else {
+      items.innerHTML = rows.map((r) => `
+        <div class="budget__item">
+          <i>${r.icon}</i>
+          <span>${r.name}</span>
