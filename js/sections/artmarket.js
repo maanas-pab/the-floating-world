@@ -60,3 +60,10 @@ TFW.sections.artmarket = function () {
     aria: "Lifespans and active years of ukiyo-e artists"
   });
 
+  /* ---------- facts ---------- */
+  document.getElementById("printFacts").innerHTML = D.facts.map((f) => `
+    <div class="fact reveal">
+      <b>${f.b}</b>
+      <p>${f.p}</p>
+    </div>`).join("");
+};
