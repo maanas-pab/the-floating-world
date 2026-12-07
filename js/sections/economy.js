@@ -77,3 +77,12 @@ TFW.sections.economy = function () {
         <select id="convEra">
           ${D.currency.eras.map((e, i) => `
             <option value="${i}" ${i === 0 ? "selected" : ""}>${e.label} · 1 ryō = ${e.perRyo.toLocaleString("en-US")} mon</option>`).join("")}
+        </select>
+      </div>
+    </div>
+    <div class="converter__out">
+      <b id="convResult">—</b>
+      <span id="convNote"></span>
+      <div class="converter__coins" id="convCoins"></div>
+    </div>`;
+
