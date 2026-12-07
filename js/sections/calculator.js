@@ -99,3 +99,7 @@ TFW.sections.calculator = function () {
     return rows;
   }
 
+  function total(rows) {
+    return rows.reduce((sum, r) => sum + r.mon * r.qty, 0);
+  }
+
