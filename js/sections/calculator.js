@@ -130,3 +130,11 @@ TFW.sections.calculator = function () {
         ? `${j.name} · ${C.fmt(j.wage)} × ${state.days} days`
         : `${j.name} · net cash / month`;
 
+    /* meter */
+    const fill = document.getElementById("budgetFill");
+    const marker = document.getElementById("budgetMarker");
+    const fillPct = Math.min((cost / denom) * 100, 100);
+    fill.style.width = fillPct + "%";
+    fill.classList.toggle("over", bal < 0);
+    marker.style.left = Math.min((inc / denom) * 100, 100) + "%";
+
