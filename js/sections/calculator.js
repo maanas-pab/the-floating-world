@@ -121,3 +121,12 @@ TFW.sections.calculator = function () {
       vl.textContent = `left after basics — ${(inc ? Math.round((bal / inc) * 100) : 0)}% of income for everything else`;
     } else {
       v.className = "over";
+      v.textContent = `${C.fmt(bal)} mon`;
+      vl.textContent = "shortfall — this basket does not fit this trade";
+    }
+    document.getElementById("incomeValue").textContent = `${C.fmt(inc)} mon`;
+    document.getElementById("incomeLabel").textContent =
+      j.period === "day"
+        ? `${j.name} · ${C.fmt(j.wage)} × ${state.days} days`
+        : `${j.name} · net cash / month`;
+
