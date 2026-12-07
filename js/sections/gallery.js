@@ -74,3 +74,11 @@ TFW.sections.gallery = function () {
       ${p.artist} · ${p.year} · ${p.series}<br />
       <span style="color:#c2a14b">${p.note}</span><br />
       <small style="color:#7c7466">Published by ${p.publisher} · ${p.price} · ${p.credit}</small>`;
+  }
+
+  function close() {
+    lb.classList.remove("is-open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
