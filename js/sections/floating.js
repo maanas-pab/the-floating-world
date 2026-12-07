@@ -71,3 +71,8 @@ TFW.sections.floating = function () {
       <div class="mapcard__econ">${poi.econ}</div>`;
   }
 
+  m.pois.forEach((poi, i) => {
+    const g = C.el("g", { class: "poi", "data-id": poi.id, tabindex: "0", role: "button", "aria-label": poi.title }, svg);
+    g.style.opacity = 0;
+    g.style.transition = `opacity .5s ${600 + i * 90}ms`;
+
