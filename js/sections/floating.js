@@ -65,3 +65,9 @@ TFW.sections.floating = function () {
     void card.offsetWidth; /* restart animation */
     card.classList.add("mapcard__anim");
     card.innerHTML = `
+      <div class="mapcard__jp">${poi.jp}</div>
+      <h3>${poi.title}</h3>
+      <p>${poi.text}</p>
+      <div class="mapcard__econ">${poi.econ}</div>`;
+  }
+
