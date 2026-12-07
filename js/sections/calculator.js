@@ -73,3 +73,8 @@ TFW.sections.calculator = function () {
       <div class="pricecard__yen">≈ ¥${C.fmt(D.rent.nagaya.mon * 25)}</div>
     </button>`;
 
+  /* ---------- helpers ---------- */
+  function currentJob() {
+    return D.jobs.find((j) => j.id === state.job);
+  }
+
