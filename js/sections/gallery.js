@@ -102,3 +102,12 @@ TFW.sections.gallery = function () {
     if (item) item.click();
   });
 
+  document.getElementById("lightboxClose").addEventListener("click", close);
+  document.getElementById("lightboxPrev").addEventListener("click", () => step(-1));
+  document.getElementById("lightboxNext").addEventListener("click", () => step(1));
+  lb.addEventListener("click", (e) => { if (e.target === lb) close(); });
+  document.addEventListener("keydown", (e) => {
+    if (!lb.classList.contains("is-open")) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") step(-1);
+    if (e.key === "ArrowRight") step(1);
