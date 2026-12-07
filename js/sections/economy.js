@@ -108,3 +108,8 @@ TFW.sections.economy = function () {
     };
   }
 
+  function fillUnits() {
+    const m = D.currency.metals.find((x) => x.id === metal);
+    sel.innerHTML = m.units.map((u) => `<option value="${u}">${u} → mon</option>`).join("");
+  }
+
