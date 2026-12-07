@@ -112,3 +112,12 @@ TFW.sections.calculator = function () {
     const bal = inc - cost;
     const denom = Math.max(cost, inc, 1);
 
+    /* verdict */
+    const v = document.getElementById("verdictValue");
+    const vl = document.getElementById("verdictLabel");
+    if (bal >= 0) {
+      v.className = "ok";
+      v.textContent = `+${C.fmt(bal)} mon`;
+      vl.textContent = `left after basics — ${(inc ? Math.round((bal / inc) * 100) : 0)}% of income for everything else`;
+    } else {
+      v.className = "over";
