@@ -90,3 +90,12 @@ TFW.sections.floating = function () {
     g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
   });
 
+  /* reveal -> show markers */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      svg.querySelectorAll(".poi").forEach((n) => { n.style.opacity = 1; });
+      io.disconnect();
+    });
+  }, { threshold: 0.25 });
+  io.observe(host);
