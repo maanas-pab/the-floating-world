@@ -122,3 +122,8 @@ TFW.sections.economy = function () {
     const yen = mon * D.currency.yenPerMon;
     const soba = mon / 16;
 
+    result.textContent = `${C.fmt(mon)} mon`;
+    note.innerHTML =
+      `at the ${era.label} rate · rough modern yardstick: <b>¥${C.fmt(yen)}</b> · ` +
+      `in the market of that year: <b>${soba >= 10 ? C.fmt(soba) : soba.toFixed(1)} bowls of soba</b>`;
+
