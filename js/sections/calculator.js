@@ -147,3 +147,9 @@ TFW.sections.calculator = function () {
         <div class="budget__item">
           <i>${r.icon}</i>
           <span>${r.name}</span>
+          <span class="qty">× ${r.qty} × ${r.mon} mon</span>
+          <span class="cost">${C.fmt(r.mon * r.qty)} mon</span>
+          <button data-remove="${r.id}" aria-label="Remove ${r.name}">✕</button>
+        </div>`).join("");
+    }
+
