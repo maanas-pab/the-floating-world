@@ -164,3 +164,7 @@ TFW.sections.calculator = function () {
       card.classList.toggle("is-pinned", (state.qty[card.dataset.good] || 0) > 0);
     });
 
+    /* job note */
+    document.getElementById("jobNote").textContent = j.note;
+  }
+
