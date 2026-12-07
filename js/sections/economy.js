@@ -127,3 +127,12 @@ TFW.sections.economy = function () {
       `at the ${era.label} rate · rough modern yardstick: <b>¥${C.fmt(yen)}</b> · ` +
       `in the market of that year: <b>${soba >= 10 ? C.fmt(soba) : soba.toFixed(1)} bowls of soba</b>`;
 
+    /* animated coin spill */
+    const metalClass = metal === "gold" ? "coin--gold" : metal === "silver" ? "coin--silver" : "coin--copper";
+    const howMany = Math.min(Math.max(Math.round(Math.cbrt(mon)), 1), 22);
+    const denom = mon / howMany;
+    coins.innerHTML = Array.from({ length: howMany }, (_, i) =>
+      `<span class="coin ${metalClass}" style="animation-delay:${i * 45}ms">${
+        denom >= 1000 ? (denom / 1000).toFixed(1) + "k" : Math.max(Math.round(denom), 1)
+      }</span>`).join("");
+  }
