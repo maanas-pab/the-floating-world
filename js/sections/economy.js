@@ -136,3 +136,12 @@ TFW.sections.economy = function () {
         denom >= 1000 ? (denom / 1000).toFixed(1) + "k" : Math.max(Math.round(denom), 1)
       }</span>`).join("");
   }
+
+  document.getElementById("convMetal").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-metal]");
+    if (!btn) return;
+    metal = btn.dataset.metal;
+    document.querySelectorAll(".converter__chip").forEach((c) => c.classList.toggle("is-on", c === btn));
+    fillUnits();
+    render();
+  });
