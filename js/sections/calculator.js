@@ -190,3 +190,12 @@ TFW.sections.calculator = function () {
   });
   paintRange();
 
+  grid.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-good]");
+    if (!card) return;
+    const id = card.dataset.good;
+    state.qty[id] = (state.qty[id] || 0) + 1;
+    render();
+    document.getElementById("budgetPanel").scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
