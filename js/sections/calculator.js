@@ -64,3 +64,12 @@ TFW.sections.calculator = function () {
       <div class="pricecard__name">${g.name}</div>
       <div class="pricecard__mon">${g.mon} mon</div>
       <div class="pricecard__yen">≈ ¥${C.fmt(g.mon * 25)}</div>
+    </button>`).join("") + `
+    <button class="pricecard reveal" data-good="nagaya" title="${D.rent.nagaya.note}">
+      <span class="pricecard__era">per month</span>
+      <div class="pricecard__icon">🏠</div>
+      <div class="pricecard__name">${D.rent.nagaya.name}</div>
+      <div class="pricecard__mon">${D.rent.nagaya.mon} mon</div>
+      <div class="pricecard__yen">≈ ¥${C.fmt(D.rent.nagaya.mon * 25)}</div>
+    </button>`;
+
