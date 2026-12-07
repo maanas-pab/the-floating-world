@@ -56,3 +56,12 @@ TFW.sections.floating = function () {
   const riverLabel = C.el("text", { class: "label-sm", x: 648, y: 400, transform: "rotate(78 648 400)" }, svg);
   riverLabel.textContent = "SUMIDA RIVER";
 
+  /* points of interest */
+  const card = document.getElementById("mapCard");
+
+  function select(poi) {
+    svg.querySelectorAll(".poi").forEach((n) => n.classList.toggle("is-on", n.dataset.id === poi.id));
+    card.classList.remove("mapcard__anim");
+    void card.offsetWidth; /* restart animation */
+    card.classList.add("mapcard__anim");
+    card.innerHTML = `
