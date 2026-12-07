@@ -103,3 +103,8 @@ TFW.sections.economy = function () {
       "monme (匁)": 67,
       "fun (分)": 6.7,
       "rin (厘)": 0.67,
+      "mon (文)": 1,
+      "kanmon (貫文)": 1000
+    };
+  }
+
