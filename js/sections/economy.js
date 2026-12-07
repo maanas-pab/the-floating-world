@@ -145,3 +145,12 @@ TFW.sections.economy = function () {
     fillUnits();
     render();
   });
+  sel.addEventListener("change", render);
+  eraSel.addEventListener("change", render);
+  amount.addEventListener("input", render);
+  document.getElementById("convSwap").addEventListener("click", () => {
+    amount.value = Math.max(1, Math.round(parseFloat(result.textContent.replace(/[^\d.]/g, "")) || 1));
+    render();
+  });
+  fillUnits();
+  render();
