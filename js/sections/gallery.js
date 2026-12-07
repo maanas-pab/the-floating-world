@@ -82,3 +82,10 @@ TFW.sections.gallery = function () {
     document.body.style.overflow = "";
   }
 
+  function step(dir) {
+    const pos = visible.indexOf(current);
+    const next = visible[(pos + dir + visible.length) % visible.length];
+    current = next;
+    show();
+  }
+
