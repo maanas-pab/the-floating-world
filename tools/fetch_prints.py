@@ -20,3 +20,10 @@ PRINTS = [
     ("sharaku-actor",    "Sharaku Otani Oniji III Edobei", None),
     ("utamaro-beauty",   "Kitagawa Utamaro beauty woman portrait", None),
     ("nihonbashi",       "Hiroshige Nihonbashi Edo famous views", None),
+    ("kinryuzan",        "Hokusai Asakusa Kinryuzan temple Edo", None),
+    ("saruwaka",         "Hiroshige Saruwaka-cho night", None),
+    ("kabuki-baiko",     "Utagawa Kunisada kabuki actor", None),
+    ("yoshiwara",        "Utamaro Yoshiwara courtesans", None),
+    ("fuji-hakone",      "Hokusai thirty-six views Mount Fuji Hakone", None),
+]
+
