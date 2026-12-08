@@ -62,3 +62,7 @@ def fetch_info(title, width=1400):
     pages = data["query"]["pages"]
     for _, page in pages.items():
         info = page.get("imageinfo")
+        if info:
+            return info[0]
+    return None
+
