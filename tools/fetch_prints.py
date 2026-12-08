@@ -53,3 +53,12 @@ def search_file(query):
         title = h["title"]
         if title.lower().endswith((".jpg", ".jpeg", ".png")):
             return title
+    return None
+
+
+def fetch_info(title, width=1400):
+    data = api({"action": "query", "titles": title, "prop": "imageinfo",
+                "iiprop": "url|size|extmetadata", "iiurlwidth": width})
+    pages = data["query"]["pages"]
+    for _, page in pages.items():
+        info = page.get("imageinfo")
