@@ -102,3 +102,12 @@ def main():
                 "artist": strip_html(meta.get("Artist", {}).get("value", "")),
                 "license": strip_html(meta.get("LicenseShortName", {}).get("value", "")),
                 "bytes": len(blob),
+            }
+            print(f"ok   {slug}: {title} ({len(blob)//1024} KB)")
+        except Exception as e:  # noqa: BLE001
+            print(f"FAIL {slug}: {e}")
+    if manifest:
+        mpath = os.path.join(OUT_DIR, "manifest.json")
+        old = {}
+        if os.path.exists(mpath):
+            with open(mpath) as f:
