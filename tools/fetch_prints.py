@@ -125,3 +125,7 @@ def strip_html(s):
         elif ch == ">":
             depth = max(0, depth - 1)
         elif depth == 0:
+            out.append(ch)
+    return "".join(out).strip()
+
+
