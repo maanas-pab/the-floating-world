@@ -66,3 +66,12 @@ def fetch_info(title, width=1400):
             return info[0]
     return None
 
+
+def main():
+    os.makedirs(OUT_DIR, exist_ok=True)
+    manifest = {}
+    for slug, query, frag in PRINTS:
+        dest = os.path.join(OUT_DIR, slug + ".jpg")
+        if os.path.exists(dest) and os.path.getsize(dest) > 20000:
+            print(f"skip {slug} (exists)")
+            continue
