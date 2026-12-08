@@ -36,3 +36,11 @@ def api(params, tries=5):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 time.sleep(2.5)  # be polite to Commons
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < tries - 1:
+                time.sleep(15 * (attempt + 1))
+                continue
+            raise
+    raise RuntimeError("unreachable")
+
