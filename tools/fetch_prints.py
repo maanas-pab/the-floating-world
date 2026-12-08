@@ -75,3 +75,12 @@ def main():
         if os.path.exists(dest) and os.path.getsize(dest) > 20000:
             print(f"skip {slug} (exists)")
             continue
+        try:
+            title = search_file(query)
+            if not title:
+                print(f"MISS {slug}: no result for {query!r}")
+                continue
+            if frag and frag.lower() not in title.lower():
+                # still accept, but note it
+                print(f"note {slug}: chose {title!r} (fragment {frag!r} absent)")
+            info = fetch_info(title)
