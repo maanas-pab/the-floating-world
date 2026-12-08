@@ -111,3 +111,8 @@ def main():
         old = {}
         if os.path.exists(mpath):
             with open(mpath) as f:
+                old = json.load(f)
+        old.update(manifest)
+        with open(mpath, "w") as f:
+            json.dump(old, f, indent=2, ensure_ascii=False)
+
