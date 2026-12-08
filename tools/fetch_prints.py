@@ -116,3 +116,12 @@ def main():
         with open(mpath, "w") as f:
             json.dump(old, f, indent=2, ensure_ascii=False)
 
+
+def strip_html(s):
+    out, depth = [], 0
+    for ch in s:
+        if ch == "<":
+            depth += 1
+        elif ch == ">":
+            depth = max(0, depth - 1)
+        elif depth == 0:
