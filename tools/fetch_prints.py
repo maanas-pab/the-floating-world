@@ -27,3 +27,12 @@ PRINTS = [
     ("fuji-hakone",      "Hokusai thirty-six views Mount Fuji Hakone", None),
 ]
 
+
+def api(params, tries=5):
+    params = dict(params, format="json")
+    url = API + "?" + urllib.parse.urlencode(params)
+    for attempt in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                time.sleep(2.5)  # be polite to Commons
