@@ -93,3 +93,12 @@ def main():
                 blob = r.read()
             if len(blob) < 20000:
                 print(f"MISS {slug}: tiny download ({len(blob)} bytes)")
+                continue
+            with open(dest, "wb") as f:
+                f.write(blob)
+            meta = info.get("extmetadata", {})
+            manifest[slug] = {
+                "title": title,
+                "artist": strip_html(meta.get("Artist", {}).get("value", "")),
+                "license": strip_html(meta.get("LicenseShortName", {}).get("value", "")),
+                "bytes": len(blob),
