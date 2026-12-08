@@ -129,3 +129,5 @@ def strip_html(s):
     return "".join(out).strip()
 
 
+if __name__ == "__main__":
+    sys.exit(main())
