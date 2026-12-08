@@ -84,3 +84,12 @@ def main():
                 # still accept, but note it
                 print(f"note {slug}: chose {title!r} (fragment {frag!r} absent)")
             info = fetch_info(title)
+            if not info:
+                print(f"MISS {slug}: no imageinfo for {title!r}")
+                continue
+            src = info.get("thumburl") or info["url"]
+            req = urllib.request.Request(src, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                blob = r.read()
+            if len(blob) < 20000:
+                print(f"MISS {slug}: tiny download ({len(blob)} bytes)")
