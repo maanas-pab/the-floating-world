@@ -44,3 +44,12 @@ def api(params, tries=5):
             raise
     raise RuntimeError("unreachable")
 
+
+def search_file(query):
+    data = api({"action": "query", "list": "search", "srsearch": query,
+                "srnamespace": 6, "srlimit": 8})
+    hits = data.get("query", {}).get("search", [])
+    for h in hits:
+        title = h["title"]
+        if title.lower().endswith((".jpg", ".jpeg", ".png")):
+            return title
