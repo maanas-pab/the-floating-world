@@ -101,3 +101,11 @@ def main() -> None:
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     bases = [composite(*p) for p in PRINTS]
 
+    frames = []
+    for i, base in enumerate(bases):
+        nxt = bases[(i + 1) % len(bases)]
+        for _ in range(HOLD):
+            frames.append(base.copy())
+        for step in range(1, FADE):
+            frames.append(Image.blend(base, nxt, step / FADE))
+
