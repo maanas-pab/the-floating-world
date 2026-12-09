@@ -153,3 +153,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
       <text class="serif" x="154" y="152" font-size="17" letter-spacing="4.5" fill="#c8402f">江戸 の 経 済 · ECONOMICS OF EDO JAPAN</text>
     </g>
 
+    <g class="rise" style="animation-delay:.35s">
+      <rect x="152" y="196" width="444" height="4" fill="url(#gold)"/>
+      <g clip-path="url(#ruleClip)">
+        <rect class="shine" x="152" y="196" width="70" height="4" fill="#fdf6e3"/>
+      </g>
+      <text class="serif" x="152" y="246" font-size="21" fill="#ddd4c4">Five rooms of interactive history — charts, a currency</text>
+      <text class="serif" x="152" y="276" font-size="21" fill="#ddd4c4">converter, an Edo map, and ten public-domain prints.</text>
+      <text class="serif" x="152" y="322" font-size="15" letter-spacing="2.5" fill="#9a8f7d">NO FRAMEWORKS · NO BUILD STEP · OPEN SOURCE</text>
+    </g>
