@@ -30,3 +30,8 @@ PRINTS = [
     ("kameido-plum", "Plum Park in Kameido", "Utagawa Hiroshige"),
     ("nihonbashi", "The Street near Nihonbashi", "Utagawa Hiroshige"),
     ("sharaku-actor", "Ōtani Oniji III as Yakko Edobei", "Tōshūsai Sharaku"),
+    ("kabuki-baiko", "Actor Album Sheet", "Utagawa Kunisada"),
+    ("yoshiwara", "The Courtesan Hanaōgi of the Ōgiya", "Kitagawa Utamaro"),
+    ("utamaro-beauty", "A Tea-house Waitress", "Kitagawa Utamaro"),
+]
+
