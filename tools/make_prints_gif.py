@@ -39,3 +39,12 @@ HOLD = 9      # frames per print
 FADE = 5      # frames of crossfade
 MS = 140      # ms per frame (~7 fps)
 
+
+def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
+    candidates = [
+        "/System/Library/Fonts/Supplemental/Georgia%s.ttf" % (" Bold" if bold else ""),
+        "/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf" if bold
+        else "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+        "/System/Library/Fonts/Helvetica.ttc",
+    ]
+    for path in candidates:
