@@ -118,3 +118,7 @@ def main() -> None:
     )
     kb = os.path.getsize(OUT) / 1024
     print(f"wrote {OUT} — {len(frames)} frames, {kb:.0f} KB")
+    if kb > 4096:
+        print("warning: larger than 4 MB", file=sys.stderr)
+
+
