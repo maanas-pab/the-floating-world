@@ -86,3 +86,12 @@ def composite(key: str, title: str, artist: str) -> Image.Image:
     d.rectangle([x - 1, y - 1, x + art.width, y + art.height],
                 outline=(90, 74, 56), width=1)
 
+    ty = H - BAND + 8
+    d.text((PAD, ty), title, font=font(17, bold=True), fill=GOLD)
+    d.text((PAD, ty + 22), artist, font=font(13), fill=DIM)
+    # small seal square, echoing the site brand
+    sx = W - PAD - 24
+    d.rectangle([sx, ty - 2, sx + 24, ty + 22], fill=(200, 64, 47))
+    d.text((sx + 12, ty + 2), "浮", font=cjk_font(15), fill=CREAM,
+           anchor="mm")
+    return canvas
