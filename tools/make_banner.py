@@ -39,3 +39,12 @@ PETALS = [
     (240, 12.5, 7.9, 0.6), (960, 10.0, 4.4, 0.65),
 ]
 
+
+def petals_svg() -> str:
+    out = []
+    for i, (x, dur, delay, sc) in enumerate(PETALS):
+        out.append(
+            f'<use href="#petal" class="petal" x="{x}" y="0" '
+            f'style="--dur:{dur}s;--delay:-{delay}s;--sc:{sc}" />'
+        )
+    return "\n    ".join(out)
