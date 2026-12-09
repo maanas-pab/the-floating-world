@@ -119,3 +119,9 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     }}
     .twinkle {{ animation: tw 3.4s ease-in-out infinite; }}
     @keyframes tw {{ 0%, 100% {{ opacity: 0.15; }} 50% {{ opacity: 0.9; }} }}
+    .seal {{ animation: stamp 0.9s cubic-bezier(.2,1.4,.4,1) 0.2s backwards; transform-origin: 97px 107px; }}
+    @keyframes stamp {{ from {{ transform: scale(0.4); opacity: 0; }} to {{ transform: scale(1); opacity: 1; }} }}
+    .rise {{ animation: rise 1s cubic-bezier(.2,.8,.3,1) backwards; }}
+    @keyframes rise {{ from {{ transform: translateY(14px); opacity: 0; }} to {{ transform: translateY(0); opacity: 1; }} }}
+  </style>
+
