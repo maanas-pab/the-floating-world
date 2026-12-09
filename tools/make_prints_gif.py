@@ -122,3 +122,5 @@ def main() -> None:
         print("warning: larger than 4 MB", file=sys.stderr)
 
 
+if __name__ == "__main__":
+    main()
