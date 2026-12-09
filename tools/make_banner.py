@@ -101,3 +101,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
       animation: fall var(--dur, 10s) linear var(--delay, 0s) infinite;
       transform-box: fill-box; transform-origin: center;
     }}
+    @keyframes fall {{
+      0%   {{ transform: translateY(-30px) translateX(0) rotate(0deg) scale(var(--sc,1)); opacity: 0; }}
+      8%   {{ opacity: 0.9; }}
+      50%  {{ transform: translateY(190px) translateX(46px) rotate(170deg) scale(var(--sc,1)); opacity: 0.75; }}
+      92%  {{ opacity: 0.55; }}
+      100% {{ transform: translateY(450px) translateX(-24px) rotate(340deg) scale(var(--sc,1)); opacity: 0; }}
+    }}
+    .scroll {{ animation: scroll 9s linear infinite; }}
+    @keyframes scroll {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-60px); }} }}
