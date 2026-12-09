@@ -54,3 +54,12 @@ def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
             continue
     return ImageFont.load_default()
 
+
+def cjk_font(size: int) -> ImageFont.FreeTypeFont:
+    """Fonts that actually contain kana/kanji for the seal glyph."""
+    candidates = [
+        "/System/Library/Fonts/Supplemental/Arial Unicode.ttf",
+        "/System/Library/Fonts/Hiragino Sans GB.ttc",
+        "/System/Library/Fonts/AppleGothic.ttc",
+        "/Library/Fonts/Arial Unicode.ttf",
+    ]
