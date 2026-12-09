@@ -21,3 +21,12 @@ GOLD = (214, 178, 96)
 CREAM = (235, 227, 213)
 DIM = (150, 140, 124)
 
+# (file, title, artist)
+PRINTS = [
+    ("great-wave", "The Great Wave off Kanagawa", "Katsushika Hokusai"),
+    ("red-fuji", "Fine Wind, Clear Morning", "Katsushika Hokusai"),
+    ("fuji-hakone", "The Lake at Hakone", "Katsushika Hokusai"),
+    ("shower-ohashi", "Sudden Shower over Shin-Ōhashi Bridge", "Utagawa Hiroshige"),
+    ("kameido-plum", "Plum Park in Kameido", "Utagawa Hiroshige"),
+    ("nihonbashi", "The Street near Nihonbashi", "Utagawa Hiroshige"),
+    ("sharaku-actor", "Ōtani Oniji III as Yakko Edobei", "Tōshūsai Sharaku"),
