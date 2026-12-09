@@ -17,3 +17,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "assets", "img", "great-wave.jpg")
 OUT = os.path.join(ROOT, "assets", "banner.svg")
 
+W, H = 1200, 420
+
+
+def wave_data_uri() -> str:
+    im = Image.open(SRC).convert("RGB")
+    # crop to a tall-ish slice that covers the right panel, then scale
+    target_w = 760
+    ratio = target_w / im.width
+    im = im.resize((target_w, int(im.height * ratio)), Image.LANCZOS)
