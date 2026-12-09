@@ -84,3 +84,11 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         <circle cx="30" cy="30" r="19"/>
         <circle cx="30" cy="30" r="11"/>
         <circle cx="0" cy="30" r="27"/>
+        <circle cx="0" cy="30" r="19"/>
+        <circle cx="60" cy="30" r="27"/>
+        <circle cx="60" cy="30" r="19"/>
+      </g>
+    </pattern>
+    <path id="petal" d="M0 -9 C6 -5 7 3 0 10 C-7 3 -6 -5 0 -9 Z"/>
+  </defs>
+
