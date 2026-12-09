@@ -95,3 +95,9 @@ def composite(key: str, title: str, artist: str) -> Image.Image:
     d.text((sx + 12, ty + 2), "浮", font=cjk_font(15), fill=CREAM,
            anchor="mm")
     return canvas
+
+
+def main() -> None:
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    bases = [composite(*p) for p in PRINTS]
+
