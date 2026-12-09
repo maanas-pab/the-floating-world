@@ -48,3 +48,12 @@ def petals_svg() -> str:
             f'style="--dur:{dur}s;--delay:-{delay}s;--sc:{sc}" />'
         )
     return "\n    ".join(out)
+
+
+SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="The Floating World — the economics of Edo Japan">
+  <title>The Floating World — Economics of Edo Japan</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16120e"/>
+      <stop offset="0.55" stop-color="#1d1713"/>
+      <stop offset="1" stop-color="#141009"/>
