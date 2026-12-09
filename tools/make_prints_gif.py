@@ -109,3 +109,12 @@ def main() -> None:
         for step in range(1, FADE):
             frames.append(Image.blend(base, nxt, step / FADE))
 
+    frames = [f.quantize(colors=128, method=Image.MEDIANCUT,
+                         dither=Image.FLOYDSTEINBERG) for f in frames]
+
+    frames[0].save(
+        OUT, save_all=True, append_images=frames[1:], duration=MS,
+        loop=0, optimize=True, disposal=1,
+    )
+    kb = os.path.getsize(OUT) / 1024
+    print(f"wrote {OUT} — {len(frames)} frames, {kb:.0f} KB")
