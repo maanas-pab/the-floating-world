@@ -81,3 +81,8 @@ def composite(key: str, title: str, artist: str) -> Image.Image:
     y = PAD + (box_h - art.height) // 2
     canvas.paste(art, (x, y))
 
+    d = ImageDraw.Draw(canvas)
+    # hairline frame around the print
+    d.rectangle([x - 1, y - 1, x + art.width, y + art.height],
+                outline=(90, 74, 56), width=1)
+
