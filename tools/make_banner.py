@@ -31,3 +31,11 @@ def wave_data_uri() -> str:
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
     return f"data:image/jpeg;base64,{b64}"
 
+
+# petal spawn: (x, duration, delay, scale)
+PETALS = [
+    (140, 9.5, 0.0, 0.9), (320, 12.0, 2.4, 0.7), (520, 10.5, 5.1, 1.0),
+    (700, 13.0, 1.2, 0.75), (880, 9.0, 6.8, 0.85), (1050, 11.5, 3.6, 0.95),
+    (240, 12.5, 7.9, 0.6), (960, 10.0, 4.4, 0.65),
+]
+
