@@ -35,3 +35,7 @@ PRINTS = [
     ("utamaro-beauty", "A Tea-house Waitress", "Kitagawa Utamaro"),
 ]
 
+HOLD = 9      # frames per print
+FADE = 5      # frames of crossfade
+MS = 140      # ms per frame (~7 fps)
+
