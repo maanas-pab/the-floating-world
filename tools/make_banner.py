@@ -11,3 +11,9 @@ import base64
 import io
 import os
 
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "assets", "img", "great-wave.jpg")
+OUT = os.path.join(ROOT, "assets", "banner.svg")
+
