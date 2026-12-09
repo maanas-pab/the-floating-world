@@ -63,3 +63,10 @@ def cjk_font(size: int) -> ImageFont.FreeTypeFont:
         "/System/Library/Fonts/AppleGothic.ttc",
         "/Library/Fonts/Arial Unicode.ttf",
     ]
+    for path in candidates:
+        try:
+            return ImageFont.truetype(path, size)
+        except OSError:
+            continue
+    return font(size)
+
