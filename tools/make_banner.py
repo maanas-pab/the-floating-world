@@ -141,3 +141,10 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     <circle class="twinkle" cx="1130" cy="58" r="2.5" fill="#e3c46a" style="animation-delay:-1.9s"/>
     <circle class="twinkle" cx="560" cy="330" r="2.5" fill="#e3c46a" style="animation-delay:-2.7s"/>
 
+    <!-- brand block -->
+    <g class="seal">
+      <rect x="64" y="74" width="66" height="66" rx="7" fill="#c8402f" transform="rotate(-4 97 107)"/>
+      <rect x="69" y="79" width="56" height="56" rx="4" fill="none" stroke="#f2ecdf" stroke-opacity="0.5" stroke-width="2" transform="rotate(-4 97 107)"/>
+      <text class="serif" x="97" y="122" font-size="38" font-weight="700" fill="#f7f1e6" text-anchor="middle" transform="rotate(-4 97 107)">浮</text>
+    </g>
+
