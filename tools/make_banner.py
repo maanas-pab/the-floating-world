@@ -75,3 +75,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     </linearGradient>
     <mask id="imgMask">
       <rect x="540" y="0" width="660" height="{H}" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="frame"><rect width="{W}" height="{H}"/></clipPath>
+    <clipPath id="ruleClip"><rect x="152" y="196" width="444" height="4"/></clipPath>
+    <pattern id="seigaiha" width="60" height="30" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#c8402f" stroke-opacity="0.34" stroke-width="1.4">
+        <circle cx="30" cy="30" r="27"/>
+        <circle cx="30" cy="30" r="19"/>
+        <circle cx="30" cy="30" r="11"/>
+        <circle cx="0" cy="30" r="27"/>
