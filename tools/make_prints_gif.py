@@ -75,3 +75,9 @@ def composite(key: str, title: str, artist: str) -> Image.Image:
     canvas = Image.new("RGB", (W, H), BG)
     art = Image.open(os.path.join(IMG, key + ".jpg")).convert("RGB")
 
+    box_w, box_h = W - 2 * PAD, H - 2 * PAD - BAND
+    art.thumbnail((box_w, box_h), Image.LANCZOS)
+    x = (W - art.width) // 2
+    y = PAD + (box_h - art.height) // 2
+    canvas.paste(art, (x, y))
+
