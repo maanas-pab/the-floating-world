@@ -125,3 +125,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     @keyframes rise {{ from {{ transform: translateY(14px); opacity: 0; }} to {{ transform: translateY(0); opacity: 1; }} }}
   </style>
 
+  <g clip-path="url(#frame)">
+    <rect width="{W}" height="{H}" fill="url(#bg)"/>
+
+    <!-- the Great Wave, drifting slowly -->
+    <g mask="url(#imgMask)">
+      <g class="kb">
+        <image href="{wave_data_uri()}" x="540" y="-16" width="700" height="470" preserveAspectRatio="xMidYMid slice"/>
+      </g>
+      <rect x="540" y="0" width="660" height="{H}" fill="url(#veil)"/>
