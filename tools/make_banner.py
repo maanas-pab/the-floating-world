@@ -92,3 +92,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     <path id="petal" d="M0 -9 C6 -5 7 3 0 10 C-7 3 -6 -5 0 -9 Z"/>
   </defs>
 
+  <style>
+    .serif {{ font-family: Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', 'Times New Roman', serif; }}
+    .kb {{ animation: kb 26s ease-in-out infinite alternate; transform-origin: 78% 50%; }}
+    @keyframes kb {{ from {{ transform: scale(1); }} to {{ transform: scale(1.09) translateX(-14px); }} }}
+    .petal {{
+      fill: #f3cdd6; opacity: 0;
+      animation: fall var(--dur, 10s) linear var(--delay, 0s) infinite;
+      transform-box: fill-box; transform-origin: center;
+    }}
