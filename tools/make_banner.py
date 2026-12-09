@@ -134,3 +134,10 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
         <image href="{wave_data_uri()}" x="540" y="-16" width="700" height="470" preserveAspectRatio="xMidYMid slice"/>
       </g>
       <rect x="540" y="0" width="660" height="{H}" fill="url(#veil)"/>
+    </g>
+
+    <!-- gold motes -->
+    <circle class="twinkle" cx="620" cy="72" r="3" fill="#e3c46a" style="animation-delay:-0.6s"/>
+    <circle class="twinkle" cx="1130" cy="58" r="2.5" fill="#e3c46a" style="animation-delay:-1.9s"/>
+    <circle class="twinkle" cx="560" cy="330" r="2.5" fill="#e3c46a" style="animation-delay:-2.7s"/>
+
