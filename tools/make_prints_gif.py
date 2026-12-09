@@ -70,3 +70,8 @@ def cjk_font(size: int) -> ImageFont.FreeTypeFont:
             continue
     return font(size)
 
+
+def composite(key: str, title: str, artist: str) -> Image.Image:
+    canvas = Image.new("RGB", (W, H), BG)
+    art = Image.open(os.path.join(IMG, key + ".jpg")).convert("RGB")
+
