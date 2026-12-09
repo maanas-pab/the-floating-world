@@ -7,3 +7,9 @@ compatibility; sized and palette-tuned to stay a few megabytes at most.
 import os
 import sys
 
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+IMG = os.path.join(ROOT, "assets", "img")
+OUT = os.path.join(ROOT, "docs", "prints-tour.gif")
+
