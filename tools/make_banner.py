@@ -66,3 +66,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     <linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#16120e" stop-opacity="0.55"/>
       <stop offset="0.45" stop-color="#16120e" stop-opacity="0"/>
+      <stop offset="1" stop-color="#16120e" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8f6f2e"/>
+      <stop offset="0.5" stop-color="#e3c46a"/>
+      <stop offset="1" stop-color="#8f6f2e"/>
+    </linearGradient>
+    <mask id="imgMask">
+      <rect x="540" y="0" width="660" height="{H}" fill="url(#fade)"/>
