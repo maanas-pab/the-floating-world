@@ -13,3 +13,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, "assets", "img")
 OUT = os.path.join(ROOT, "docs", "prints-tour.gif")
 
+W, H = 600, 400
+BAND = 44                    # caption band height
+PAD = 14
+BG = (18, 15, 12)
+GOLD = (214, 178, 96)
+CREAM = (235, 227, 213)
+DIM = (150, 140, 124)
+
