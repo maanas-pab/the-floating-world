@@ -148,3 +148,8 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
       <text class="serif" x="97" y="122" font-size="38" font-weight="700" fill="#f7f1e6" text-anchor="middle" transform="rotate(-4 97 107)">浮</text>
     </g>
 
+    <g class="rise" style="animation-delay:.15s">
+      <text class="serif" x="152" y="118" font-size="43" letter-spacing="7" fill="#f4eee2" font-weight="600">THE FLOATING WORLD</text>
+      <text class="serif" x="154" y="152" font-size="17" letter-spacing="4.5" fill="#c8402f">江戸 の 経 済 · ECONOMICS OF EDO JAPAN</text>
+    </g>
+
