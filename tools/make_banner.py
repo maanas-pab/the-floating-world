@@ -110,3 +110,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     }}
     .scroll {{ animation: scroll 9s linear infinite; }}
     @keyframes scroll {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-60px); }} }}
+    .shine {{ animation: shine 4.2s ease-in-out infinite; }}
+    @keyframes shine {{
+      0% {{ transform: translateX(-70px); opacity: 0; }}
+      15% {{ opacity: 1; }}
+      70% {{ opacity: 1; }}
+      100% {{ transform: translateX(460px); opacity: 0; }}
+    }}
+    .twinkle {{ animation: tw 3.4s ease-in-out infinite; }}
+    @keyframes tw {{ 0%, 100% {{ opacity: 0.15; }} 50% {{ opacity: 0.9; }} }}
