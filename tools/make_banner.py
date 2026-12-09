@@ -26,3 +26,8 @@ def wave_data_uri() -> str:
     target_w = 760
     ratio = target_w / im.width
     im = im.resize((target_w, int(im.height * ratio)), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=74, optimize=True, progressive=True)
+    b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+    return f"data:image/jpeg;base64,{b64}"
+
