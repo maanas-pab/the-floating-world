@@ -23,3 +23,7 @@
   <img src="docs/prints-tour.gif" alt="Animated tour of ten public-domain ukiyo-e prints" width="640" />
 </p>
 
+<p align="center"><sub>Ten public-domain masterworks, from Hokusai's <i>Great Wave</i> to Utamaro's teahouse waitress. Every print in the gallery ships with the commercial story behind it.</sub></p>
+
+Edo was, for a while, the largest city on earth — and it ran on rice, copper and ink. This site walks through that economy in five rooms, the way a museum would: a wall text, a few numbers, something to touch.
+
