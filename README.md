@@ -48,3 +48,10 @@ The Tokugawa shogunate froze society into four classes and then handed the econo
 
 A single ukiyo-e print was a team product and a mass product: the publisher risked the capital, the artist sold the design, the carver cut cherry wood to a hair's breadth, and the printer pulled a few hundred impressions before the blocks wore away.
 
+<p align="center"><img src="docs/art-market.jpg" alt="The Art Market room" width="100%" /></p>
+
+- **The four hands** of a print — publisher (版元), artist (絵師), carver (彫師), printer (摺師)
+- **Production-cost breakdown** — paper, blocks, labour and margin per sheet
+- **Distribution flow** — from the Nakasendō paper houses to the stalls of Edo
+- Kansei-era **price cap of 1795** and what it did to the trade
+
