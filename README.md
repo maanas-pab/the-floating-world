@@ -76,3 +76,7 @@ Fire rebuilt Edo twice, and each time it rose taller, louder and more commercial
 - District cards with the **economics behind each address** (rice brokers, teahouses, actor hotels)
 - Kabuki's **caste of stars**, and the fashion cycle of *ukiyo* prints
 
+### 五 · The Art Gallery — 絵巻
+
+Ten public-domain masterworks — each with the commercial story behind it: who sold it, how much it cost, and why that matters.
+
