@@ -35,3 +35,7 @@ The exhibition is plain HTML, CSS and JavaScript. There is no framework, no bund
 
 ### 一 · The Economics of Edo — 江戸の経済
 
+The Tokugawa shogunate froze society into four classes and then handed the economy to the last of them. Rice was salary, daimyo were paid in stipends they had to transport across the country, and the townsmen of Edo got rich selling everything else.
+
+<p align="center"><img src="docs/economy.jpg" alt="The Economics of Edo room" width="100%" /></p>
+
