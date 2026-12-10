@@ -162,3 +162,9 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
       <text class="serif" x="152" y="276" font-size="21" fill="#ddd4c4">converter, an Edo map, and ten public-domain prints.</text>
       <text class="serif" x="152" y="322" font-size="15" letter-spacing="2.5" fill="#9a8f7d">NO FRAMEWORKS · NO BUILD STEP · OPEN SOURCE</text>
     </g>
+
+    <!-- falling sakura -->
+    <g>
+    {petals_svg()}
+    </g>
+
