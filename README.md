@@ -27,3 +27,7 @@
 
 Edo was, for a while, the largest city on earth — and it ran on rice, copper and ink. This site walks through that economy in five rooms, the way a museum would: a wall text, a few numbers, something to touch.
 
+The exhibition is plain HTML, CSS and JavaScript. There is no framework, no bundler and no `npm install`; the charts are hand-drawn SVG, and every animation is CSS. It runs by opening `index.html` in a browser.
+
+---
+
