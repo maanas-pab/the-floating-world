@@ -80,3 +80,10 @@ Fire rebuilt Edo twice, and each time it rose taller, louder and more commercial
 
 Ten public-domain masterworks — each with the commercial story behind it: who sold it, how much it cost, and why that matters.
 
+<p align="center"><img src="docs/gallery.jpg" alt="The Art Gallery with price tags" width="100%" /></p>
+
+- **Filterable gallery** — landscapes, actors, beauties, city views
+- **Lightbox** with keyboard navigation (← →, `Esc`)
+- Every print wears a **price tag** — 16–20 mon, the cost of a bowl of noodles twice over
+- Full **credits and provenance** for each sheet
+
