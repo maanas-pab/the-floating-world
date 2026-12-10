@@ -103,3 +103,12 @@ Ten public-domain masterworks — each with the commercial story behind it: who 
 
 ## 🔢 The numbers behind the site
 
+Everything on the walls is grounded in the historical record:
+
+| Quantity | Value | Notes |
+|---|---|---|
+| 1 ryō | 4 bu = 16 shu = 60 monme = **4,000 mon** (c. 1700) | 6,500 mon by 1842, 7,000 by 1866 — copper debased repeatedly |
+| 1 mon | ≈ **¥25** today | rough purchasing-power yardstick |
+| Bowl of soba | **16 mon** | the standard street meal |
+| A colour print (*nishiki-e*) | **16–20 mon** | capped by the Kansei reforms of 1795 |
+| Day labourer | **150–200 mon/day** | |
