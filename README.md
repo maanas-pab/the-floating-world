@@ -87,3 +87,7 @@ Ten public-domain masterworks — each with the commercial story behind it: who 
 - Every print wears a **price tag** — 16–20 mon, the cost of a bowl of noodles twice over
 - Full **credits and provenance** for each sheet
 
+---
+
+## ✨ Everything that moves
+
