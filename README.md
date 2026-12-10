@@ -19,3 +19,7 @@
 
 ## 🎡 A short tour
 
+<p align="center">
+  <img src="docs/prints-tour.gif" alt="Animated tour of ten public-domain ukiyo-e prints" width="640" />
+</p>
+
