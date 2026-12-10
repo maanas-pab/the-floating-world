@@ -99,3 +99,7 @@ Ten public-domain masterworks — each with the commercial story behind it: who 
 | 🔦 Gallery lightbox with keyboard controls | 🏷️ Category filters | 🎋 Custom *hanko* seal loader |
 | 📱 Fully responsive | 🖨️ Works from `file://` — no server required | ♿ Semantic markup & reduced-motion support |
 
+---
+
+## 🔢 The numbers behind the site
+
