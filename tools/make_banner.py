@@ -168,3 +168,12 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
     {petals_svg()}
     </g>
 
+    <!-- scrolling seigaiha band -->
+    <g class="scroll">
+      <rect x="-120" y="390" width="1560" height="30" fill="url(#seigaiha)"/>
+    </g>
+    <rect x="0" y="388" width="{W}" height="1.5" fill="#c8402f" fill-opacity="0.5"/>
+  </g>
+</svg>
+"""
+
