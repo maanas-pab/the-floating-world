@@ -177,3 +177,10 @@ SVG = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 </svg>
 """
 
+
+def main() -> None:
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write(SVG)
+    kb = os.path.getsize(OUT) / 1024
+    print(f"wrote {OUT} ({kb:.0f} KB)")
+
