@@ -39,3 +39,8 @@ The Tokugawa shogunate froze society into four classes and then handed the econo
 
 <p align="center"><img src="docs/economy.jpg" alt="The Economics of Edo room" width="100%" /></p>
 
+- **Animated rice-price chart** — monme per *koku*, 1697–1866, drawn line-by-line on scroll
+- **Currency converter** — ryō, bu, shu, monme, fun, rin, mon with a **debasement era selector** (1 ryō = 4,000 mon in 1700 → 7,000 by 1866)
+- **Count-up statistics** — 265 years of peace, 1,000,000 people, 10 % urbanisation
+- **Scrolling fact ticker** along the top of the room
+
