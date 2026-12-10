@@ -184,3 +184,6 @@ def main() -> None:
     kb = os.path.getsize(OUT) / 1024
     print(f"wrote {OUT} ({kb:.0f} KB)")
 
+
+if __name__ == "__main__":
+    main()
