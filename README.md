@@ -66,3 +66,7 @@ What did an ordinary day in Edo cost? Choose a trade, set your basket, and watch
 - **Live verdict** — what is left at the end of the month, in mon and in bowls of noodles
 - Animated **coin spill** for every conversion
 
+### 四 · The Floating World — 浮世の街
+
+Fire rebuilt Edo twice, and each time it rose taller, louder and more commercial. The licensed quarter, the kabuki stage and the cotton kimono turned pleasure into an industry — and ukiyo-e was its advertising.
+
