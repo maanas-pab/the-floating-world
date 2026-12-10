@@ -70,3 +70,9 @@ What did an ordinary day in Edo cost? Choose a trade, set your basket, and watch
 
 Fire rebuilt Edo twice, and each time it rose taller, louder and more commercial. The licensed quarter, the kabuki stage and the cotton kimono turned pleasure into an industry — and ukiyo-e was its advertising.
 
+<p align="center"><img src="docs/floating-world.jpg" alt="The Floating World room with interactive Edo map" width="100%" /></p>
+
+- **Interactive map of Edo** — click Nihonbashi, the Yoshiwara, Ryōgoku, Asakusa, the Sumida River, Edo Castle
+- District cards with the **economics behind each address** (rice brokers, teahouses, actor hotels)
+- Kabuki's **caste of stars**, and the fashion cycle of *ukiyo* prints
+
