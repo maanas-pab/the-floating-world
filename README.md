@@ -59,3 +59,10 @@ A single ukiyo-e print was a team product and a mass product: the publisher risk
 
 What did an ordinary day in Edo cost? Choose a trade, set your basket, and watch the coins fall.
 
+<p align="center"><img src="docs/cost-of-living.jpg" alt="The Cost of Living calculator" width="100%" /></p>
+
+- **Interactive basket calculator** — soba at 16 mon, sushi at 9, a cotton kimono, rent, fuel, hairdressing
+- **Wage comparisons** — day labourer 150–200 mon, carpenter 320–540 mon, shop servant by the hour
+- **Live verdict** — what is left at the end of the month, in mon and in bowls of noodles
+- Animated **coin spill** for every conversion
+
