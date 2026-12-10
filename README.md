@@ -10,3 +10,8 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-e0d6b8?style=for-the-badge&labelColor=16120e" alt="MIT licence" /></a>
 </p>
 
+<p align="center">
+  <b>An interactive museum exhibition on the money, markets and mass culture of Japan's Edo period (1603–1868)</b><br/>
+  <sub>Rice exchanges · copper coins · woodblock print economics · the pleasure districts — told through ten public-domain ukiyo-e.</sub>
+</p>
+
