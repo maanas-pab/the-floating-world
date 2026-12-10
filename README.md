@@ -2,3 +2,11 @@
   <img src="assets/banner.svg" alt="The Floating World — the economics of Edo Japan" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://maanas-pab.github.io/the-floating-world/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-c8402f?style=for-the-badge&labelColor=16120e" alt="Live on GitHub Pages" /></a>
+  <img src="https://img.shields.io/badge/rooms-5-c2a14b?style=for-the-badge&labelColor=16120e" alt="Five rooms" />
+  <img src="https://img.shields.io/badge/dependencies-0-8fbf9f?style=for-the-badge&labelColor=16120e" alt="Zero dependencies" />
+  <img src="https://img.shields.io/badge/build%20step-none-d98e6a?style=for-the-badge&labelColor=16120e" alt="No build step" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-e0d6b8?style=for-the-badge&labelColor=16120e" alt="MIT licence" /></a>
+</p>
+
