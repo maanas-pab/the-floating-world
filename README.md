@@ -44,3 +44,7 @@ The Tokugawa shogunate froze society into four classes and then handed the econo
 - **Count-up statistics** — 265 years of peace, 1,000,000 people, 10 % urbanisation
 - **Scrolling fact ticker** along the top of the room
 
+### 二 · The Art Market — 絵師と版元
+
+A single ukiyo-e print was a team product and a mass product: the publisher risked the capital, the artist sold the design, the carver cut cherry wood to a hair's breadth, and the printer pulled a few hundred impressions before the blocks wore away.
+
