@@ -15,3 +15,7 @@
   <sub>Rice exchanges · copper coins · woodblock print economics · the pleasure districts — told through ten public-domain ukiyo-e.</sub>
 </p>
 
+---
+
+## 🎡 A short tour
+
