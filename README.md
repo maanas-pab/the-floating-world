@@ -55,3 +55,7 @@ A single ukiyo-e print was a team product and a mass product: the publisher risk
 - **Distribution flow** — from the Nakasendō paper houses to the stalls of Edo
 - Kansei-era **price cap of 1795** and what it did to the trade
 
+### 三 · The Cost of Living — モノの値段
+
+What did an ordinary day in Edo cost? Choose a trade, set your basket, and watch the coins fall.
+
