@@ -116,3 +116,7 @@ Everything on the walls is grounded in the historical record:
 | Rice price | indicative **monme per koku** series, 1697–1866 | the Dōjima exchange was chartered in 1730 |
 | Edo's population | **~1,000,000** by 1700 | the world's largest city |
 
+---
+
+## 🚀 Run it locally
+
