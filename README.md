@@ -112,3 +112,7 @@ Everything on the walls is grounded in the historical record:
 | Bowl of soba | **16 mon** | the standard street meal |
 | A colour print (*nishiki-e*) | **16–20 mon** | capped by the Kansei reforms of 1795 |
 | Day labourer | **150–200 mon/day** | |
+| Carpenter | **320–540 mon/day** | ≈ 3–5 monme, c. 1820 |
+| Rice price | indicative **monme per koku** series, 1697–1866 | the Dōjima exchange was chartered in 1730 |
+| Edo's population | **~1,000,000** by 1700 | the world's largest city |
+
