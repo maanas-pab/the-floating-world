@@ -137,3 +137,12 @@ No dependencies, no build, no configuration. If you can open a browser, you can 
 
 ---
 
+## 📁 Project structure
+
+```
+the-floating-world/
+├── index.html               # the whole exhibition — five rooms
+├── css/
+│   ├── base.css             # palette, type scale, resets
+│   ├── layout.css           # hero, rooms, nav, footer
+│   ├── components.css       # charts, cards, converter, coins
