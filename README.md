@@ -176,3 +176,7 @@ Historical figures were cross-checked against standard scholarship on the Edo ec
 
 ## 🖌️ Credits
 
+- **Prints** — all ten ukiyo-e images are **public domain / CC0**, sourced from [Wikimedia Commons](https://commons.wikimedia.org/): Hokusai, Hiroshige, Sharaku, Kunisada and Utamaro. Full provenance for each sheet is in [`assets/img/manifest.json`](assets/img/manifest.json).
+- **Design** — inspired by Japanese museum exhibition graphics: *hanko* seals, *seigaiha* waves, and a paper-and-ink palette.
+- **Code** — written by hand: vanilla HTML, CSS and JavaScript. The chart engine, the map and the animations are all original.
+
