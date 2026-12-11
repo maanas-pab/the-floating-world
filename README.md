@@ -133,3 +133,7 @@ python3 -m http.server 8770
 # → http://localhost:8770
 ```
 
+No dependencies, no build, no configuration. If you can open a browser, you can run this.
+
+---
+
