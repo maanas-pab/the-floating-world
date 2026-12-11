@@ -396,3 +396,6 @@
   .site-nav__links a {
     font-size: 15px;
     padding: 14px clamp(20px, 5vw, 40px);
+  }
+  .site-nav__links a::after { display: none; }
+}
