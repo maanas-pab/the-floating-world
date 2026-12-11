@@ -120,3 +120,8 @@ Everything on the walls is grounded in the historical record:
 
 ## 🚀 Run it locally
 
+```bash
+# clone
+git clone https://github.com/maanas-pab/the-floating-world.git
+cd the-floating-world
+
