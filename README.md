@@ -155,3 +155,12 @@ the-floating-world/
 │   │   ├── floating.js      prints.js
 │   └── sections/            # one renderer per room
 │       ├── economy.js  artmarket.js  calculator.js
+│       ├── floating.js      gallery.js
+├── assets/
+│   ├── banner.svg           # the animated README banner (generated)
+│   └── img/                 # 10 public-domain ukiyo-e + manifest.json
+├── docs/                    # README screenshots + prints-tour.gif
+├── tools/                   # image downloader & asset generators
+└── LICENSE
+```
+
