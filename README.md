@@ -125,3 +125,11 @@ Everything on the walls is grounded in the historical record:
 git clone https://github.com/maanas-pab/the-floating-world.git
 cd the-floating-world
 
+# option 1 — just open it
+open index.html            # works straight from file://
+
+# option 2 — serve it
+python3 -m http.server 8770
+# → http://localhost:8770
+```
+
