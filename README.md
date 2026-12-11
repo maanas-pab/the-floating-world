@@ -168,3 +168,7 @@ Everything lives on a single global `TFW` namespace so the site runs from `file:
 
 ---
 
+## 📚 Sources
+
+Historical figures were cross-checked against standard scholarship on the Edo economy: the Dojima rice exchange and its 1730 charter, Kansei-era price regulation, domain stipend economics, and wage surveys for artisans and labourers c. 1800–1840. Exchange-rate drift (4,000 → 7,000 mon to the ryō) follows the documented debasements of the late Edo period. Prices are indicative rather than exact — as they were in Edo itself.
+
