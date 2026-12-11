@@ -882,3 +882,12 @@ input[type="range"]::-moz-range-thumb {
   transform: translateY(-50%);
   background: rgba(30, 26, 21, 0.7);
   border: 1px solid var(--line);
+  color: var(--paper);
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  font-size: 26px;
+  transition: all 0.3s;
+  z-index: 2;
+}
+.lightbox__nav:hover { background: var(--shu); border-color: var(--shu); }
+.lightbox__nav--prev { left: clamp(10px, 3vw, 40px); }
