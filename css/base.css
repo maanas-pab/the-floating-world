@@ -172,3 +172,5 @@ strong { color: #fff; font-weight: 700; }
     animation-duration: 0.001s !important;
     transition-duration: 0.001s !important;
   }
+  .reveal { opacity: 1; transform: none; }
+}
