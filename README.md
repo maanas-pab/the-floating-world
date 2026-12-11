@@ -164,3 +164,7 @@ the-floating-world/
 └── LICENSE
 ```
 
+Everything lives on a single global `TFW` namespace so the site runs from `file://` as happily as from a server.
+
+---
+
