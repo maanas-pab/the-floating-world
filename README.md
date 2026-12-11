@@ -146,3 +146,12 @@ the-floating-world/
 │   ├── base.css             # palette, type scale, resets
 │   ├── layout.css           # hero, rooms, nav, footer
 │   ├── components.css       # charts, cards, converter, coins
+│   └── sections.css         # per-room detailing
+├── js/
+│   ├── app.js               # loader, nav, scroll reveals
+│   ├── charts.js            # hand-rolled SVG chart engine
+│   ├── data/                # every historical dataset, as plain JS
+│   │   ├── economy.js  artmarket.js  costofliving.js
+│   │   ├── floating.js      prints.js
+│   └── sections/            # one renderer per room
+│       ├── economy.js  artmarket.js  calculator.js
