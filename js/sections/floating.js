@@ -108,3 +108,10 @@ TFW.sections.floating = function () {
     aria: "Typical evening costs in mon"
   });
 
+  /* ---------- tidbits ---------- */
+  document.getElementById("tidbits").innerHTML = D.tidbits.map((t) => `
+    <li>
+      <i>${t.icon}</i>
+      <span><b>${t.b}</b> ${t.p}</span>
+    </li>`).join("");
+};
