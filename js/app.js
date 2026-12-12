@@ -96,3 +96,10 @@ window.TFW = window.TFW || {};
   }, { rootMargin: "-40% 0px -55% 0px" });
   document.querySelectorAll("section.room").forEach((s) => spy.observe(s));
 
+  /* ---------- go ---------- */
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
