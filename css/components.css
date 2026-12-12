@@ -891,3 +891,10 @@ input[type="range"]::-moz-range-thumb {
 }
 .lightbox__nav:hover { background: var(--shu); border-color: var(--shu); }
 .lightbox__nav--prev { left: clamp(10px, 3vw, 40px); }
+.lightbox__nav--next { right: clamp(10px, 3vw, 40px); }
+
+@media (max-width: 700px) {
+  .lightbox__nav { width: 42px; height: 42px; font-size: 20px; top: auto; bottom: 18px; transform: none; }
+  .lightbox__nav--prev { left: 18px; }
+  .lightbox__nav--next { right: 18px; }
+}
