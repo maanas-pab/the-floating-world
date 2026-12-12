@@ -111,3 +111,5 @@ TFW.sections.gallery = function () {
     if (e.key === "Escape") close();
     if (e.key === "ArrowLeft") step(-1);
     if (e.key === "ArrowRight") step(1);
+  });
+};
