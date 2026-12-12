@@ -206,3 +206,5 @@ TFW.sections.calculator = function () {
     render();
   });
 
+  render();
+};
