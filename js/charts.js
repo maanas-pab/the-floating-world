@@ -290,3 +290,7 @@ window.TFW = window.TFW || {};
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
+  }
+
+  TFW.charts = { lineChart, barChart, hbarChart, timelineChart, countUp, fmt, el, NS };
+})();
