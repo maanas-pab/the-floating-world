@@ -154,3 +154,10 @@ TFW.sections.economy = function () {
   });
   fillUnits();
   render();
+
+  /* ---------- city population chart ---------- */
+  C.barChart(document.getElementById("cityChart"), {
+    data: D.cities,
+    aria: "Populations of Japan's largest cities around 1700"
+  });
+};
