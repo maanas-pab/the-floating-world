@@ -180,3 +180,11 @@ Historical figures were cross-checked against standard scholarship on the Edo ec
 - **Design** — inspired by Japanese museum exhibition graphics: *hanko* seals, *seigaiha* waves, and a paper-and-ink palette.
 - **Code** — written by hand: vanilla HTML, CSS and JavaScript. The chart engine, the map and the animations are all original.
 
+<p align="center">
+  <img src="assets/img/great-wave.jpg" width="18%" alt="The Great Wave off Kanagawa" />
+  <img src="assets/img/red-fuji.jpg" width="18%" alt="Fine Wind, Clear Morning" />
+  <img src="assets/img/sharaku-actor.jpg" width="18%" alt="Sharaku — Ōtani Oniji III" />
+  <img src="assets/img/yoshiwara.jpg" width="18%" alt="Utamaro — The Courtesan Hanaōgi" />
+  <img src="assets/img/shower-ohashi.jpg" width="18%" alt="Hiroshige — Sudden Shower over Shin-Ōhashi" />
+</p>
+
