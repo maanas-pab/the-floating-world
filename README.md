@@ -188,3 +188,9 @@ Historical figures were cross-checked against standard scholarship on the Edo ec
   <img src="assets/img/shower-ohashi.jpg" width="18%" alt="Hiroshige — Sudden Shower over Shin-Ōhashi" />
 </p>
 
+---
+
+<p align="center">
+  <sub>Released under the <a href="LICENSE">MIT License</a> · © 2026 Maanas Pabbathi</sub><br/>
+  <sub>浮世経済 — <i>the floating world, priced.</i></sub>
+</p>
