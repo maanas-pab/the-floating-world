@@ -99,3 +99,9 @@
   .pricegrid { grid-template-columns: 1fr 1fr; }
 }
 
+/* print — because someone always prints the exhibition catalogue */
+@media print {
+  .site-nav, .loader, .hero__ticker, .lightbox, .hero__scroll { display: none !important; }
+  body { background: #fff; color: #111; }
+  .room { page-break-inside: avoid; }
+}
