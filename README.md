@@ -118,25 +118,6 @@ Everything on the walls is grounded in the historical record:
 
 ---
 
-## 🚀 Run it locally
-
-```bash
-# clone
-git clone https://github.com/maanas-pab/the-floating-world.git
-cd the-floating-world
-
-# option 1 — just open it
-open index.html            # works straight from file://
-
-# option 2 — serve it
-python3 -m http.server 8770
-# → http://localhost:8770
-```
-
-No dependencies, no build, no configuration. If you can open a browser, you can run this.
-
----
-
 ## 📁 Project structure
 
 ```
